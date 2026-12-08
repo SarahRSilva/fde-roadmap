@@ -171,6 +171,23 @@
               }
             },
             {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "CS 61A: Structure and Interpretation of Computer Programs",
+                "en": "CS 61A: Structure and Interpretation of Computer Programs"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs61a.org/",
+              "note": {
+                "pt": "O curso de entrada da computação em Berkeley, em Python. Mais fundo que o CS50P.",
+                "en": "Berkeley's entry CS course, in Python. Deeper than CS50P."
+              }
+            },
+            {
               "inst": "USP",
               "title": {
                 "pt": "Introdução à Ciência da Computação com Python, Parte 1",
@@ -202,6 +219,23 @@
               "note": {
                 "pt": "Comece por aqui se nunca programou.",
                 "en": "Portuguese version of CS50. Start here if you have never coded."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Portal e-Aulas USP",
+                "en": "USP e-Aulas portal"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Videoaulas",
+                "en": "Video lectures"
+              },
+              "url": "https://eaulas.usp.br/",
+              "note": {
+                "pt": "Videoaulas abertas de graduação; procure Engenharia de Computação e Estatística.",
+                "en": "In Portuguese. Open undergraduate video lectures; look for Computer Engineering and Statistics."
               }
             }
           ]
@@ -346,6 +380,23 @@
             "en": "Forty problems solved in Python, explaining each solution out loud in English."
           },
           "resources": [
+            {
+              "inst": "Princeton",
+              "title": {
+                "pt": "Algorithms, Part I (Coursera)",
+                "en": "Algorithms, Part I (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/algorithms-part1",
+              "note": {
+                "pt": "Sedgewick e Wayne. Gratuito, com exercícios em Java. Faça antes do 6.006.",
+                "en": "Sedgewick and Wayne. Free, with Java assignments. Take it before 6.006."
+              }
+            },
             {
               "inst": "MIT",
               "title": {
@@ -2779,6 +2830,23 @@
           }
         },
         {
+          "inst": "Yale",
+          "title": {
+            "pt": "Financial Markets, Robert Shiller (Coursera)",
+            "en": "Financial Markets, Robert Shiller (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/financial-markets-global",
+          "note": {
+            "pt": "Prêmio Nobel de Economia; tem legendas em português do Brasil.",
+            "en": "Nobel laureate in economics; Brazilian Portuguese subtitles available."
+          }
+        },
+        {
           "inst": "Khan Academy",
           "title": {
             "pt": "Finanças e mercados de capitais, em português",
@@ -2972,6 +3040,59 @@
           }
         }
       ]
+    },
+    {
+      "code": "SE-503",
+      "hours": 20,
+      "kind": "elective",
+      "title": {
+        "pt": "Marketing e go-to-market",
+        "en": "Marketing and go-to-market"
+      },
+      "why": {
+        "pt": "Entender como a empresa escolhe o mercado, posiciona o produto e mede o cliente ajuda o SE a montar demos e propostas que falam a língua do comprador.",
+        "en": "Knowing how the company picks its market, positions the product and measures customers helps the SE build demos and proposals in the buyer's language."
+      },
+      "deliverable": {
+        "pt": "O posicionamento de um produto técnico para dois perfis de cliente diferentes, com o argumento principal de cada um.",
+        "en": "Positioning for a technical product aimed at two different customer profiles, with the main argument for each."
+      },
+      "resources": [
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Introduction to Marketing (Coursera)",
+            "en": "Introduction to Marketing (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/wharton-marketing",
+          "note": {
+            "pt": "Marca, foco no cliente e go-to-market. Gratuito como ouvinte.",
+            "en": "Branding, customer centricity and go-to-market. Free to audit."
+          }
+        },
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Customer Analytics (Coursera)",
+            "en": "Customer Analytics (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/customeranalytics",
+          "note": {
+            "pt": "Análise descritiva, preditiva e prescritiva aplicada a clientes.",
+            "en": "Descriptive, predictive and prescriptive analytics applied to customers."
+          }
+        }
+      ]
     }
   ],
   "programs": [
@@ -3123,6 +3244,7 @@
             "FDE-502",
             "SE-501",
             "SE-502",
+            "SE-503",
             "FDE-503"
           ]
         },
