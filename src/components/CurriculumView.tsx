@@ -22,8 +22,8 @@ export default function CurriculumView({ locale }: { locale: Locale }) {
         <p>
           {tr(
             locale,
-            `Um roteiro de estudos montado como uma graduação: ${periods.length} períodos e ${courses.length} disciplinas, com cursos gratuitos de Harvard, MIT, Stanford, Berkeley, Carnegie Mellon, USP e Unicamp, e uma entrega prática em cada uma.`,
-            `A study plan built like a degree: ${periods.length} terms and ${courses.length} courses, using free material from Harvard, MIT, Stanford, Berkeley, Carnegie Mellon, USP and Unicamp, with a practical deliverable in each.`,
+            `Um roteiro de estudos montado como uma graduação: ${periods.length} períodos e ${courses.length} disciplinas, com material exclusivamente de universidades (Harvard, MIT, Stanford, Berkeley, Princeton, Carnegie Mellon, USP e outras) e uma entrega prática em cada uma.`,
+            `A study plan built like a degree: ${periods.length} terms and ${courses.length} courses, using material only from universities (Harvard, MIT, Stanford, Berkeley, Princeton, Carnegie Mellon, USP and others), with a practical deliverable in each.`,
           )}
         </p>
         <div className="facts">
@@ -62,8 +62,8 @@ export default function CurriculumView({ locale }: { locale: Locale }) {
           </div>
           <div className="box">
             <h3>{tr(locale, "Já programo", "I already code")}</h3>
-            <p>{tr(locale, "Leia a Orientação e trate o 1º período como prova de dispensa: faça os problem sets e as entregas, e assista só ao que travar.", "Read the Orientation and treat Term 1 as a placement test: do the problem sets and deliverables, and watch only what blocks you.")}</p>
-            <Link href={`/${locale}/course/fde-001`}>{tr(locale, "Ir para a Orientação", "Go to Orientation")}</Link>
+            <p>{tr(locale, "Trate o 1º período como prova de dispensa: faça os problem sets e as entregas, e assista só ao que travar.", "Treat Term 1 as a placement test: do the problem sets and deliverables, and watch only what blocks you.")}</p>
+            <Link href={`/${locale}/course/fde-104`}>{tr(locale, "Ir para a FDE-104", "Go to FDE-104")}</Link>
           </div>
           <div className="box">
             <h3>{tr(locale, "Já trabalho com IA", "I already work with AI")}</h3>

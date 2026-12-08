@@ -1,127 +1,6 @@
 {
   "periods": [
     {
-      "id": "p0",
-      "name": {
-        "pt": "Orientação",
-        "en": "Orientation"
-      },
-      "title": {
-        "pt": "O que é a função",
-        "en": "What the role is"
-      },
-      "desc": {
-        "pt": "Duas semanas de leitura antes de qualquer curso. Você sai sabendo o que um FDE faz, como a função muda de empresa para empresa e se ela combina com você.",
-        "en": "Two weeks of reading before any course. You come out knowing what an FDE does, how the role changes from company to company, and whether it suits you."
-      },
-      "courses": [
-        {
-          "code": "FDE-001",
-          "hours": 6,
-          "kind": "required",
-          "title": {
-            "pt": "Introdução à profissão",
-            "en": "Introduction to the profession"
-          },
-          "why": {
-            "pt": "A função nasceu na Palantir e hoje aparece em empresas de IA com escopos bem diferentes. Leia antes de investir meses.",
-            "en": "The role was born at Palantir and now shows up at AI companies with very different scopes. Read before investing months."
-          },
-          "deliverable": {
-            "pt": "Uma página, em inglês: por que você quer ser FDE e em que tipo de empresa (laboratório de IA, startup de agentes, plataforma de dados).",
-            "en": "One page, in English: why you want to be an FDE and at what kind of company (AI lab, agent startup, data platform)."
-          },
-          "resources": [
-            {
-              "inst": "The Pragmatic Engineer",
-              "title": {
-                "pt": "What are Forward Deployed Engineers, and why are they so in demand?",
-                "en": "What are Forward Deployed Engineers, and why are they so in demand?"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
-              "note": {
-                "pt": "O melhor panorama. Leia primeiro.",
-                "en": "The best overview. Read it first."
-              }
-            },
-            {
-              "inst": "Palantir",
-              "title": {
-                "pt": "A Day in the Life of a Palantir Forward Deployed Software Engineer",
-                "en": "A Day in the Life of a Palantir Forward Deployed Software Engineer"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1",
-              "note": {
-                "pt": "A origem da função, contada por quem a criou.",
-                "en": "The origin of the role, told by the company that created it."
-              }
-            },
-            {
-              "inst": "a16z",
-              "title": {
-                "pt": "Trading Margin for Moat: why the FDE is the hottest job in startups",
-                "en": "Trading Margin for Moat: why the FDE is the hottest job in startups"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://a16z.com/services-led-growth/",
-              "note": {
-                "pt": "O lado do negócio: por que as startups contratam.",
-                "en": "The business side: why startups hire FDEs."
-              }
-            },
-            {
-              "inst": "First Round Review",
-              "title": {
-                "pt": "So You Want to Hire a Forward Deployed Engineer",
-                "en": "So You Want to Hire a Forward Deployed Engineer"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/",
-              "note": {
-                "pt": "Como quem contrata enxerga o perfil.",
-                "en": "How hiring managers see the profile."
-              }
-            },
-            {
-              "inst": "The Pragmatic Engineer",
-              "title": {
-                "pt": "Is the FDE role becoming less desirable?",
-                "en": "Is the FDE role becoming less desirable?"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://newsletter.pragmaticengineer.com/p/is-the-fde-role-becoming-less-desirable",
-              "note": {
-                "pt": "O contraponto. Leia para entrar de olhos abertos.",
-                "en": "The counterpoint. Read it to go in with open eyes."
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "p1",
       "name": {
         "pt": "1º período",
@@ -272,23 +151,6 @@
               "note": {
                 "pt": "Nove aulas de uma hora, com exercícios.",
                 "en": "Nine one-hour lectures, with exercises."
-              }
-            },
-            {
-              "inst": "MIT · tradução da comunidade",
-              "title": {
-                "pt": "The Missing Semester, versão em português",
-                "en": "The Missing Semester, versão em português"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Notas de aula",
-                "en": "Lecture notes"
-              },
-              "url": "https://missing-semester-pt.github.io/",
-              "note": {
-                "pt": "Tradução das notas de uma edição anterior.",
-                "en": "Portuguese translation of an earlier edition's notes."
               }
             }
           ]
@@ -451,57 +313,6 @@
           },
           "resources": [
             {
-              "inst": "GitHub",
-              "title": {
-                "pt": "GitHub Skills",
-                "en": "GitHub Skills"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Curso",
-                "en": "Course"
-              },
-              "url": "https://skills.github.com/",
-              "note": {
-                "pt": "Cursos práticos dentro do próprio GitHub.",
-                "en": "Hands-on courses inside GitHub itself."
-              }
-            },
-            {
-              "inst": "Pro Git",
-              "title": {
-                "pt": "Pro Git, edição em português",
-                "en": "Pro Git, Portuguese edition"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Livro",
-                "en": "Book"
-              },
-              "url": "https://git-scm.com/book/pt-br/v2",
-              "note": {
-                "pt": "O livro de referência, gratuito. Capítulos 1 a 3 e 5.",
-                "en": "The reference book, free. Chapters 1 to 3 and 5. English edition on the same site."
-              }
-            },
-            {
-              "inst": "GitHub",
-              "title": {
-                "pt": "Documentação do GitHub Actions",
-                "en": "GitHub Actions documentation"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Documentação",
-                "en": "Docs"
-              },
-              "url": "https://docs.github.com/pt/actions",
-              "note": {
-                "pt": "Integração contínua: testes e deploy a cada push.",
-                "en": "Continuous integration: tests and deploys on every push. Switch the language at the top."
-              }
-            },
-            {
               "inst": "MIT",
               "title": {
                 "pt": "Missing Semester: aula de controle de versão",
@@ -537,23 +348,6 @@
             "en": "A short write-up explaining, step by step, what happens between typing a URL and the page appearing, with captures of your own requests."
           },
           "resources": [
-            {
-              "inst": "MDN",
-              "title": {
-                "pt": "HTTP, guia da MDN em português",
-                "en": "HTTP, MDN guide"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Guia",
-                "en": "Guide"
-              },
-              "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP",
-              "note": {
-                "pt": "Métodos, cabeçalhos, cache, cookies e CORS.",
-                "en": "Methods, headers, caching, cookies and CORS. English version on the same site."
-              }
-            },
             {
               "inst": "Stanford",
               "title": {
@@ -857,70 +651,36 @@
       "courses": [
         {
           "code": "FDE-211",
-          "hours": 35,
+          "hours": 45,
           "kind": "required",
           "title": {
-            "pt": "Linux, containers e Kubernetes",
-            "en": "Linux, containers and Kubernetes"
+            "pt": "Containers, Kubernetes e operação",
+            "en": "Containers, Kubernetes and operations"
           },
           "why": {
-            "pt": "A maior parte dos ambientes de cliente é Linux com containers. Você precisa empacotar, subir e depurar sem ajuda.",
-            "en": "Most customer environments are Linux with containers. You need to package, run and debug on your own."
+            "pt": "A maior parte dos ambientes de cliente roda em containers. Você precisa empacotar, implantar, monitorar e depurar sem ajuda.",
+            "en": "Most customer environments run on containers. You need to package, deploy, monitor and debug on your own."
           },
           "deliverable": {
-            "pt": "Uma aplicação sua em container, com Docker Compose para desenvolvimento e implantada num cluster Kubernetes local.",
-            "en": "An application of yours in a container, with Docker Compose for development and deployed to a local Kubernetes cluster."
+            "pt": "Uma aplicação sua em container, implantada na nuvem com entrega contínua, com um alerta configurado e um teste de carga.",
+            "en": "An app of yours in a container, deployed to the cloud with continuous delivery, with one alert configured and a load test."
           },
           "resources": [
             {
-              "inst": "Linux Foundation",
+              "inst": "Duke University",
               "title": {
-                "pt": "Introduction to Linux (LFS101)",
-                "en": "Introduction to Linux (LFS101)"
+                "pt": "Cloud Virtualization, Containers and APIs (Coursera)",
+                "en": "Cloud Virtualization, Containers and APIs (Coursera)"
               },
               "lang": "EN",
               "format": {
                 "pt": "Curso",
                 "en": "Course"
               },
-              "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+              "url": "https://www.coursera.org/learn/cloud-virtualization-containers-api-duke",
               "note": {
-                "pt": "Gratuito como ouvinte.",
-                "en": "Free to audit."
-              }
-            },
-            {
-              "inst": "Docker",
-              "title": {
-                "pt": "Docker: Get started",
-                "en": "Docker: Get started"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Tutorial",
-                "en": "Tutorial"
-              },
-              "url": "https://docs.docker.com/get-started/",
-              "note": {
-                "pt": "O tutorial oficial, do primeiro container ao Compose.",
-                "en": "The official tutorial, from the first container to Compose."
-              }
-            },
-            {
-              "inst": "Kubernetes",
-              "title": {
-                "pt": "Kubernetes Básico, tutorial em português",
-                "en": "Kubernetes Basics tutorial"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Tutorial",
-                "en": "Tutorial"
-              },
-              "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
-              "note": {
-                "pt": "Tutorial interativo oficial.",
-                "en": "Official interactive tutorial. English version on the same site."
+                "pt": "Máquinas virtuais, containers, Kubernetes, microsserviços, alertas e testes de carga.",
+                "en": "Virtual machines, containers, Kubernetes, microservices, alerts and load testing."
               }
             }
           ]
@@ -930,16 +690,16 @@
           "hours": 30,
           "kind": "required",
           "title": {
-            "pt": "Nuvem, infraestrutura como código e CI/CD",
-            "en": "Cloud, infrastructure as code and CI/CD"
+            "pt": "Nuvem e infraestrutura",
+            "en": "Cloud and infrastructure"
           },
           "why": {
             "pt": "Ambiente criado à mão não se repete. No cliente, tudo precisa ser recriável e auditável.",
             "en": "A hand-built environment cannot be reproduced. At a customer, everything must be re-creatable and auditable."
           },
           "deliverable": {
-            "pt": "A infraestrutura de um projeto seu descrita em Terraform e um pipeline que testa e implanta a cada merge.",
-            "en": "The infrastructure of one of your projects described in Terraform and a pipeline that tests and deploys on every merge."
+            "pt": "A infraestrutura de um projeto seu descrita como código e um pipeline que testa e implanta a cada merge.",
+            "en": "The infrastructure of one of your projects described as code, and a pipeline that tests and deploys on every merge."
           },
           "resources": [
             {
@@ -960,90 +720,20 @@
               }
             },
             {
-              "inst": "HashiCorp",
+              "inst": "University of Illinois Urbana-Champaign",
               "title": {
-                "pt": "Tutoriais de Terraform",
-                "en": "Terraform tutorials"
+                "pt": "Cloud Computing Concepts, Part 1 (Coursera)",
+                "en": "Cloud Computing Concepts, Part 1 (Coursera)"
               },
               "lang": "EN",
               "format": {
-                "pt": "Tutorial",
-                "en": "Tutorial"
+                "pt": "Curso",
+                "en": "Course"
               },
-              "url": "https://developer.hashicorp.com/terraform/tutorials",
+              "url": "https://www.coursera.org/learn/cloud-computing",
               "note": {
-                "pt": "Infraestrutura como código, passo a passo.",
-                "en": "Infrastructure as code, step by step."
-              }
-            },
-            {
-              "inst": "GitHub",
-              "title": {
-                "pt": "Documentação do GitHub Actions",
-                "en": "GitHub Actions documentation"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Documentação",
-                "en": "Docs"
-              },
-              "url": "https://docs.github.com/pt/actions",
-              "note": {
-                "pt": "O pipeline, continuando a FDE-105.",
-                "en": "The pipeline, continuing from FDE-105."
-              }
-            }
-          ]
-        },
-        {
-          "code": "FDE-213",
-          "hours": 20,
-          "kind": "elective",
-          "title": {
-            "pt": "Observabilidade e confiabilidade",
-            "en": "Observability and reliability"
-          },
-          "why": {
-            "pt": "Quando algo quebra no cliente, logs, métricas e traces são o que separa dez minutos de dois dias.",
-            "en": "When something breaks at a customer, logs, metrics and traces are the difference between ten minutes and two days."
-          },
-          "deliverable": {
-            "pt": "Um serviço seu com logs estruturados, métricas, um alerta e um postmortem escrito de um incidente real ou simulado.",
-            "en": "A service of yours with structured logs, metrics, one alert and a written postmortem of a real or simulated incident."
-          },
-          "resources": [
-            {
-              "inst": "Google",
-              "title": {
-                "pt": "Site Reliability Engineering (livro)",
-                "en": "Site Reliability Engineering (book)"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Livro",
-                "en": "Book"
-              },
-              "url": "https://sre.google/sre-book/table-of-contents/",
-              "note": {
-                "pt": "Gratuito online. Leia os capítulos de SLOs, monitoramento e postmortems.",
-                "en": "Free online. Read the chapters on SLOs, monitoring and postmortems."
-              }
-            },
-            {
-              "inst": "OpenTelemetry",
-              "title": {
-                "pt": "Documentação do OpenTelemetry",
-                "en": "OpenTelemetry documentation"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Documentação",
-                "en": "Docs"
-              },
-              "url": "https://opentelemetry.io/docs/",
-              "note": {
-                "pt": "O padrão aberto de instrumentação.",
-                "en": "The open instrumentation standard."
+                "pt": "Os conceitos de sistemas distribuídos por trás da nuvem.",
+                "en": "The distributed-systems concepts behind the cloud."
               }
             }
           ]
@@ -1066,54 +756,37 @@
           },
           "resources": [
             {
-              "inst": "Google",
+              "inst": "Stanford",
               "title": {
-                "pt": "API Design Guide",
-                "en": "API Design Guide"
+                "pt": "CS142 Web Applications",
+                "en": "CS142 Web Applications"
               },
               "lang": "EN",
               "format": {
-                "pt": "Guia",
-                "en": "Guide"
+                "pt": "Curso",
+                "en": "Course"
               },
-              "url": "https://cloud.google.com/apis/design",
+              "url": "https://web.stanford.edu/class/cs142/",
               "note": {
-                "pt": "Como APIs bem feitas são desenhadas.",
-                "en": "How well-made APIs are designed."
+                "pt": "Sessões, autenticação e APIs de aplicações web.",
+                "en": "Sessions, authentication and web application APIs."
               }
             },
             {
-              "inst": "Okta",
+              "inst": "Duke University",
               "title": {
-                "pt": "OAuth 2.0 Simplified",
-                "en": "OAuth 2.0 Simplified"
+                "pt": "Cloud Virtualization, Containers and APIs (Coursera)",
+                "en": "Cloud Virtualization, Containers and APIs (Coursera)"
               },
               "lang": "EN",
               "format": {
-                "pt": "Guia",
-                "en": "Guide"
+                "pt": "Curso",
+                "en": "Course"
               },
-              "url": "https://www.oauth.com/",
+              "url": "https://www.coursera.org/learn/cloud-virtualization-containers-api-duke",
               "note": {
-                "pt": "OAuth explicado para quem implementa.",
-                "en": "OAuth explained for implementers."
-              }
-            },
-            {
-              "inst": "OWASP",
-              "title": {
-                "pt": "API Security Top 10",
-                "en": "API Security Top 10"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Referência",
-                "en": "Reference"
-              },
-              "url": "https://owasp.org/API-Security/",
-              "note": {
-                "pt": "As falhas mais comuns em APIs.",
-                "en": "The most common API flaws."
+                "pt": "Máquinas virtuais, containers, Kubernetes, microsserviços, alertas e testes de carga.",
+                "en": "Virtual machines, containers, Kubernetes, microservices, alerts and load testing."
               }
             }
           ]
@@ -1153,40 +826,6 @@
           },
           "resources": [
             {
-              "inst": "React",
-              "title": {
-                "pt": "Aprenda React, documentação em português",
-                "en": "Learn React"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Tutorial",
-                "en": "Tutorial"
-              },
-              "url": "https://pt-br.react.dev/learn",
-              "note": {
-                "pt": "O tutorial oficial, traduzido.",
-                "en": "The official tutorial. English version at react.dev/learn."
-              }
-            },
-            {
-              "inst": "Vercel",
-              "title": {
-                "pt": "Learn Next.js",
-                "en": "Learn Next.js"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Curso",
-                "en": "Course"
-              },
-              "url": "https://nextjs.org/learn",
-              "note": {
-                "pt": "Curso oficial, construindo um painel completo.",
-                "en": "Official course, building a full dashboard."
-              }
-            },
-            {
               "inst": "Stanford",
               "title": {
                 "pt": "CS142 Web Applications",
@@ -1202,6 +841,23 @@
                 "pt": "Fundamentos de aplicações web, com projetos.",
                 "en": "Web application fundamentals, with projects."
               }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Web Programming with Python and JavaScript",
+                "en": "CS50's Web Programming with Python and JavaScript"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/web/",
+              "note": {
+                "pt": "React, APIs e aplicações completas, com projetos.",
+                "en": "React, APIs and full applications, with projects."
+              }
             }
           ]
         },
@@ -1210,8 +866,8 @@
           "hours": 25,
           "kind": "required",
           "title": {
-            "pt": "Design Systems",
-            "en": "Design systems"
+            "pt": "Design de interface e Design Systems",
+            "en": "Interface design and design systems"
           },
           "why": {
             "pt": "Tokens, componentes e padrões reutilizáveis: você para de decidir cor e espaçamento a cada tela e entrega com consistência.",
@@ -1223,88 +879,37 @@
           },
           "resources": [
             {
-              "inst": "Brad Frost",
+              "inst": "CalArts",
               "title": {
-                "pt": "Atomic Design",
-                "en": "Atomic Design"
+                "pt": "UI / UX Design Specialization (Coursera)",
+                "en": "UI / UX Design Specialization (Coursera)"
               },
               "lang": "EN",
               "format": {
-                "pt": "Livro",
-                "en": "Book"
+                "pt": "Especialização",
+                "en": "Specialization"
               },
-              "url": "https://atomicdesign.bradfrost.com/",
+              "url": "https://www.coursera.org/specializations/ui-ux-design",
               "note": {
-                "pt": "O livro que organizou a ideia, gratuito online.",
-                "en": "The book that organized the idea, free online."
+                "pt": "Elementos visuais, componentes consistentes e protótipos.",
+                "en": "Visual elements, consistent components and prototypes."
               }
             },
             {
-              "inst": "Storybook",
+              "inst": "Georgia Tech",
               "title": {
-                "pt": "Design Systems for Developers",
-                "en": "Design Systems for Developers"
+                "pt": "Introduction to User Experience Design (Coursera)",
+                "en": "Introduction to User Experience Design (Coursera)"
               },
               "lang": "EN",
               "format": {
-                "pt": "Tutorial",
-                "en": "Tutorial"
+                "pt": "Curso",
+                "en": "Course"
               },
-              "url": "https://storybook.js.org/tutorials/design-systems-for-developers/",
+              "url": "https://www.coursera.org/learn/user-experience-design",
               "note": {
-                "pt": "Construir, testar e publicar uma biblioteca de componentes.",
-                "en": "Build, test and publish a component library."
-              }
-            },
-            {
-              "inst": "Governo Federal",
-              "title": {
-                "pt": "Padrão Digital de Governo (Design System do gov.br)",
-                "en": "gov.br Design System"
-              },
-              "lang": "PT",
-              "format": {
-                "pt": "Referência",
-                "en": "Reference"
-              },
-              "url": "https://www.gov.br/ds",
-              "note": {
-                "pt": "Um design system real e aberto, em português, para estudar por dentro.",
-                "en": "A real, open design system in Portuguese to study from the inside."
-              }
-            },
-            {
-              "inst": "Google",
-              "title": {
-                "pt": "Material Design 3",
-                "en": "Material Design 3"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Referência",
-                "en": "Reference"
-              },
-              "url": "https://m3.material.io/",
-              "note": {
-                "pt": "Referência de fundamentos, componentes e tokens.",
-                "en": "Reference for foundations, components and tokens."
-              }
-            },
-            {
-              "inst": "Design Tokens Community Group",
-              "title": {
-                "pt": "Design Tokens",
-                "en": "Design Tokens"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Referência",
-                "en": "Reference"
-              },
-              "url": "https://www.designtokens.org/",
-              "note": {
-                "pt": "O formato aberto de tokens de design.",
-                "en": "The open design token format."
+                "pt": "O ciclo de design: requisitos, protótipo e avaliação.",
+                "en": "The design cycle: requirements, prototype and evaluation."
               }
             }
           ]
@@ -1327,23 +932,6 @@
           },
           "resources": [
             {
-              "inst": "W3C",
-              "title": {
-                "pt": "Digital Accessibility Foundations",
-                "en": "Digital Accessibility Foundations"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Curso",
-                "en": "Course"
-              },
-              "url": "https://www.w3.org/WAI/courses/foundations-course/",
-              "note": {
-                "pt": "Curso gratuito da iniciativa de acessibilidade do W3C.",
-                "en": "Free course from the W3C accessibility initiative."
-              }
-            },
-            {
               "inst": "MIT",
               "title": {
                 "pt": "6.831 User Interface Design and Implementation (OpenCourseWare)",
@@ -1358,6 +946,23 @@
               "note": {
                 "pt": "Princípios de projeto de interface e avaliação com usuários.",
                 "en": "Interface design principles and user evaluation."
+              }
+            },
+            {
+              "inst": "University of Michigan",
+              "title": {
+                "pt": "UX Design: From Concept to Prototype",
+                "en": "UX Design: From Concept to Prototype"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://online.umich.edu/courses/ux-design-from-concept-to-prototype",
+              "note": {
+                "pt": "Pesquisa, personas, storyboards e protótipos.",
+                "en": "Research, personas, storyboards and prototypes."
               }
             }
           ]
@@ -1749,37 +1354,37 @@
           },
           "resources": [
             {
-              "inst": "Anthropic",
+              "inst": "Stanford",
               "title": {
-                "pt": "Anthropic Academy: Building with the Claude API, MCP, Agent Skills",
-                "en": "Anthropic Academy: Building with the Claude API, MCP, Agent Skills"
+                "pt": "CS146S The Modern Software Developer (aulas de MCP e agentes)",
+                "en": "CS146S The Modern Software Developer (MCP and agent lectures)"
               },
               "lang": "EN",
               "format": {
                 "pt": "Curso",
                 "en": "Course"
               },
-              "url": "https://anthropic.skilljar.com/",
+              "url": "https://themodernsoftware.dev/",
               "note": {
-                "pt": "Material da indústria, gratuito e com certificado.",
-                "en": "Industry material, free and with a certificate."
+                "pt": "Anatomia de agentes, MCP e engenharia de contexto.",
+                "en": "Agent anatomy, MCP and context engineering."
               }
             },
             {
-              "inst": "Anthropic",
+              "inst": "UC Berkeley",
               "title": {
-                "pt": "Building Effective Agents",
-                "en": "Building Effective Agents"
+                "pt": "LLM Agents MOOC: ferramentas e frameworks",
+                "en": "LLM Agents MOOC: tools and frameworks"
               },
               "lang": "EN",
               "format": {
-                "pt": "Artigo",
-                "en": "Article"
+                "pt": "Curso",
+                "en": "Course"
               },
-              "url": "https://www.anthropic.com/engineering/building-effective-agents",
+              "url": "https://llmagents-learning.org/f24",
               "note": {
-                "pt": "Padrões de arquitetura de agentes.",
-                "en": "Agent architecture patterns."
+                "pt": "Aulas sobre uso de ferramentas e infraestrutura de agentes.",
+                "en": "Lectures on tool use and agent infrastructure."
               }
             }
           ]
@@ -1816,23 +1421,6 @@
               "note": {
                 "pt": "Dados, implantação e monitoramento.",
                 "en": "Data, deployment and monitoring."
-              }
-            },
-            {
-              "inst": "Full Stack Deep Learning",
-              "title": {
-                "pt": "LLM Bootcamp",
-                "en": "LLM Bootcamp"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Curso",
-                "en": "Course"
-              },
-              "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-              "note": {
-                "pt": "Curso nascido em Berkeley, voltado a produto.",
-                "en": "A course born at Berkeley, product-focused."
               }
             }
           ]
@@ -2029,23 +1617,6 @@
               }
             },
             {
-              "inst": "Y Combinator",
-              "title": {
-                "pt": "Startup School",
-                "en": "Startup School"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Curso",
-                "en": "Course"
-              },
-              "url": "https://www.startupschool.org/",
-              "note": {
-                "pt": "Currículo aberto da YC.",
-                "en": "YC's open curriculum."
-              }
-            },
-            {
               "inst": "Unicamp",
               "title": {
                 "pt": "Cursos da Unicamp no Coursera",
@@ -2094,8 +1665,8 @@
             "en": "Find a real customer (a nonprofit, a small business, a team at your company) and solve one of their problems with AI, from discovery to handoff."
           },
           "deliverable": {
-            "pt": "Repositório, documento de escopo, relatório de avaliação e um vídeo de demonstração em inglês.",
-            "en": "Repository, scope document, evaluation report and a demo video in English."
+            "pt": "Repositório, documento de escopo, relatório de avaliação e um vídeo de demonstração em inglês. Use o projeto como peça central do currículo e ensaie três simulações de entrevista contando essa história.",
+            "en": "Repository, scope document, evaluation report and a demo video in English. Make the project the centerpiece of your resume and rehearse three mock interviews telling its story."
           },
           "resources": [
             {
@@ -2113,76 +1684,6 @@
               "note": {
                 "pt": "Os critérios estão no fim desta página.",
                 "en": "See the graduation criteria on the home page."
-              }
-            }
-          ]
-        },
-        {
-          "code": "FDE-602",
-          "hours": 30,
-          "kind": "required",
-          "title": {
-            "pt": "Portfólio e processo seletivo",
-            "en": "Portfolio and hiring process"
-          },
-          "why": {
-            "pt": "As entrevistas de FDE combinam código, decomposição de um problema aberto e conversa com um cliente simulado.",
-            "en": "FDE interviews combine coding, decomposition of an open problem and a conversation with a simulated customer."
-          },
-          "deliverable": {
-            "pt": "Currículo em inglês reescrito para FDE e três simulações de entrevista gravadas.",
-            "en": "An English resume rewritten for FDE and three recorded mock interviews."
-          },
-          "resources": [
-            {
-              "inst": "a16z",
-              "title": {
-                "pt": "Vagas no portfólio da a16z",
-                "en": "Vagas no portfólio da a16z"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Vagas",
-                "en": "Jobs"
-              },
-              "url": "https://jobs.a16z.com/",
-              "note": {
-                "pt": "Leia dez descrições de FDE e marque o que se repete.",
-                "en": "Read ten FDE job descriptions and mark what repeats."
-              }
-            },
-            {
-              "inst": "Y Combinator",
-              "title": {
-                "pt": "Work at a Startup",
-                "en": "Work at a Startup"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Vagas",
-                "en": "Jobs"
-              },
-              "url": "https://www.workatastartup.com/",
-              "note": {
-                "pt": "Startups da YC contratando.",
-                "en": "YC startups hiring."
-              }
-            },
-            {
-              "inst": "The Pragmatic Engineer",
-              "title": {
-                "pt": "The Pulse: Forward deployed engineering heats up again",
-                "en": "The Pulse: Forward deployed engineering heats up again"
-              },
-              "lang": "EN",
-              "format": {
-                "pt": "Artigo",
-                "en": "Article"
-              },
-              "url": "https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/",
-              "note": {
-                "pt": "Quem está contratando e por quê.",
-                "en": "Who is hiring and why."
               }
             }
           ]
@@ -2242,7 +1743,6 @@
       "courses": [
         "FDE-211",
         "FDE-212",
-        "FDE-213",
         "FDE-214",
         "FDE-201",
         "FDE-204"
@@ -2297,84 +1797,13 @@
         "en": "Discovery, demos, proofs of concept and technical proposals."
       },
       "courses": [
-        "SE-001",
-        "SE-402",
+        "SE-401",
         "SE-403",
         "SE-404"
       ]
     }
   ],
   "extraCourses": [
-    {
-      "code": "SE-001",
-      "hours": 6,
-      "kind": "required",
-      "title": {
-        "pt": "Introdução à pré-venda",
-        "en": "Introduction to pre-sales"
-      },
-      "why": {
-        "pt": "Sales Engineer, Solutions Engineer e Pre-sales Engineer são nomes para a mesma função: a pessoa técnica do time de vendas. Entenda como ela trabalha com o executivo de contas e onde termina o papel dela e começa o do FDE.",
-        "en": "Sales Engineer, Solutions Engineer and Pre-sales Engineer name the same role: the technical person on the sales team. Learn how it works with the account executive and where its job ends and the FDE's begins."
-      },
-      "deliverable": {
-        "pt": "Uma página comparando Sales Engineer e FDE: o que cada um entrega, como é medido e qual combina mais com você.",
-        "en": "A one-page comparison of Sales Engineer and FDE: what each delivers, how each is measured, and which suits you better."
-      },
-      "resources": [
-        {
-          "inst": "Guideflow",
-          "title": {
-            "pt": "What is a sales engineer? Complete guide",
-            "en": "What is a sales engineer? Complete guide"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Artigo",
-            "en": "Article"
-          },
-          "url": "https://www.guideflow.com/blog/what-is-a-sales-engineer",
-          "note": {
-            "pt": "Panorama da função e da parceria com o executivo de contas.",
-            "en": "Overview of the role and the partnership with the account executive."
-          }
-        },
-        {
-          "inst": "DataCamp",
-          "title": {
-            "pt": "What Is a Forward Deployed Engineer?",
-            "en": "What Is a Forward Deployed Engineer?"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Artigo",
-            "en": "Article"
-          },
-          "url": "https://www.datacamp.com/blog/what-is-forward-deployed-engineer",
-          "note": {
-            "pt": "Tem uma seção comparando FDE e Solutions Engineer.",
-            "en": "Includes a section comparing FDE and Solutions Engineer."
-          }
-        },
-        {
-          "inst": "PreSales Collective",
-          "title": {
-            "pt": "PreSales Collective: comunidade e materiais",
-            "en": "PreSales Collective: community and resources"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Comunidade",
-            "en": "Community"
-          },
-          "url": "https://www.presalescollective.com/education",
-          "note": {
-            "pt": "Comunidade gratuita, com podcast, eventos e cursos de capacitação.",
-            "en": "Free community with a podcast, events and enablement courses."
-          }
-        }
-      ]
-    },
     {
       "code": "SE-201",
       "hours": 20,
@@ -2393,40 +1822,6 @@
       },
       "resources": [
         {
-          "inst": "AWS",
-          "title": {
-            "pt": "AWS Cloud Practitioner Essentials",
-            "en": "AWS Cloud Practitioner Essentials"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
-          "note": {
-            "pt": "Curso digital gratuito: conceitos, serviços, segurança, arquitetura e preços.",
-            "en": "Free digital course: concepts, services, security, architecture and pricing."
-          }
-        },
-        {
-          "inst": "AWS",
-          "title": {
-            "pt": "AWS Well-Architected Framework",
-            "en": "AWS Well-Architected Framework"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Guia",
-            "en": "Guide"
-          },
-          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
-          "note": {
-            "pt": "Os pilares usados para revisar uma arquitetura com o cliente.",
-            "en": "The pillars used to review an architecture with a customer."
-          }
-        },
-        {
           "inst": "Stanford",
           "title": {
             "pt": "CS349D Cloud Computing Technology",
@@ -2441,6 +1836,23 @@
           "note": {
             "pt": "Para aprofundar: os artigos que formaram a nuvem.",
             "en": "To go deeper: the papers that shaped the cloud."
+          }
+        },
+        {
+          "inst": "University of Illinois Urbana-Champaign",
+          "title": {
+            "pt": "Cloud Computing Concepts, Part 1 (Coursera)",
+            "en": "Cloud Computing Concepts, Part 1 (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/cloud-computing",
+          "note": {
+            "pt": "Os conceitos de sistemas distribuídos por trás da nuvem.",
+            "en": "The distributed-systems concepts behind the cloud."
           }
         }
       ]
@@ -2463,40 +1875,6 @@
       },
       "resources": [
         {
-          "inst": "Cloud Security Alliance",
-          "title": {
-            "pt": "CAIQ: Consensus Assessments Initiative Questionnaire",
-            "en": "CAIQ: Consensus Assessments Initiative Questionnaire"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Referência",
-            "en": "Reference"
-          },
-          "url": "https://cloudsecurityalliance.org/artifacts/caiq-v4-1",
-          "note": {
-            "pt": "O questionário padrão que fornecedores de nuvem preenchem. Gratuito.",
-            "en": "The standard questionnaire cloud vendors fill in. Free."
-          }
-        },
-        {
-          "inst": "ANPD",
-          "title": {
-            "pt": "Guia orientativo: agentes de tratamento e encarregado",
-            "en": "ANPD guide: processing agents and the DPO"
-          },
-          "lang": "PT",
-          "format": {
-            "pt": "Guia",
-            "en": "Guide"
-          },
-          "url": "https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/Segunda_Versao_do_Guia_de_Agentes_de_Tratamento_retificada.pdf/",
-          "note": {
-            "pt": "Controlador, operador e encarregado: a base para responder sobre LGPD.",
-            "en": "In Portuguese. Controller, processor and DPO under Brazil's data law."
-          }
-        },
-        {
           "inst": "Harvard",
           "title": {
             "pt": "CS50's Introduction to Cybersecurity",
@@ -2517,140 +1895,53 @@
     },
     {
       "code": "SE-401",
-      "hours": 20,
+      "hours": 30,
       "kind": "required",
       "title": {
-        "pt": "Vendas B2B e o ciclo de vendas",
-        "en": "B2B sales and the sales cycle"
+        "pt": "Vendas B2B, prospecção e discovery",
+        "en": "B2B sales, prospecting and discovery"
       },
       "why": {
-        "pt": "SE não tem quota na maioria das empresas, mas vive dentro do funil. Entender prospecção, qualificação, pipeline e fechamento muda como você prioriza seu tempo.",
-        "en": "Most SEs carry no quota, but they live inside the funnel. Understanding prospecting, qualification, pipeline and close changes how you spend your time."
+        "pt": "SE não costuma ter quota, mas vive dentro do funil, e o discovery decide o que a demo precisa provar. Entender prospecção, qualificação e fechamento muda como você usa seu tempo.",
+        "en": "SEs rarely carry quota, but they live inside the funnel, and discovery decides what the demo has to prove. Understanding prospecting, qualification and close changes how you spend your time."
       },
       "deliverable": {
-        "pt": "O mapa do ciclo de vendas de um produto B2B que você conhece: etapas, quem decide em cada uma e onde o SE entra.",
-        "en": "A map of the sales cycle for a B2B product you know: stages, who decides at each, and where the SE comes in."
+        "pt": "O mapa do ciclo de vendas de um produto B2B que você conhece e um roteiro de discovery com perguntas de negócio e técnicas, testado numa chamada simulada.",
+        "en": "A map of the sales cycle for a B2B product you know and a discovery script with business and technical questions, tested in a mock call."
       },
       "resources": [
         {
-          "inst": "HubSpot Academy",
+          "inst": "Northwestern (Kellogg)",
           "title": {
-            "pt": "Inbound Sales Certification",
-            "en": "Inbound Sales Certification"
+            "pt": "The Art of Sales: Mastering the Selling Process (Coursera)",
+            "en": "The Art of Sales: Mastering the Selling Process (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/search?query=Art%20of%20Sales%20Northwestern",
+          "note": {
+            "pt": "Craig Wortmann: segmentação, prospecção, qualificação, reunião, pitch e fechamento. O link abre a busca no Coursera.",
+            "en": "Craig Wortmann: segmentation, prospecting, qualification, meetings, pitch and close. The link opens a Coursera search."
+          }
+        },
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Successful Negotiation (módulo de preparação)",
+            "en": "Successful Negotiation (preparation module)"
           },
           "lang": "EN",
           "format": {
             "pt": "Curso",
             "en": "Course"
           },
-          "url": "https://academy.hubspot.com/courses/inbound-sales",
+          "url": "https://www.coursera.org/learn/negotiation-skills",
           "note": {
-            "pt": "Curso gratuito com certificado: identificar, conectar, explorar e aconselhar.",
-            "en": "Free course with a certificate: identify, connect, explore and advise."
-          }
-        },
-        {
-          "inst": "Salesforce",
-          "title": {
-            "pt": "Trailhead: Sales Process Basics e trilhas de CRM",
-            "en": "Trailhead: Sales Process Basics and CRM trails"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://trailhead.salesforce.com/",
-          "note": {
-            "pt": "Plataforma gratuita; procure Sales Process Basics e Sales Pipeline Basics.",
-            "en": "Free platform; look for Sales Process Basics and Sales Pipeline Basics."
-          }
-        },
-        {
-          "inst": "Sebrae",
-          "title": {
-            "pt": "Cursos online gratuitos de vendas",
-            "en": "Free online sales courses"
-          },
-          "lang": "PT",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
-          "note": {
-            "pt": "Procure Técnicas de Vendas e Comunicação no processo de vendas.",
-            "en": "In Portuguese. Look for the sales technique and sales communication courses."
-          }
-        }
-      ]
-    },
-    {
-      "code": "SE-402",
-      "hours": 15,
-      "kind": "required",
-      "title": {
-        "pt": "Discovery técnico e qualificação",
-        "en": "Technical discovery and qualification"
-      },
-      "why": {
-        "pt": "Você só demonstra bem o que descobriu antes. O discovery decide se vale investir no negócio e o que a demo precisa provar.",
-        "en": "You can only demo well what you discovered first. Discovery decides whether the deal is worth pursuing and what the demo has to prove."
-      },
-      "deliverable": {
-        "pt": "Um roteiro de discovery para um produto técnico (perguntas de negócio e técnicas) e a gravação de uma chamada simulada com um colega.",
-        "en": "A discovery script for a technical product (business and technical questions) and a recording of a mock call with a peer."
-      },
-      "resources": [
-        {
-          "inst": "Gong Labs",
-          "title": {
-            "pt": "Effective strategies for successful sales discovery calls",
-            "en": "Effective strategies for successful sales discovery calls"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Pesquisa",
-            "en": "Research"
-          },
-          "url": "https://www.gong.io/blog/discovery-call",
-          "note": {
-            "pt": "Análise de mais de 500 mil chamadas: quantas perguntas e quanto ouvir.",
-            "en": "Analysis of 500k+ calls: how many questions and how much to listen."
-          }
-        },
-        {
-          "inst": "Gong Labs",
-          "title": {
-            "pt": "Gong Labs: pesquisas sobre conversas de venda",
-            "en": "Gong Labs: sales conversation research"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Pesquisa",
-            "en": "Research"
-          },
-          "url": "https://www.gong.io/gong-labs",
-          "note": {
-            "pt": "Dados agregados sobre o que separa os melhores vendedores.",
-            "en": "Aggregate data on what sets top sellers apart."
-          }
-        },
-        {
-          "inst": "HubSpot Academy",
-          "title": {
-            "pt": "Inbound Sales: Understanding the Buyer's Context",
-            "en": "Inbound Sales: Understanding the Buyer's Context"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Aula",
-            "en": "Lecture"
-          },
-          "url": "https://academy.hubspot.com/courses/inbound-sales",
-          "note": {
-            "pt": "A aula da fase de exploração, dentro do curso da SE-401.",
-            "en": "The explore-phase lesson inside the SE-401 course."
+            "pt": "Como preparar a conversa antes da reunião.",
+            "en": "How to prepare before the meeting."
           }
         }
       ]
@@ -2705,23 +1996,6 @@
             "pt": "Responder perguntas difíceis no meio da demo.",
             "en": "Handling hard questions mid-demo."
           }
-        },
-        {
-          "inst": "Gong Labs",
-          "title": {
-            "pt": "Gong Labs: pesquisas sobre demos e conversas",
-            "en": "Gong Labs: demo and conversation research"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Pesquisa",
-            "en": "Research"
-          },
-          "url": "https://www.gong.io/gong-labs",
-          "note": {
-            "pt": "Procure os estudos sobre demonstrações.",
-            "en": "Look for the studies on demos."
-          }
         }
       ]
     },
@@ -2743,54 +2017,20 @@
       },
       "resources": [
         {
-          "inst": "Google",
+          "inst": "Stanford",
           "title": {
-            "pt": "Technical Writing One e Two",
-            "en": "Technical Writing One and Two"
+            "pt": "Writing in the Sciences (Coursera)",
+            "en": "Writing in the Sciences (Coursera)"
           },
           "lang": "EN",
           "format": {
             "pt": "Curso",
             "en": "Course"
           },
-          "url": "https://developers.google.com/tech-writing",
+          "url": "https://www.coursera.org/learn/sciwrite",
           "note": {
-            "pt": "Cursos gratuitos de escrita técnica para engenheiros.",
-            "en": "Free technical writing courses for engineers."
-          }
-        },
-        {
-          "inst": "Guideflow",
-          "title": {
-            "pt": "What is a solutions engineer? (seção de POC)",
-            "en": "What is a solutions engineer? (POC section)"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Artigo",
-            "en": "Article"
-          },
-          "url": "https://www.guideflow.com/blog/solutions-engineer-guide",
-          "note": {
-            "pt": "Por que uma POC sem critério de sucesso mata o negócio.",
-            "en": "Why a POC without success criteria kills the deal."
-          }
-        },
-        {
-          "inst": "Anthropic",
-          "title": {
-            "pt": "Anthropic Academy",
-            "en": "Anthropic Academy"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://anthropic.skilljar.com/",
-          "note": {
-            "pt": "Para montar POCs com IA rápido.",
-            "en": "For building AI POCs fast."
+            "pt": "Escrita clara e concisa; vale para propostas e respostas de RFP.",
+            "en": "Clear, concise writing; applies to proposals and RFP answers."
           }
         }
       ]
@@ -2847,23 +2087,6 @@
           }
         },
         {
-          "inst": "Khan Academy",
-          "title": {
-            "pt": "Finanças e mercados de capitais, em português",
-            "en": "Finance and capital markets"
-          },
-          "lang": "PT",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://pt.khanacademy.org/economics-finance-domain/core-finance",
-          "note": {
-            "pt": "Juros, valor presente e fluxo de caixa explicados do zero.",
-            "en": "In Portuguese. Interest, present value and cash flow from scratch."
-          }
-        },
-        {
           "inst": "University of Michigan",
           "title": {
             "pt": "Successful Negotiation: Essential Strategies and Skills",
@@ -2883,59 +2106,6 @@
       ]
     },
     {
-      "code": "SE-502",
-      "hours": 12,
-      "kind": "elective",
-      "title": {
-        "pt": "CRM e operação de pré-venda",
-        "en": "CRM and pre-sales operations"
-      },
-      "why": {
-        "pt": "Registrar oportunidades, atividades e próximos passos no CRM é o que permite ao time prever receita e a você mostrar seu impacto.",
-        "en": "Logging opportunities, activities and next steps in the CRM is what lets the team forecast revenue and lets you show your impact."
-      },
-      "deliverable": {
-        "pt": "Um pipeline fictício montado num CRM gratuito, com cinco oportunidades em etapas diferentes e o relatório do seu trabalho de pré-venda.",
-        "en": "A fictional pipeline built in a free CRM, with five opportunities at different stages and a report on your pre-sales work."
-      },
-      "resources": [
-        {
-          "inst": "Salesforce",
-          "title": {
-            "pt": "Trailhead: Learn CRM Fundamentals",
-            "en": "Trailhead: Learn CRM Fundamentals"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://trailhead.salesforce.com/content/learn/trails/crm-essentials-lightning-experience",
-          "note": {
-            "pt": "Trilha gratuita, com ambiente de prática.",
-            "en": "Free trail, with a practice environment."
-          }
-        },
-        {
-          "inst": "HubSpot Academy",
-          "title": {
-            "pt": "HubSpot Sales Software",
-            "en": "HubSpot Sales Software"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Curso",
-            "en": "Course"
-          },
-          "url": "https://academy.hubspot.com/courses/hubspot-sales-software",
-          "note": {
-            "pt": "Contatos, negócios, tarefas e relatórios num CRM real.",
-            "en": "Contacts, deals, tasks and reports in a real CRM."
-          }
-        }
-      ]
-    },
-    {
       "code": "SE-601",
       "hours": 60,
       "kind": "required",
@@ -2948,8 +2118,8 @@
         "en": "Run a whole deal end to end, with someone playing the customer. It is what you will show in the interview."
       },
       "deliverable": {
-        "pt": "Roteiro e gravação do discovery, demo gravada, plano de POC com critérios de sucesso, proposta técnica, business case e questionário de segurança respondido.",
-        "en": "Discovery script and recording, recorded demo, POC plan with success criteria, technical proposal, business case and an answered security questionnaire."
+        "pt": "Roteiro e gravação do discovery, demo gravada, plano de POC com critérios de sucesso, proposta técnica, business case e questionário de segurança respondido. Depois, reescreva o currículo para SE e ensaie uma demo de entrevista com esse material.",
+        "en": "Discovery script and recording, recorded demo, POC plan with success criteria, technical proposal, business case and an answered security questionnaire. Then rewrite your resume for SE and rehearse an interview demo with this material."
       },
       "resources": [
         {
@@ -2967,76 +2137,6 @@
           "note": {
             "pt": "Os critérios estão no fim da página da graduação.",
             "en": "See the criteria at the bottom of the program page."
-          }
-        }
-      ]
-    },
-    {
-      "code": "SE-602",
-      "hours": 20,
-      "kind": "required",
-      "title": {
-        "pt": "Carreira e processo seletivo de Sales Engineer",
-        "en": "Sales Engineer career and hiring loop"
-      },
-      "why": {
-        "pt": "Entrevistas de SE quase sempre incluem uma demo ao vivo para a banca, além de perguntas técnicas e de situação com cliente.",
-        "en": "SE interviews nearly always include a live demo to the panel, plus technical and customer-scenario questions."
-      },
-      "deliverable": {
-        "pt": "Currículo em inglês reescrito para SE, uma demo de entrevista ensaiada e dez vagas lidas com os requisitos marcados no tracker do site.",
-        "en": "An English resume rewritten for SE, a rehearsed interview demo, and ten job posts read with requirements tagged in the site's tracker."
-      },
-      "resources": [
-        {
-          "inst": "PreSales Collective",
-          "title": {
-            "pt": "PreSales Collective: comunidade gratuita",
-            "en": "PreSales Collective: free community"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Comunidade",
-            "en": "Community"
-          },
-          "url": "https://www.presalescollective.com/education",
-          "note": {
-            "pt": "Slack, eventos e mentoria de quem já trabalha na área.",
-            "en": "Slack, events and mentoring from people in the field."
-          }
-        },
-        {
-          "inst": "Y Combinator",
-          "title": {
-            "pt": "Work at a Startup",
-            "en": "Work at a Startup"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Vagas",
-            "en": "Jobs"
-          },
-          "url": "https://www.workatastartup.com/",
-          "note": {
-            "pt": "Startups contratando Solutions Engineers.",
-            "en": "Startups hiring Solutions Engineers."
-          }
-        },
-        {
-          "inst": "a16z",
-          "title": {
-            "pt": "Vagas no portfólio da a16z",
-            "en": "a16z portfolio jobs"
-          },
-          "lang": "EN",
-          "format": {
-            "pt": "Vagas",
-            "en": "Jobs"
-          },
-          "url": "https://jobs.a16z.com/",
-          "note": {
-            "pt": "Procure por Solutions Engineer e Sales Engineer.",
-            "en": "Search for Solutions Engineer and Sales Engineer."
           }
         }
       ]
@@ -3124,24 +2224,6 @@
       },
       "periods": [
         {
-          "id": "se0",
-          "name": {
-            "pt": "Orientação",
-            "en": "Orientation"
-          },
-          "title": {
-            "pt": "O que é pré-venda",
-            "en": "What pre-sales is"
-          },
-          "desc": {
-            "pt": "Leitura curta para entender a função, a parceria com vendas e a diferença para o FDE.",
-            "en": "Short reading to understand the role, the partnership with sales and the difference from FDE."
-          },
-          "courses": [
-            "SE-001"
-          ]
-        },
-        {
           "id": "se1",
           "name": {
             "pt": "1º período",
@@ -3220,7 +2302,6 @@
           },
           "courses": [
             "SE-401",
-            "SE-402",
             "SE-403",
             "SE-404"
           ]
@@ -3243,7 +2324,6 @@
             "FDE-501",
             "FDE-502",
             "SE-501",
-            "SE-502",
             "SE-503",
             "FDE-503"
           ]
@@ -3263,8 +2343,7 @@
             "en": "A simulated deal end to end and preparation for the hiring loop."
           },
           "courses": [
-            "SE-601",
-            "SE-602"
+            "SE-601"
           ]
         }
       ]

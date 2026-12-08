@@ -28,6 +28,10 @@ Abra http://localhost:3000. Em desenvolvimento não é preciso configurar nada: 
 | `/pt/portfolio` | Portfólio público do dono do site |
 | `/pt/signup`, `/pt/login` | Cadastro e login |
 
+## Regra do conteúdo
+
+Todo material de estudo vem de universidades (cursos, aulas, notas e leituras publicados por elas, inclusive no Coursera e no edX). Material de empresas, comunidades e blogs não entra. Uma disciplina sem material universitário sai da grade.
+
 ## Onde editar o conteúdo
 
 - `src/content/curriculum.json`:
