@@ -1801,6 +1801,24 @@
         "SE-403",
         "SE-404"
       ]
+    },
+    {
+      "id": "fundador",
+      "featured": false,
+      "title": {
+        "pt": "Primeiros passos de fundador",
+        "en": "First steps as a founder"
+      },
+      "desc": {
+        "pt": "Ideia, cliente, MVP e captação, para quem quer testar uma startup antes de mergulhar na graduação.",
+        "en": "Idea, customer, MVP and fundraising, for anyone who wants to test a startup before diving into the full program."
+      },
+      "courses": [
+        "ST-101",
+        "ST-102",
+        "ST-201",
+        "ST-501"
+      ]
     }
   ],
   "extraCourses": [
@@ -2193,6 +2211,481 @@
           }
         }
       ]
+    },
+    {
+      "code": "ST-101",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Ideias e mentalidade de fundador",
+        "en": "Ideas and the founder mindset"
+      },
+      "why": {
+        "pt": "A maioria das startups morre por resolver um problema que ninguém tem. Aprenda a achar, avaliar e descartar ideias rápido.",
+        "en": "Most startups die solving a problem nobody has. Learn to find, judge and drop ideas fast."
+      },
+      "deliverable": {
+        "pt": "Uma lista de dez ideias, cada uma com o problema, quem sofre com ele e por que agora; escolha uma e justifique em uma página.",
+        "en": "A list of ten ideas, each with the problem, who has it and why now; pick one and justify it in one page."
+      },
+      "resources": [
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "Startup School",
+            "en": "Startup School"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.startupschool.org/",
+          "note": {
+            "pt": "Curso gratuito da YC sobre como começar uma startup, com aulas dos sócios.",
+            "en": "YC's free course on starting a startup, taught by YC partners."
+          }
+        },
+        {
+          "inst": "Stanford · Y Combinator",
+          "title": {
+            "pt": "How to Start a Startup (CS183B)",
+            "en": "How to Start a Startup (CS183B)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://startupclass.samaltman.com/",
+          "note": {
+            "pt": "Vinte aulas gravadas em Stanford com fundadores e sócios da YC.",
+            "en": "Twenty lectures recorded at Stanford with founders and YC partners."
+          }
+        },
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "eCorner: Entrepreneurial Thought Leaders",
+            "en": "eCorner: Entrepreneurial Thought Leaders"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Palestras",
+            "en": "Talks"
+          },
+          "url": "https://ecorner.stanford.edu/",
+          "note": {
+            "pt": "Milhares de palestras gratuitas de fundadores e investidores, do Stanford Technology Ventures Program.",
+            "en": "Thousands of free talks by founders and investors, from the Stanford Technology Ventures Program."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-102",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Cliente, mercado e proposta de valor",
+        "en": "Customer, market and value proposition"
+      },
+      "why": {
+        "pt": "O que separa uma ideia de um negócio é um cliente que paga. Segmentar o mercado e escolher o primeiro nicho decide o resto.",
+        "en": "What separates an idea from a business is a paying customer. Segmenting the market and picking the first niche decides the rest."
+      },
+      "deliverable": {
+        "pt": "Vinte entrevistas com potenciais clientes, o mercado inicial escolhido, a persona e o tamanho de mercado calculado de baixo para cima.",
+        "en": "Twenty interviews with potential customers, the chosen beachhead market, the persona and a bottom-up market size."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "Entrepreneurship 101: Who is Your Customer? (MITx)",
+            "en": "Entrepreneurship 101: Who is Your Customer? (MITx)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+Bootcamp1/",
+          "note": {
+            "pt": "Bill Aulet: segmentação, mercado inicial, persona e tamanho de mercado. Gratuito como ouvinte.",
+            "en": "Bill Aulet: segmentation, beachhead market, persona and market size. Free to audit."
+          }
+        },
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "Entrepreneurship 102: What Can You Do for Your Customer? (MITx)",
+            "en": "Entrepreneurship 102: What Can You Do for Your Customer? (MITx)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+Bootcamp2/",
+          "note": {
+            "pt": "Do cliente ao produto: proposta de valor quantificada e posição competitiva.",
+            "en": "From customer to product: quantified value proposition and competitive position."
+          }
+        },
+        {
+          "inst": "USP",
+          "title": {
+            "pt": "Criação de Startups: Como desenvolver negócios inovadores (Coursera)",
+            "en": "Criação de Startups: Como desenvolver negócios inovadores (Coursera)"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/criacao-startups",
+          "note": {
+            "pt": "Customer Development e Lean Startup, com fundadores de startups brasileiras.",
+            "en": "In Portuguese. Customer development and lean startup, with Brazilian founders."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-201",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "MVP e product-market fit",
+        "en": "MVP and product-market fit"
+      },
+      "why": {
+        "pt": "Lançar cedo, medir e iterar é o que separa quem acha o encaixe com o mercado de quem passa anos construindo no escuro.",
+        "en": "Launching early, measuring and iterating is what separates those who find market fit from those who build in the dark for years."
+      },
+      "deliverable": {
+        "pt": "Um MVP no ar com usuários reais, a métrica principal definida e um relatório de duas semanas de uso.",
+        "en": "An MVP live with real users, the main metric defined, and a two-week usage report."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.390 New Enterprises (OpenCourseWare)",
+            "en": "15.390 New Enterprises (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/",
+          "note": {
+            "pt": "A disciplina de MIT que deu origem ao método Disciplined Entrepreneurship.",
+            "en": "The MIT course behind the Disciplined Entrepreneurship method."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "Startup School",
+            "en": "Startup School"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.startupschool.org/",
+          "note": {
+            "pt": "Curso gratuito da YC sobre como começar uma startup, com aulas dos sócios.",
+            "en": "YC's free course on starting a startup, taught by YC partners."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-401",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Crescimento e métricas",
+        "en": "Growth and metrics"
+      },
+      "why": {
+        "pt": "Investidores e você mesmo vão julgar a startup pelos números: crescimento semanal, retenção, custo de aquisição e receita.",
+        "en": "Investors, and you, will judge the startup by its numbers: weekly growth, retention, acquisition cost and revenue."
+      },
+      "deliverable": {
+        "pt": "Um painel com as métricas do seu MVP e um plano de crescimento para as próximas oito semanas.",
+        "en": "A dashboard with your MVP's metrics and a growth plan for the next eight weeks."
+      },
+      "resources": [
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Entrepreneurship Specialization (Coursera)",
+            "en": "Entrepreneurship Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/search?query=Wharton%20Entrepreneurship%20Specialization",
+          "note": {
+            "pt": "Faça o curso 3, Growth Strategies. O link abre a busca no Coursera.",
+            "en": "Take course 3, Growth Strategies. The link opens a Coursera search."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-501",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Finanças da startup e captação",
+        "en": "Startup finance and fundraising"
+      },
+      "why": {
+        "pt": "Saber quanto dinheiro você tem, quanto queima por mês e como funciona uma rodada evita as decisões mais caras do começo.",
+        "en": "Knowing how much cash you have, your monthly burn and how a round works avoids the costliest early mistakes."
+      },
+      "deliverable": {
+        "pt": "Um modelo financeiro de 18 meses, a tabela de participação (cap table) depois de uma rodada com SAFE e um pitch deck de dez slides.",
+        "en": "An 18-month financial model, the cap table after a SAFE round, and a ten-slide pitch deck."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.431 Entrepreneurial Finance (OpenCourseWare)",
+            "en": "15.431 Entrepreneurial Finance (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/",
+          "note": {
+            "pt": "Finanças de startups de tecnologia e dos primeiros estágios da empresa.",
+            "en": "Finance for technology startups and early-stage companies."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "The SAFE: documentos e guia",
+            "en": "The SAFE: documents and guide"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Documentos",
+            "en": "Documents"
+          },
+          "url": "https://www.ycombinator.com/safe/",
+          "note": {
+            "pt": "O contrato padrão de investimento inicial, criado na YC.",
+            "en": "The standard early investment agreement, created at YC."
+          }
+        },
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Entrepreneurship 4: Financing and Profitability (Coursera)",
+            "en": "Entrepreneurship 4: Financing and Profitability (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/search?query=Wharton%20Entrepreneurship%204%20Financing%20and%20Profitability",
+          "note": {
+            "pt": "O link abre a busca no Coursera.",
+            "en": "The link opens a Coursera search."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-502",
+      "hours": 12,
+      "kind": "required",
+      "title": {
+        "pt": "Estrutura jurídica e financeira no Brasil",
+        "en": "Legal and financial structure in Brazil"
+      },
+      "why": {
+        "pt": "CNPJ, tipo societário, acordo de sócios, propriedade intelectual e impostos: errar aqui custa caro na hora de receber investimento.",
+        "en": "Company registration, legal form, shareholder agreement, IP and taxes: getting these wrong is expensive when investment arrives."
+      },
+      "deliverable": {
+        "pt": "Uma página com a estrutura escolhida para a sua startup e os pontos do acordo de sócios.",
+        "en": "One page with the structure chosen for your startup and the key points of the shareholder agreement."
+      },
+      "resources": [
+        {
+          "inst": "USP",
+          "title": {
+            "pt": "Consolidando Empresas: Estrutura Jurídica e Financeira (Coursera)",
+            "en": "Consolidating Companies: Legal and Financial Structure"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/search?query=Consolidando%20Empresas%20Estrutura%20Jur%C3%ADdica%20e%20Financeira",
+          "note": {
+            "pt": "Núcleo de Empreendedorismo da USP. O link abre a busca no Coursera.",
+            "en": "In Portuguese, from USP's entrepreneurship center. The link opens a Coursera search."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-601",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Time, cultura e liderança",
+        "en": "Team, culture and leadership"
+      },
+      "why": {
+        "pt": "Escolher sócios, contratar os primeiros funcionários e liderar em meio a crises é metade do trabalho de um fundador.",
+        "en": "Choosing co-founders, hiring the first employees and leading through crises is half a founder's job."
+      },
+      "deliverable": {
+        "pt": "Um documento com os valores da empresa, o plano das três primeiras contratações e como as decisões são tomadas entre os sócios.",
+        "en": "A document with the company's values, the plan for the first three hires, and how co-founders make decisions."
+      },
+      "resources": [
+        {
+          "inst": "Harvard",
+          "title": {
+            "pt": "Exercising Leadership: Foundational Principles (edX)",
+            "en": "Exercising Leadership: Foundational Principles (edX)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.edx.org/learn/leadership/harvard-university-exercising-leadership-foundational-principles",
+          "note": {
+            "pt": "Ronald Heifetz, Harvard Kennedy School. Gratuito como ouvinte.",
+            "en": "Ronald Heifetz, Harvard Kennedy School. Free to audit."
+          }
+        },
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "eCorner: Entrepreneurial Thought Leaders",
+            "en": "eCorner: Entrepreneurial Thought Leaders"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Palestras",
+            "en": "Talks"
+          },
+          "url": "https://ecorner.stanford.edu/",
+          "note": {
+            "pt": "Milhares de palestras gratuitas de fundadores e investidores, do Stanford Technology Ventures Program.",
+            "en": "Thousands of free talks by founders and investors, from the Stanford Technology Ventures Program."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-701",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: lançar e apresentar",
+        "en": "Capstone: launch and pitch"
+      },
+      "why": {
+        "pt": "Leve uma startup do zero até usuários reais e um pitch para investidores. É o seu portfólio de fundador.",
+        "en": "Take a startup from zero to real users and an investor pitch. It is your founder portfolio."
+      },
+      "deliverable": {
+        "pt": "MVP no ar com usuários, métricas de quatro semanas, pitch deck, apresentação gravada de três minutos em estilo Demo Day e uma inscrição de treino para a Y Combinator.",
+        "en": "An MVP live with users, four weeks of metrics, a pitch deck, a recorded three-minute Demo Day-style pitch, and a practice Y Combinator application."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Ideia → clientes → MVP → métricas → pitch → Demo Day",
+            "en": "Idea → customers → MVP → metrics → pitch → Demo Day"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
     }
   ],
   "programs": [
@@ -2344,6 +2837,172 @@
           },
           "courses": [
             "SE-601"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startups",
+      "title": {
+        "pt": "Startups e empreendedorismo",
+        "en": "Startups and entrepreneurship"
+      },
+      "desc": {
+        "pt": "A graduação para quem quer fundar uma startup de tecnologia: da ideia e do cliente ao produto, crescimento, captação e liderança. Além das universidades, usa material da Y Combinator.",
+        "en": "The program for anyone who wants to found a tech startup: from the idea and the customer to product, growth, fundraising and leadership. Besides universities, it uses Y Combinator material."
+      },
+      "criteria": {
+        "pt": [
+          "Vinte entrevistas com clientes documentadas e o mercado inicial escolhido.",
+          "Um MVP no ar com usuários reais e quatro semanas de métricas.",
+          "Um modelo financeiro e a cap table depois de uma rodada com SAFE.",
+          "Um pitch de três minutos gravado e uma inscrição de treino para a Y Combinator.",
+          "Uma resposta ensaiada para: por que você, e por que agora?"
+        ],
+        "en": [
+          "Twenty documented customer interviews and the chosen beachhead market.",
+          "An MVP live with real users and four weeks of metrics.",
+          "A financial model and the cap table after a SAFE round.",
+          "A recorded three-minute pitch and a practice Y Combinator application.",
+          "A rehearsed answer to: why you, and why now?"
+        ]
+      },
+      "periods": [
+        {
+          "id": "st1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Ideia e cliente",
+            "en": "Idea and customer"
+          },
+          "desc": {
+            "pt": "Antes de construir: achar um problema real e quem paga para resolvê-lo.",
+            "en": "Before building: find a real problem and who pays to solve it."
+          },
+          "courses": [
+            "ST-101",
+            "ST-102"
+          ]
+        },
+        {
+          "id": "st2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Produto e MVP",
+            "en": "Product and MVP"
+          },
+          "desc": {
+            "pt": "O mínimo de engenharia e design para colocar algo no ar e aprender com usuários.",
+            "en": "The minimum engineering and design to ship something and learn from users."
+          },
+          "courses": [
+            "FDE-221",
+            "FDE-222",
+            "FDE-214",
+            "ST-201"
+          ]
+        },
+        {
+          "id": "st3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "IA no produto",
+            "en": "AI in the product"
+          },
+          "desc": {
+            "pt": "Quase toda startup nova usa modelos de linguagem. Você precisa saber o que dá e o que não dá para fazer com eles.",
+            "en": "Nearly every new startup uses language models. You need to know what they can and cannot do."
+          },
+          "courses": [
+            "FDE-302",
+            "FDE-402"
+          ]
+        },
+        {
+          "id": "st4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Vendas e crescimento",
+            "en": "Sales and growth"
+          },
+          "desc": {
+            "pt": "O fundador é o primeiro vendedor. Depois vêm o marketing e as métricas.",
+            "en": "The founder is the first salesperson. Then come marketing and metrics."
+          },
+          "courses": [
+            "SE-401",
+            "SE-503",
+            "ST-401"
+          ]
+        },
+        {
+          "id": "st5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Finanças, captação e jurídico",
+            "en": "Finance, fundraising and legal"
+          },
+          "desc": {
+            "pt": "Dinheiro, investidores e a estrutura da empresa, com atenção à realidade brasileira.",
+            "en": "Money, investors and company structure, with attention to Brazilian specifics."
+          },
+          "courses": [
+            "ST-501",
+            "ST-502",
+            "SE-501",
+            "FDE-502"
+          ]
+        },
+        {
+          "id": "st6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Time e liderança",
+            "en": "Team and leadership"
+          },
+          "desc": {
+            "pt": "Sócios, primeiras contratações, cultura e comunicação.",
+            "en": "Co-founders, first hires, culture and communication."
+          },
+          "courses": [
+            "ST-601",
+            "FDE-501"
+          ]
+        },
+        {
+          "id": "st7",
+          "name": {
+            "pt": "7º período",
+            "en": "Term 7"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Uma startup real, do zero ao pitch.",
+            "en": "A real startup, from zero to pitch."
+          },
+          "courses": [
+            "ST-701"
           ]
         }
       ]

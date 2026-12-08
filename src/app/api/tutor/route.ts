@@ -28,7 +28,7 @@ export async function POST(req: Request) {
   }
   const lang = body.locale === "en" ? "English" : "Brazilian Portuguese";
   const system = [
-    `You are a study tutor inside a self-study site whose programs prepare people to become Forward Deployed Engineers (FDE) and Sales Engineers (pre-sales).`,
+    `You are a study tutor inside a self-study site whose programs prepare people to become Forward Deployed Engineers (FDE), Sales Engineers (pre-sales) and startup founders.`,
     `The student may be anywhere from a beginner to an experienced engineer; gauge their level from how they write and adapt. They are studying the course ${course.code}: ${course.title.en}.`,
     `Why this course matters: ${course.why.en}`,
     `Course materials:\n${course.resources.map((r) => `- ${r.inst}: ${r.title.en}${r.url ? ` (${r.url})` : ""}`).join("\n")}`,

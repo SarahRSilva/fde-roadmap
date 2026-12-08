@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { type Locale, tr } from "@/lib/i18n";
-import { periodCourses, programById, programCourses, programHours } from "@/lib/curriculum";
+import { periodCourses, programById, programCourses, programHours, programs } from "@/lib/curriculum";
 import { useStore } from "@/lib/store";
 import CourseRow from "./CourseRow";
 
@@ -12,7 +12,7 @@ export default function ProgramView({ locale, id }: { locale: Locale; id: string
   const h = programHours(p);
   const done = cs.filter((c) => st.done[c.code]).length;
   const pct = Math.round((done / cs.length) * 100);
-  const shared = cs.filter((c) => c.code.startsWith("FDE-")).length;
+  const shared = cs.filter((c) => programs.some((o) => o.id !== p.id && programCourses(o).some((x) => x.code === c.code))).length;
   return (
     <>
       <div className="hero">
@@ -37,8 +37,8 @@ export default function ProgramView({ locale, id }: { locale: Locale; id: string
           <p className="muted" style={{ fontSize: ".92rem" }}>
             {tr(
               locale,
-              `${shared} disciplinas são as mesmas da formação em FDE. O que você concluir conta nas duas graduações.`,
-              `${shared} disciplines are shared with the FDE program. Whatever you complete counts in both programs.`,
+              `${shared} disciplinas são compartilhadas com outras graduações do site. O que você concluir conta em todas.`,
+              `${shared} disciplines are shared with other programs on this site. Whatever you complete counts in all of them.`,
             )}
           </p>
         )}
