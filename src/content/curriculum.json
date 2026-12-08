@@ -1,0 +1,2284 @@
+{
+  "periods": [
+    {
+      "id": "p0",
+      "name": {
+        "pt": "Orientação",
+        "en": "Orientation"
+      },
+      "title": {
+        "pt": "O que é a função",
+        "en": "What the role is"
+      },
+      "desc": {
+        "pt": "Duas semanas de leitura antes de qualquer curso. Você sai sabendo o que um FDE faz, como a função muda de empresa para empresa e se ela combina com você.",
+        "en": "Two weeks of reading before any course. You come out knowing what an FDE does, how the role changes from company to company, and whether it suits you."
+      },
+      "courses": [
+        {
+          "code": "FDE-001",
+          "hours": 6,
+          "kind": "required",
+          "title": {
+            "pt": "Introdução à profissão",
+            "en": "Introduction to the profession"
+          },
+          "why": {
+            "pt": "A função nasceu na Palantir e hoje aparece em empresas de IA com escopos bem diferentes. Leia antes de investir meses.",
+            "en": "The role was born at Palantir and now shows up at AI companies with very different scopes. Read before investing months."
+          },
+          "deliverable": {
+            "pt": "Uma página, em inglês: por que você quer ser FDE e em que tipo de empresa (laboratório de IA, startup de agentes, plataforma de dados).",
+            "en": "One page, in English: why you want to be an FDE and at what kind of company (AI lab, agent startup, data platform)."
+          },
+          "resources": [
+            {
+              "inst": "The Pragmatic Engineer",
+              "title": {
+                "pt": "What are Forward Deployed Engineers, and why are they so in demand?",
+                "en": "What are Forward Deployed Engineers, and why are they so in demand?"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
+              "note": {
+                "pt": "O melhor panorama. Leia primeiro.",
+                "en": "The best overview. Read it first."
+              }
+            },
+            {
+              "inst": "Palantir",
+              "title": {
+                "pt": "A Day in the Life of a Palantir Forward Deployed Software Engineer",
+                "en": "A Day in the Life of a Palantir Forward Deployed Software Engineer"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1",
+              "note": {
+                "pt": "A origem da função, contada por quem a criou.",
+                "en": "The origin of the role, told by the company that created it."
+              }
+            },
+            {
+              "inst": "a16z",
+              "title": {
+                "pt": "Trading Margin for Moat: why the FDE is the hottest job in startups",
+                "en": "Trading Margin for Moat: why the FDE is the hottest job in startups"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://a16z.com/services-led-growth/",
+              "note": {
+                "pt": "O lado do negócio: por que as startups contratam.",
+                "en": "The business side: why startups hire FDEs."
+              }
+            },
+            {
+              "inst": "First Round Review",
+              "title": {
+                "pt": "So You Want to Hire a Forward Deployed Engineer",
+                "en": "So You Want to Hire a Forward Deployed Engineer"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/",
+              "note": {
+                "pt": "Como quem contrata enxerga o perfil.",
+                "en": "How hiring managers see the profile."
+              }
+            },
+            {
+              "inst": "The Pragmatic Engineer",
+              "title": {
+                "pt": "Is the FDE role becoming less desirable?",
+                "en": "Is the FDE role becoming less desirable?"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://newsletter.pragmaticengineer.com/p/is-the-fde-role-becoming-less-desirable",
+              "note": {
+                "pt": "O contraponto. Leia para entrar de olhos abertos.",
+                "en": "The counterpoint. Read it to go in with open eyes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "name": {
+        "pt": "1º período",
+        "en": "Term 1"
+      },
+      "title": {
+        "pt": "Fundamentos",
+        "en": "Foundations"
+      },
+      "desc": {
+        "pt": "Python, terminal, SQL e algoritmos. Quem já programa pode ir direto aos problem sets; quem está começando deve fazer os cursos inteiros, começando pelo CC50.",
+        "en": "Python, the terminal, SQL and algorithms. If you already code, go straight to the problem sets; if you are starting out, take the courses in full, beginning with CS50."
+      },
+      "courses": [
+        {
+          "code": "FDE-101",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "Python para engenharia",
+            "en": "Python for engineering"
+          },
+          "why": {
+            "pt": "Python é a língua franca de IA e de quase todo SDK que você vai integrar no cliente. Quem já programa em outra linguagem faz a transição rápido.",
+            "en": "Python is the lingua franca of AI and of nearly every SDK you will integrate at a customer. If you already code in another language, the switch is quick."
+          },
+          "deliverable": {
+            "pt": "Um utilitário de linha de comando em Python que resolve um problema seu, publicado no GitHub com testes.",
+            "en": "A Python command-line utility that solves a problem of your own, published on GitHub with tests."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Programming with Python (CS50P)",
+                "en": "CS50's Introduction to Programming with Python (CS50P)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/python/",
+              "note": {
+                "pt": "Problem sets com correção automática.",
+                "en": "Problem sets with automatic grading."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Introdução à Ciência da Computação com Python, Parte 1",
+                "en": "Introdução à Ciência da Computação com Python, Parte 1"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/ciencia-computacao-python-conceitos",
+              "note": {
+                "pt": "Prof. Fabio Kon, IME-USP. Há uma Parte 2 na sequência.",
+                "en": "Prof. Fabio Kon, IME-USP. In Portuguese; Part 2 follows."
+              }
+            },
+            {
+              "inst": "Harvard · Fundação Estudar",
+              "title": {
+                "pt": "CC50, a versão em português do CS50",
+                "en": "CC50, a versão em português do CS50"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://napratica.org.br/curso-de-harvard-traduzido-cc50",
+              "note": {
+                "pt": "Comece por aqui se nunca programou.",
+                "en": "Portuguese version of CS50. Start here if you have never coded."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-102",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Terminal, Git e ferramentas",
+            "en": "Terminal, Git and tooling"
+          },
+          "why": {
+            "pt": "No cliente você trabalha em ambientes que não escolheu. Shell, SSH, depuração e automação precisam ser reflexo.",
+            "en": "At the customer you work in environments you did not choose. Shell, SSH, debugging and automation must be reflexes."
+          },
+          "deliverable": {
+            "pt": "Seus dotfiles versionados e um script que sobe seu ambiente de trabalho do zero.",
+            "en": "Your dotfiles under version control and a script that brings up your work environment from scratch."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "The Missing Semester of Your CS Education (edição 2026)",
+                "en": "The Missing Semester of Your CS Education (edição 2026)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://missing.csail.mit.edu/",
+              "note": {
+                "pt": "Nove aulas de uma hora, com exercícios.",
+                "en": "Nine one-hour lectures, with exercises."
+              }
+            },
+            {
+              "inst": "MIT · tradução da comunidade",
+              "title": {
+                "pt": "The Missing Semester, versão em português",
+                "en": "The Missing Semester, versão em português"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Notas de aula",
+                "en": "Lecture notes"
+              },
+              "url": "https://missing-semester-pt.github.io/",
+              "note": {
+                "pt": "Tradução das notas de uma edição anterior.",
+                "en": "Portuguese translation of an earlier edition's notes."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-103",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "SQL e modelagem de dados",
+            "en": "SQL and data modeling"
+          },
+          "why": {
+            "pt": "Quase todo projeto de FDE começa nos dados do cliente: bagunçados, sem documentação e em bancos diferentes.",
+            "en": "Almost every FDE project starts with the customer's data: messy, undocumented and spread across databases."
+          },
+          "deliverable": {
+            "pt": "Pegue uma base de dados pública (por exemplo, de dados.gov.br), modele, carregue e responda cinco perguntas de negócio em SQL.",
+            "en": "Take a public dataset, model it, load it and answer five business questions in SQL."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Databases with SQL",
+                "en": "CS50's Introduction to Databases with SQL"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/sql/",
+              "note": {
+                "pt": "Modelagem, consultas, índices e escala.",
+                "en": "Modeling, queries, indexes and scale."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "Data 100: Principles and Techniques of Data Science",
+                "en": "Data 100: Principles and Techniques of Data Science"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ds100.org/",
+              "note": {
+                "pt": "Limpeza e exploração de dados reais com pandas e SQL.",
+                "en": "Cleaning and exploring real data with pandas and SQL."
+              }
+            },
+            {
+              "inst": "Univesp",
+              "title": {
+                "pt": "Aulas de Banco de Dados no canal da Univesp",
+                "en": "Aulas de Banco de Dados no canal da Univesp"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Videoaulas",
+                "en": "Video lectures"
+              },
+              "url": "https://www.youtube.com/@univesp",
+              "note": {
+                "pt": "Procure a playlist de Banco de Dados da graduação em computação.",
+                "en": "In Portuguese. Look for the Databases playlist."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-104",
+          "hours": 50,
+          "kind": "required",
+          "title": {
+            "pt": "Algoritmos e estruturas de dados",
+            "en": "Algorithms and data structures"
+          },
+          "why": {
+            "pt": "Os processos seletivos de FDE mantêm a entrevista de código. Aqui é preparo de entrevista, com base sólida.",
+            "en": "FDE hiring loops keep the coding interview. This is interview prep on a solid base."
+          },
+          "deliverable": {
+            "pt": "Quarenta problemas resolvidos em Python, explicando a solução em voz alta, em inglês.",
+            "en": "Forty problems solved in Python, explaining each solution out loud in English."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.006 Introduction to Algorithms (OpenCourseWare)",
+                "en": "6.006 Introduction to Algorithms (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+              "note": {
+                "pt": "Aulas em vídeo, listas e provas com gabarito.",
+                "en": "Video lectures, problem sets and exams with solutions."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50x, semanas 3 a 5 (algoritmos, memória, estruturas de dados)",
+                "en": "CS50x, semanas 3 a 5 (algoritmos, memória, estruturas de dados)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/x/",
+              "note": {
+                "pt": "Revisão mais leve, antes do 6.006.",
+                "en": "A lighter review before 6.006."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-105",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Git e GitHub na prática",
+            "en": "Git and GitHub in practice"
+          },
+          "why": {
+            "pt": "Todo o seu trabalho no cliente passa por branches, pull requests, revisão de código e automação. E o GitHub é onde seu portfólio mora.",
+            "en": "All your work at a customer goes through branches, pull requests, code review and automation. And GitHub is where your portfolio lives."
+          },
+          "deliverable": {
+            "pt": "Um repositório seu com README em inglês, histórico de commits limpo, um pull request revisado e um workflow do GitHub Actions rodando os testes.",
+            "en": "A repository of your own with an English README, a clean commit history, a reviewed pull request and a GitHub Actions workflow running the tests."
+          },
+          "resources": [
+            {
+              "inst": "GitHub",
+              "title": {
+                "pt": "GitHub Skills",
+                "en": "GitHub Skills"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://skills.github.com/",
+              "note": {
+                "pt": "Cursos práticos dentro do próprio GitHub.",
+                "en": "Hands-on courses inside GitHub itself."
+              }
+            },
+            {
+              "inst": "Pro Git",
+              "title": {
+                "pt": "Pro Git, edição em português",
+                "en": "Pro Git, Portuguese edition"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Livro",
+                "en": "Book"
+              },
+              "url": "https://git-scm.com/book/pt-br/v2",
+              "note": {
+                "pt": "O livro de referência, gratuito. Capítulos 1 a 3 e 5.",
+                "en": "The reference book, free. Chapters 1 to 3 and 5. English edition on the same site."
+              }
+            },
+            {
+              "inst": "GitHub",
+              "title": {
+                "pt": "Documentação do GitHub Actions",
+                "en": "GitHub Actions documentation"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Documentação",
+                "en": "Docs"
+              },
+              "url": "https://docs.github.com/pt/actions",
+              "note": {
+                "pt": "Integração contínua: testes e deploy a cada push.",
+                "en": "Continuous integration: tests and deploys on every push. Switch the language at the top."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "Missing Semester: aula de controle de versão",
+                "en": "Missing Semester: version control lecture"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://missing.csail.mit.edu/",
+              "note": {
+                "pt": "Explica o modelo de dados do Git, que é o que destrava o resto.",
+                "en": "Explains Git's data model, which unlocks everything else."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-106",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Web, HTTP e redes",
+            "en": "Web, HTTP and networking"
+          },
+          "why": {
+            "pt": "Integração é a rotina do FDE. Sem entender HTTP, DNS, TLS e proxies você não consegue depurar a rede do cliente.",
+            "en": "Integration is the FDE's routine. Without HTTP, DNS, TLS and proxies you cannot debug a customer's network."
+          },
+          "deliverable": {
+            "pt": "Um texto curto explicando, passo a passo, o que acontece entre digitar uma URL e a página aparecer, com capturas das suas próprias requisições.",
+            "en": "A short write-up explaining, step by step, what happens between typing a URL and the page appearing, with captures of your own requests."
+          },
+          "resources": [
+            {
+              "inst": "MDN",
+              "title": {
+                "pt": "HTTP, guia da MDN em português",
+                "en": "HTTP, MDN guide"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Guia",
+                "en": "Guide"
+              },
+              "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP",
+              "note": {
+                "pt": "Métodos, cabeçalhos, cache, cookies e CORS.",
+                "en": "Methods, headers, caching, cookies and CORS. English version on the same site."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS144 Introduction to Computer Networking",
+                "en": "CS144 Introduction to Computer Networking"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs144.github.io/",
+              "note": {
+                "pt": "Para ir fundo: TCP/IP implementado do zero.",
+                "en": "To go deep: TCP/IP implemented from scratch."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Web Programming with Python and JavaScript",
+                "en": "CS50's Web Programming with Python and JavaScript"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/web/",
+              "note": {
+                "pt": "A web de ponta a ponta, com projetos.",
+                "en": "The web end to end, with projects."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-107",
+          "hours": 40,
+          "kind": "elective",
+          "title": {
+            "pt": "Sistemas operacionais e arquitetura",
+            "en": "Operating systems and architecture"
+          },
+          "why": {
+            "pt": "Processos, memória, arquivos e concorrência explicam a maioria dos problemas estranhos de produção.",
+            "en": "Processes, memory, files and concurrency explain most strange production problems."
+          },
+          "deliverable": {
+            "pt": "Os dois primeiros labs de um dos cursos.",
+            "en": "The first two labs of one of the courses."
+          },
+          "resources": [
+            {
+              "inst": "Carnegie Mellon",
+              "title": {
+                "pt": "15-213 Introduction to Computer Systems",
+                "en": "15-213 Introduction to Computer Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.cs.cmu.edu/~213/",
+              "note": {
+                "pt": "O curso do livro CS:APP, com os labs clássicos.",
+                "en": "The CS:APP course, with the classic labs."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.1810 Operating System Engineering",
+                "en": "6.1810 Operating System Engineering"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pdos.csail.mit.edu/6.1810/",
+              "note": {
+                "pt": "Um sistema operacional pequeno, lido e modificado por você.",
+                "en": "A small operating system that you read and modify."
+              }
+            },
+            {
+              "inst": "Univesp",
+              "title": {
+                "pt": "Aulas de Sistemas Operacionais no canal da Univesp",
+                "en": "Univesp Operating Systems lectures"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.youtube.com/@univesp",
+              "note": {
+                "pt": "Procure a playlist de Sistemas Operacionais.",
+                "en": "In Portuguese. Look for the Operating Systems playlist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": {
+        "pt": "2º período",
+        "en": "Term 2"
+      },
+      "title": {
+        "pt": "Sistemas em produção",
+        "en": "Systems in production"
+      },
+      "desc": {
+        "pt": "Como sistemas grandes funcionam e falham. O FDE é quem depura a integração às três da tarde, com o cliente olhando.",
+        "en": "How large systems work and fail. The FDE is the one debugging the integration at 3 pm with the customer watching."
+      },
+      "courses": [
+        {
+          "code": "FDE-201",
+          "hours": 70,
+          "kind": "required",
+          "title": {
+            "pt": "Sistemas distribuídos",
+            "en": "Distributed systems"
+          },
+          "why": {
+            "pt": "Filas, replicação, consistência e falhas parciais aparecem em toda integração corporativa.",
+            "en": "Queues, replication, consistency and partial failure show up in every enterprise integration."
+          },
+          "deliverable": {
+            "pt": "Labs 1 e 2 concluídos. Os demais são crédito extra.",
+            "en": "Labs 1 and 2 done. The rest is extra credit."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.5840 Distributed Systems",
+                "en": "6.5840 Distributed Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pdos.csail.mit.edu/6.824/",
+              "note": {
+                "pt": "Aulas, artigos e os famosos labs em Go (MapReduce, Raft).",
+                "en": "Lectures, papers and the famous Go labs (MapReduce, Raft)."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-202",
+          "hours": 60,
+          "kind": "elective",
+          "title": {
+            "pt": "Bancos de dados por dentro",
+            "en": "Database internals"
+          },
+          "why": {
+            "pt": "Para quando o gargalo do cliente for o banco e você precisar explicar o porquê.",
+            "en": "For when the customer's bottleneck is the database and you need to explain why."
+          },
+          "deliverable": {
+            "pt": "Um relatório de otimização: uma consulta lenta, o plano de execução e a correção medida.",
+            "en": "An optimization report: one slow query, its execution plan and the measured fix."
+          },
+          "resources": [
+            {
+              "inst": "Carnegie Mellon",
+              "title": {
+                "pt": "15-445/645 Intro to Database Systems (Fall 2025)",
+                "en": "15-445/645 Intro to Database Systems (Fall 2025)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://15445.courses.cs.cmu.edu/fall2025/",
+              "note": {
+                "pt": "Aulas do Andy Pavlo no YouTube, com projetos.",
+                "en": "Andy Pavlo's lectures on YouTube, with projects."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.5830 Database Systems",
+                "en": "6.5830 Database Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://dsg.csail.mit.edu/6.5830/",
+              "note": {
+                "pt": "Leituras e labs, sem vídeo.",
+                "en": "Readings and labs, no video."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-203",
+          "hours": 30,
+          "kind": "elective",
+          "title": {
+            "pt": "Projeto de sistemas",
+            "en": "System design"
+          },
+          "why": {
+            "pt": "Dá vocabulário para discutir arquitetura com o time do cliente.",
+            "en": "Gives you the vocabulary to discuss architecture with the customer's team."
+          },
+          "deliverable": {
+            "pt": "Um design doc de duas páginas para um sistema que você já operou.",
+            "en": "A two-page design doc for a system you have operated."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.033 Computer System Engineering (OpenCourseWare)",
+                "en": "6.033 Computer System Engineering (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+              "note": {
+                "pt": "Leitura crítica de artigos clássicos de sistemas.",
+                "en": "Critical reading of classic systems papers."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-204",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Segurança",
+            "en": "Security"
+          },
+          "why": {
+            "pt": "Você vai manipular dados sensíveis dentro da rede de outra empresa. Erro aqui encerra contrato.",
+            "en": "You will handle sensitive data inside another company's network. A mistake here ends the contract."
+          },
+          "deliverable": {
+            "pt": "Um checklist de segurança para implantar software no ambiente de um cliente.",
+            "en": "A security checklist for deploying software into a customer environment."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Cybersecurity",
+                "en": "CS50's Introduction to Cybersecurity"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/cybersecurity/",
+              "note": {
+                "pt": "Contas, dados, sistemas, software e privacidade.",
+                "en": "Accounts, data, systems, software and privacy."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2i",
+      "name": {
+        "pt": "3º período",
+        "en": "Term 3"
+      },
+      "title": {
+        "pt": "Infraestrutura e integração",
+        "en": "Infrastructure and integration"
+      },
+      "desc": {
+        "pt": "Onde o software roda e como ele conversa com o resto. O FDE costuma ser quem sobe o ambiente, automatiza o deploy e liga o produto aos sistemas do cliente.",
+        "en": "Where software runs and how it talks to everything else. The FDE is often the one who stands up the environment, automates the deploy and wires the product into the customer's systems."
+      },
+      "courses": [
+        {
+          "code": "FDE-211",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "Linux, containers e Kubernetes",
+            "en": "Linux, containers and Kubernetes"
+          },
+          "why": {
+            "pt": "A maior parte dos ambientes de cliente é Linux com containers. Você precisa empacotar, subir e depurar sem ajuda.",
+            "en": "Most customer environments are Linux with containers. You need to package, run and debug on your own."
+          },
+          "deliverable": {
+            "pt": "Uma aplicação sua em container, com Docker Compose para desenvolvimento e implantada num cluster Kubernetes local.",
+            "en": "An application of yours in a container, with Docker Compose for development and deployed to a local Kubernetes cluster."
+          },
+          "resources": [
+            {
+              "inst": "Linux Foundation",
+              "title": {
+                "pt": "Introduction to Linux (LFS101)",
+                "en": "Introduction to Linux (LFS101)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+              "note": {
+                "pt": "Gratuito como ouvinte.",
+                "en": "Free to audit."
+              }
+            },
+            {
+              "inst": "Docker",
+              "title": {
+                "pt": "Docker: Get started",
+                "en": "Docker: Get started"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Tutorial",
+                "en": "Tutorial"
+              },
+              "url": "https://docs.docker.com/get-started/",
+              "note": {
+                "pt": "O tutorial oficial, do primeiro container ao Compose.",
+                "en": "The official tutorial, from the first container to Compose."
+              }
+            },
+            {
+              "inst": "Kubernetes",
+              "title": {
+                "pt": "Kubernetes Básico, tutorial em português",
+                "en": "Kubernetes Basics tutorial"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Tutorial",
+                "en": "Tutorial"
+              },
+              "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
+              "note": {
+                "pt": "Tutorial interativo oficial.",
+                "en": "Official interactive tutorial. English version on the same site."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-212",
+          "hours": 30,
+          "kind": "required",
+          "title": {
+            "pt": "Nuvem, infraestrutura como código e CI/CD",
+            "en": "Cloud, infrastructure as code and CI/CD"
+          },
+          "why": {
+            "pt": "Ambiente criado à mão não se repete. No cliente, tudo precisa ser recriável e auditável.",
+            "en": "A hand-built environment cannot be reproduced. At a customer, everything must be re-creatable and auditable."
+          },
+          "deliverable": {
+            "pt": "A infraestrutura de um projeto seu descrita em Terraform e um pipeline que testa e implanta a cada merge.",
+            "en": "The infrastructure of one of your projects described in Terraform and a pipeline that tests and deploys on every merge."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS349D Cloud Computing Technology",
+                "en": "CS349D Cloud Computing Technology"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://web.stanford.edu/class/cs349d/",
+              "note": {
+                "pt": "Seminário com os artigos que formaram a nuvem.",
+                "en": "A seminar on the papers that shaped the cloud."
+              }
+            },
+            {
+              "inst": "HashiCorp",
+              "title": {
+                "pt": "Tutoriais de Terraform",
+                "en": "Terraform tutorials"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Tutorial",
+                "en": "Tutorial"
+              },
+              "url": "https://developer.hashicorp.com/terraform/tutorials",
+              "note": {
+                "pt": "Infraestrutura como código, passo a passo.",
+                "en": "Infrastructure as code, step by step."
+              }
+            },
+            {
+              "inst": "GitHub",
+              "title": {
+                "pt": "Documentação do GitHub Actions",
+                "en": "GitHub Actions documentation"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Documentação",
+                "en": "Docs"
+              },
+              "url": "https://docs.github.com/pt/actions",
+              "note": {
+                "pt": "O pipeline, continuando a FDE-105.",
+                "en": "The pipeline, continuing from FDE-105."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-213",
+          "hours": 20,
+          "kind": "elective",
+          "title": {
+            "pt": "Observabilidade e confiabilidade",
+            "en": "Observability and reliability"
+          },
+          "why": {
+            "pt": "Quando algo quebra no cliente, logs, métricas e traces são o que separa dez minutos de dois dias.",
+            "en": "When something breaks at a customer, logs, metrics and traces are the difference between ten minutes and two days."
+          },
+          "deliverable": {
+            "pt": "Um serviço seu com logs estruturados, métricas, um alerta e um postmortem escrito de um incidente real ou simulado.",
+            "en": "A service of yours with structured logs, metrics, one alert and a written postmortem of a real or simulated incident."
+          },
+          "resources": [
+            {
+              "inst": "Google",
+              "title": {
+                "pt": "Site Reliability Engineering (livro)",
+                "en": "Site Reliability Engineering (book)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Livro",
+                "en": "Book"
+              },
+              "url": "https://sre.google/sre-book/table-of-contents/",
+              "note": {
+                "pt": "Gratuito online. Leia os capítulos de SLOs, monitoramento e postmortems.",
+                "en": "Free online. Read the chapters on SLOs, monitoring and postmortems."
+              }
+            },
+            {
+              "inst": "OpenTelemetry",
+              "title": {
+                "pt": "Documentação do OpenTelemetry",
+                "en": "OpenTelemetry documentation"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Documentação",
+                "en": "Docs"
+              },
+              "url": "https://opentelemetry.io/docs/",
+              "note": {
+                "pt": "O padrão aberto de instrumentação.",
+                "en": "The open instrumentation standard."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-214",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "APIs e integrações",
+            "en": "APIs and integrations"
+          },
+          "why": {
+            "pt": "REST, autenticação, webhooks e limites de taxa: é assim que o produto se liga aos sistemas do cliente.",
+            "en": "REST, authentication, webhooks and rate limits: this is how the product connects to the customer's systems."
+          },
+          "deliverable": {
+            "pt": "Uma integração entre dois serviços reais com OAuth, webhook, retentativa idempotente e tratamento de limite de taxa.",
+            "en": "An integration between two real services with OAuth, a webhook, idempotent retries and rate-limit handling."
+          },
+          "resources": [
+            {
+              "inst": "Google",
+              "title": {
+                "pt": "API Design Guide",
+                "en": "API Design Guide"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Guia",
+                "en": "Guide"
+              },
+              "url": "https://cloud.google.com/apis/design",
+              "note": {
+                "pt": "Como APIs bem feitas são desenhadas.",
+                "en": "How well-made APIs are designed."
+              }
+            },
+            {
+              "inst": "Okta",
+              "title": {
+                "pt": "OAuth 2.0 Simplified",
+                "en": "OAuth 2.0 Simplified"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Guia",
+                "en": "Guide"
+              },
+              "url": "https://www.oauth.com/",
+              "note": {
+                "pt": "OAuth explicado para quem implementa.",
+                "en": "OAuth explained for implementers."
+              }
+            },
+            {
+              "inst": "OWASP",
+              "title": {
+                "pt": "API Security Top 10",
+                "en": "API Security Top 10"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Referência",
+                "en": "Reference"
+              },
+              "url": "https://owasp.org/API-Security/",
+              "note": {
+                "pt": "As falhas mais comuns em APIs.",
+                "en": "The most common API flaws."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2d",
+      "name": {
+        "pt": "4º período",
+        "en": "Term 4"
+      },
+      "title": {
+        "pt": "Interface e Design System",
+        "en": "Interface and design systems"
+      },
+      "desc": {
+        "pt": "FDEs constroem telas o tempo todo: painéis, ferramentas internas, demos. Um design system é o que permite entregar interface boa em dias.",
+        "en": "FDEs build screens all the time: dashboards, internal tools, demos. A design system is what lets you ship good interface in days."
+      },
+      "courses": [
+        {
+          "code": "FDE-221",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "Front-end moderno",
+            "en": "Modern front end"
+          },
+          "why": {
+            "pt": "React, TypeScript e Next.js são o caminho mais curto entre uma ideia e algo que o cliente consegue usar.",
+            "en": "React, TypeScript and Next.js are the shortest path from an idea to something the customer can use."
+          },
+          "deliverable": {
+            "pt": "Uma ferramenta interna pequena, com login e uma tela de dados, publicada na web.",
+            "en": "A small internal tool, with login and one data screen, published on the web."
+          },
+          "resources": [
+            {
+              "inst": "React",
+              "title": {
+                "pt": "Aprenda React, documentação em português",
+                "en": "Learn React"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Tutorial",
+                "en": "Tutorial"
+              },
+              "url": "https://pt-br.react.dev/learn",
+              "note": {
+                "pt": "O tutorial oficial, traduzido.",
+                "en": "The official tutorial. English version at react.dev/learn."
+              }
+            },
+            {
+              "inst": "Vercel",
+              "title": {
+                "pt": "Learn Next.js",
+                "en": "Learn Next.js"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://nextjs.org/learn",
+              "note": {
+                "pt": "Curso oficial, construindo um painel completo.",
+                "en": "Official course, building a full dashboard."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS142 Web Applications",
+                "en": "CS142 Web Applications"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://web.stanford.edu/class/cs142/",
+              "note": {
+                "pt": "Fundamentos de aplicações web, com projetos.",
+                "en": "Web application fundamentals, with projects."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-222",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Design Systems",
+            "en": "Design systems"
+          },
+          "why": {
+            "pt": "Tokens, componentes e padrões reutilizáveis: você para de decidir cor e espaçamento a cada tela e entrega com consistência.",
+            "en": "Tokens, components and reusable patterns: you stop deciding color and spacing on every screen and ship consistently."
+          },
+          "deliverable": {
+            "pt": "Um mini design system seu: tokens de cor, tipografia e espaçamento, seis componentes documentados no Storybook e uma tela montada só com eles.",
+            "en": "A mini design system of your own: color, type and spacing tokens, six components documented in Storybook, and one screen built only from them."
+          },
+          "resources": [
+            {
+              "inst": "Brad Frost",
+              "title": {
+                "pt": "Atomic Design",
+                "en": "Atomic Design"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Livro",
+                "en": "Book"
+              },
+              "url": "https://atomicdesign.bradfrost.com/",
+              "note": {
+                "pt": "O livro que organizou a ideia, gratuito online.",
+                "en": "The book that organized the idea, free online."
+              }
+            },
+            {
+              "inst": "Storybook",
+              "title": {
+                "pt": "Design Systems for Developers",
+                "en": "Design Systems for Developers"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Tutorial",
+                "en": "Tutorial"
+              },
+              "url": "https://storybook.js.org/tutorials/design-systems-for-developers/",
+              "note": {
+                "pt": "Construir, testar e publicar uma biblioteca de componentes.",
+                "en": "Build, test and publish a component library."
+              }
+            },
+            {
+              "inst": "Governo Federal",
+              "title": {
+                "pt": "Padrão Digital de Governo (Design System do gov.br)",
+                "en": "gov.br Design System"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Referência",
+                "en": "Reference"
+              },
+              "url": "https://www.gov.br/ds",
+              "note": {
+                "pt": "Um design system real e aberto, em português, para estudar por dentro.",
+                "en": "A real, open design system in Portuguese to study from the inside."
+              }
+            },
+            {
+              "inst": "Google",
+              "title": {
+                "pt": "Material Design 3",
+                "en": "Material Design 3"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Referência",
+                "en": "Reference"
+              },
+              "url": "https://m3.material.io/",
+              "note": {
+                "pt": "Referência de fundamentos, componentes e tokens.",
+                "en": "Reference for foundations, components and tokens."
+              }
+            },
+            {
+              "inst": "Design Tokens Community Group",
+              "title": {
+                "pt": "Design Tokens",
+                "en": "Design Tokens"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Referência",
+                "en": "Reference"
+              },
+              "url": "https://www.designtokens.org/",
+              "note": {
+                "pt": "O formato aberto de tokens de design.",
+                "en": "The open design token format."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-223",
+          "hours": 20,
+          "kind": "elective",
+          "title": {
+            "pt": "Usabilidade e acessibilidade",
+            "en": "Usability and accessibility"
+          },
+          "why": {
+            "pt": "A ferramenta só gera valor se as pessoas do cliente conseguirem usá-la, todas elas.",
+            "en": "The tool only creates value if the customer's people can use it, all of them."
+          },
+          "deliverable": {
+            "pt": "Uma avaliação de usabilidade e acessibilidade de uma tela sua, com cinco problemas encontrados e corrigidos.",
+            "en": "A usability and accessibility review of one of your screens, with five problems found and fixed."
+          },
+          "resources": [
+            {
+              "inst": "W3C",
+              "title": {
+                "pt": "Digital Accessibility Foundations",
+                "en": "Digital Accessibility Foundations"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.w3.org/WAI/courses/foundations-course/",
+              "note": {
+                "pt": "Curso gratuito da iniciativa de acessibilidade do W3C.",
+                "en": "Free course from the W3C accessibility initiative."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.831 User Interface Design and Implementation (OpenCourseWare)",
+                "en": "6.831 User Interface Design and Implementation (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
+              "note": {
+                "pt": "Princípios de projeto de interface e avaliação com usuários.",
+                "en": "Interface design principles and user evaluation."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": {
+        "pt": "5º período",
+        "en": "Term 5"
+      },
+      "title": {
+        "pt": "IA e modelos de linguagem",
+        "en": "AI and language models"
+      },
+      "desc": {
+        "pt": "Quase toda vaga de FDE hoje é em empresa de IA. Você precisa entender o modelo o suficiente para saber o que ele faz bem, o que faz mal e como medir.",
+        "en": "Almost every FDE opening today is at an AI company. You need to understand the model well enough to know what it does well, what it does badly, and how to measure it."
+      },
+      "courses": [
+        {
+          "code": "FDE-301",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Deep learning essencial",
+            "en": "Deep learning essentials"
+          },
+          "why": {
+            "pt": "A base mínima para acompanhar o restante do período.",
+            "en": "The minimum base to follow the rest of the term."
+          },
+          "deliverable": {
+            "pt": "Os três labs do 6.S191.",
+            "en": "The three 6.S191 labs."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.S191 Introduction to Deep Learning",
+                "en": "6.S191 Introduction to Deep Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://introtodeeplearning.com/",
+              "note": {
+                "pt": "Nove aulas e três labs no Colab, refeito todo ano.",
+                "en": "Nine lectures and three Colab labs, rebuilt every year."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS229 Machine Learning",
+                "en": "CS229 Machine Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs229.stanford.edu/",
+              "note": {
+                "pt": "Para aprofundar a matemática. Opcional.",
+                "en": "To go deeper on the math. Optional."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-302",
+          "hours": 45,
+          "kind": "required",
+          "title": {
+            "pt": "Transformers e LLMs",
+            "en": "Transformers and LLMs"
+          },
+          "why": {
+            "pt": "Tokenização, atenção, treino, ajuste fino, RAG e avaliação: o vocabulário diário da função.",
+            "en": "Tokenization, attention, training, fine-tuning, RAG and evaluation: the daily vocabulary of the role."
+          },
+          "deliverable": {
+            "pt": "Um RAG sobre documentos públicos em português, com um conjunto de avaliação de 50 perguntas.",
+            "en": "A RAG system over public documents, with a 50-question evaluation set."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CME 295 Transformers & Large Language Models",
+                "en": "CME 295 Transformers & Large Language Models"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cme295.stanford.edu/",
+              "note": {
+                "pt": "Nove aulas no YouTube. Comece por aqui.",
+                "en": "Nine lectures on YouTube. Start here."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS224N Natural Language Processing with Deep Learning",
+                "en": "CS224N Natural Language Processing with Deep Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://web.stanford.edu/class/cs224n/",
+              "note": {
+                "pt": "O curso clássico, mais longo e mais fundo.",
+                "en": "The classic course, longer and deeper."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Processamento Neural de Linguagem Natural em Português I",
+                "en": "Processamento Neural de Linguagem Natural em Português I"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/processamento-neural-linguagem-natural-em-portugues-i",
+              "note": {
+                "pt": "IME-USP e C4AI, com exemplos em português brasileiro.",
+                "en": "IME-USP and C4AI, in Portuguese with Brazilian Portuguese examples."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS336 Language Modeling from Scratch",
+                "en": "CS336 Language Modeling from Scratch"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs336.stanford.edu/",
+              "note": {
+                "pt": "Avançado: construir um LLM inteiro. Crédito extra.",
+                "en": "Advanced: build a whole LLM. Extra credit."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-303",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "IA aplicada com Python",
+            "en": "Applied AI with Python"
+          },
+          "why": {
+            "pt": "Busca, otimização e aprendizado, implementados na mão.",
+            "en": "Search, optimization and learning, implemented by hand."
+          },
+          "deliverable": {
+            "pt": "Os projetos do curso no seu GitHub.",
+            "en": "The course projects on your GitHub."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Artificial Intelligence with Python",
+                "en": "CS50's Introduction to Artificial Intelligence with Python"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/ai/",
+              "note": {
+                "pt": "Projetos práticos a cada semana.",
+                "en": "Hands-on projects every week."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-304",
+          "hours": 10,
+          "kind": "elective",
+          "title": {
+            "pt": "Seminário: fronteira da área",
+            "en": "Seminar: the frontier"
+          },
+          "why": {
+            "pt": "Para conversar de igual para igual com clientes que acompanham as novidades.",
+            "en": "So you can talk as a peer with customers who follow the news."
+          },
+          "deliverable": {
+            "pt": "Resumo de uma página de três palestras, em inglês.",
+            "en": "A one-page summary of three talks, in English."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS25 Transformers United",
+                "en": "CS25 Transformers United"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Seminário",
+                "en": "Seminar"
+              },
+              "url": "https://web.stanford.edu/class/cs25/",
+              "note": {
+                "pt": "Palestras de pesquisadores, gravadas e abertas.",
+                "en": "Researcher talks, recorded and open."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": {
+        "pt": "6º período",
+        "en": "Term 6"
+      },
+      "title": {
+        "pt": "Agentes e engenharia de IA",
+        "en": "Agents and AI engineering"
+      },
+      "desc": {
+        "pt": "O núcleo técnico da função em 2026: construir, avaliar e colocar agentes em produção dentro do ambiente de um cliente.",
+        "en": "The technical core of the role in 2026: building, evaluating and shipping agents inside a customer's environment."
+      },
+      "courses": [
+        {
+          "code": "FDE-401",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "Agentes de IA",
+            "en": "AI agents"
+          },
+          "why": {
+            "pt": "Raciocínio, planejamento, ferramentas, memória e segurança de agentes.",
+            "en": "Reasoning, planning, tools, memory and agent safety."
+          },
+          "deliverable": {
+            "pt": "Um agente que resolve uma tarefa real de ponta a ponta, com log de cada decisão.",
+            "en": "An agent that solves a real task end to end, logging every decision."
+          },
+          "resources": [
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "LLM Agents MOOC (Fall 2024)",
+                "en": "LLM Agents MOOC (Fall 2024)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://llmagents-learning.org/f24",
+              "note": {
+                "pt": "Comece por este.",
+                "en": "Start with this one."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "Agentic AI MOOC (Fall 2025)",
+                "en": "Agentic AI MOOC (Fall 2025)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://agenticai-learning.org/f25",
+              "note": {
+                "pt": "A continuação: projeto, avaliação e implantação.",
+                "en": "The follow-up: design, evaluation and deployment."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS329A Self-Improving AI Agents",
+                "en": "CS329A Self-Improving AI Agents"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://cs329a.stanford.edu/",
+              "note": {
+                "pt": "Lista de artigos por tema.",
+                "en": "Paper list by topic."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-402",
+          "hours": 30,
+          "kind": "required",
+          "title": {
+            "pt": "Desenvolvimento de software com agentes",
+            "en": "Software development with agents"
+          },
+          "why": {
+            "pt": "FDEs entregam rápido porque programam com agentes de código. É habilidade cobrada em entrevista.",
+            "en": "FDEs ship fast because they code with coding agents. It is tested in interviews."
+          },
+          "deliverable": {
+            "pt": "As tarefas do CS146S.",
+            "en": "The CS146S assignments."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS146S The Modern Software Developer",
+                "en": "CS146S The Modern Software Developer"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://themodernsoftware.dev/",
+              "note": {
+                "pt": "Aulas, slides e tarefas públicas.",
+                "en": "Public lectures, slides and assignments."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS224G Programming AI Apps in the LLM Age",
+                "en": "CS224G Programming AI Apps in the LLM Age"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Slides",
+                "en": "Slides"
+              },
+              "url": "https://web.stanford.edu/class/cs224g/",
+              "note": {
+                "pt": "Padrões de aplicações com LLM.",
+                "en": "LLM application patterns."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-403",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "APIs de modelos, tool use e MCP",
+            "en": "Model APIs, tool use and MCP"
+          },
+          "why": {
+            "pt": "A parte de mão na massa: conectar um modelo aos sistemas do cliente.",
+            "en": "The hands-on part: connecting a model to the customer's systems."
+          },
+          "deliverable": {
+            "pt": "Um servidor MCP que expõe um sistema que você conhece bem, como uma API interna ou uma base de dados.",
+            "en": "An MCP server exposing a system you know well, such as an internal API or a database."
+          },
+          "resources": [
+            {
+              "inst": "Anthropic",
+              "title": {
+                "pt": "Anthropic Academy: Building with the Claude API, MCP, Agent Skills",
+                "en": "Anthropic Academy: Building with the Claude API, MCP, Agent Skills"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://anthropic.skilljar.com/",
+              "note": {
+                "pt": "Material da indústria, gratuito e com certificado.",
+                "en": "Industry material, free and with a certificate."
+              }
+            },
+            {
+              "inst": "Anthropic",
+              "title": {
+                "pt": "Building Effective Agents",
+                "en": "Building Effective Agents"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://www.anthropic.com/engineering/building-effective-agents",
+              "note": {
+                "pt": "Padrões de arquitetura de agentes.",
+                "en": "Agent architecture patterns."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-404",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "IA em produção e avaliação",
+            "en": "AI in production and evaluation"
+          },
+          "why": {
+            "pt": "Demo é fácil. O trabalho do FDE é fazer funcionar todos os dias, e provar com números.",
+            "en": "Demos are easy. The FDE's job is to make it work every day, and prove it with numbers."
+          },
+          "deliverable": {
+            "pt": "Seu agente da FDE-401 implantado, com avaliação automatizada e painel de custo e latência.",
+            "en": "Your FDE-401 agent deployed, with automated evals and a cost and latency dashboard."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS329S Machine Learning Systems Design",
+                "en": "CS329S Machine Learning Systems Design"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Notas de aula",
+                "en": "Lecture notes"
+              },
+              "url": "https://stanford-cs329s.github.io/",
+              "note": {
+                "pt": "Dados, implantação e monitoramento.",
+                "en": "Data, deployment and monitoring."
+              }
+            },
+            {
+              "inst": "Full Stack Deep Learning",
+              "title": {
+                "pt": "LLM Bootcamp",
+                "en": "LLM Bootcamp"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+              "note": {
+                "pt": "Curso nascido em Berkeley, voltado a produto.",
+                "en": "A course born at Berkeley, product-focused."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": {
+        "pt": "7º período",
+        "en": "Term 7"
+      },
+      "title": {
+        "pt": "Cliente, comunicação e negócio",
+        "en": "Customer, communication and business"
+      },
+      "desc": {
+        "pt": "O que separa um FDE de um bom engenheiro de backend. Metade da função é entender o problema de alguém que não fala a sua língua técnica.",
+        "en": "What separates an FDE from a good backend engineer. Half the job is understanding the problem of someone who doesn't speak your technical language."
+      },
+      "courses": [
+        {
+          "code": "FDE-501",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "Falar e apresentar",
+            "en": "Speaking and presenting"
+          },
+          "why": {
+            "pt": "Você vai apresentar para diretoria, defender escopo e explicar falhas.",
+            "en": "You will present to executives, defend scope and explain failures."
+          },
+          "deliverable": {
+            "pt": "Uma demo técnica de cinco minutos, gravada em inglês, para um público não técnico.",
+            "en": "A five-minute technical demo, recorded in English, for a non-technical audience."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "How to Speak, Patrick Winston",
+                "en": "How to Speak, Patrick Winston"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Aula",
+                "en": "Lecture"
+              },
+              "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+              "note": {
+                "pt": "Uma hora. Assista duas vezes.",
+                "en": "One hour. Watch it twice."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "Rhetoric: The Art of Persuasive Writing and Public Speaking",
+                "en": "Rhetoric: The Art of Persuasive Writing and Public Speaking"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pll.harvard.edu/course/rhetoric-art-persuasive-writing-and-public-speaking",
+              "note": {
+                "pt": "Gratuito como ouvinte no edX.",
+                "en": "Free to audit on edX."
+              }
+            },
+            {
+              "inst": "Stanford GSB",
+              "title": {
+                "pt": "Think Fast, Talk Smart",
+                "en": "Think Fast, Talk Smart"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Podcast",
+                "en": "Podcast"
+              },
+              "url": "https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast",
+              "note": {
+                "pt": "Comunicação espontânea, em episódios curtos.",
+                "en": "Spontaneous communication, in short episodes."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-502",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "Negociação e gestão de projeto",
+            "en": "Negotiation and project management"
+          },
+          "why": {
+            "pt": "Escopo, prazo e expectativa são negociados toda semana.",
+            "en": "Scope, deadline and expectations are negotiated every week."
+          },
+          "deliverable": {
+            "pt": "Um documento de escopo de uma página para um projeto fictício: o que entra, o que não entra, como medir sucesso.",
+            "en": "A one-page scope document for a fictional project: what is in, what is out, how success is measured."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "Program on Negotiation: relatórios gratuitos",
+                "en": "Program on Negotiation: relatórios gratuitos"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://www.pon.harvard.edu/",
+              "note": {
+                "pt": "Material do Harvard Law School.",
+                "en": "Material from Harvard Law School."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Cursos da USP no Coursera, incluindo Gestão de Projetos",
+                "en": "Cursos da USP no Coursera, incluindo Gestão de Projetos"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/usp",
+              "note": {
+                "pt": "Procure Introdução aos Princípios e Práticas da Gestão de Projetos.",
+                "en": "In Portuguese. Look for the project management course."
+              }
+            },
+            {
+              "inst": "FGV",
+              "title": {
+                "pt": "Cursos gratuitos da FGV",
+                "en": "Cursos gratuitos da FGV"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://educacao-executiva.fgv.br/cursos/gratuitos",
+              "note": {
+                "pt": "Há opções curtas de negociação e gestão.",
+                "en": "In Portuguese. Short negotiation and management options."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-503",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Produto e startups",
+            "en": "Product and startups"
+          },
+          "why": {
+            "pt": "O FDE leva o que aprende no cliente de volta para o produto. Precisa pensar como fundador.",
+            "en": "The FDE brings what they learn at the customer back to the product. You need to think like a founder."
+          },
+          "deliverable": {
+            "pt": "Entreviste três pessoas sobre um problema do trabalho delas e escreva o que descobriu.",
+            "en": "Interview three people about a problem in their work and write up what you found."
+          },
+          "resources": [
+            {
+              "inst": "Stanford · Y Combinator",
+              "title": {
+                "pt": "How to Start a Startup (CS183B)",
+                "en": "How to Start a Startup (CS183B)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://startupclass.samaltman.com/",
+              "note": {
+                "pt": "Vinte aulas dadas em Stanford.",
+                "en": "Twenty lectures given at Stanford."
+              }
+            },
+            {
+              "inst": "Y Combinator",
+              "title": {
+                "pt": "Startup School",
+                "en": "Startup School"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.startupschool.org/",
+              "note": {
+                "pt": "Currículo aberto da YC.",
+                "en": "YC's open curriculum."
+              }
+            },
+            {
+              "inst": "Unicamp",
+              "title": {
+                "pt": "Cursos da Unicamp no Coursera",
+                "en": "Cursos da Unicamp no Coursera"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/unicamp",
+              "note": {
+                "pt": "Opções em português de empreendedorismo e inovação.",
+                "en": "Portuguese options on entrepreneurship and innovation."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": {
+        "pt": "8º período",
+        "en": "Term 8"
+      },
+      "title": {
+        "pt": "Conclusão e mercado",
+        "en": "Capstone and job market"
+      },
+      "desc": {
+        "pt": "O trabalho de conclusão é uma implantação de verdade. É ele que você mostra na entrevista.",
+        "en": "The capstone is a real deployment. It is what you show in the interview."
+      },
+      "courses": [
+        {
+          "code": "FDE-601",
+          "hours": 80,
+          "kind": "required",
+          "title": {
+            "pt": "Trabalho de conclusão: uma implantação real",
+            "en": "Capstone: a real deployment"
+          },
+          "why": {
+            "pt": "Encontre um cliente de verdade (uma ONG, um pequeno negócio, uma área da sua empresa) e resolva um problema dele com IA, do diagnóstico à entrega.",
+            "en": "Find a real customer (a nonprofit, a small business, a team at your company) and solve one of their problems with AI, from discovery to handoff."
+          },
+          "deliverable": {
+            "pt": "Repositório, documento de escopo, relatório de avaliação e um vídeo de demonstração em inglês.",
+            "en": "Repository, scope document, evaluation report and a demo video in English."
+          },
+          "resources": [
+            {
+              "inst": "Roteiro",
+              "title": {
+                "pt": "Diagnóstico → escopo → protótipo em uma semana → implantação → avaliação → documento de passagem",
+                "en": "Discovery → scope → one-week prototype → deployment → evaluation → handoff document"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Projeto",
+                "en": "Project"
+              },
+              "url": null,
+              "note": {
+                "pt": "Os critérios estão no fim desta página.",
+                "en": "See the graduation criteria on the home page."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-602",
+          "hours": 30,
+          "kind": "required",
+          "title": {
+            "pt": "Portfólio e processo seletivo",
+            "en": "Portfolio and hiring process"
+          },
+          "why": {
+            "pt": "As entrevistas de FDE combinam código, decomposição de um problema aberto e conversa com um cliente simulado.",
+            "en": "FDE interviews combine coding, decomposition of an open problem and a conversation with a simulated customer."
+          },
+          "deliverable": {
+            "pt": "Currículo em inglês reescrito para FDE e três simulações de entrevista gravadas.",
+            "en": "An English resume rewritten for FDE and three recorded mock interviews."
+          },
+          "resources": [
+            {
+              "inst": "a16z",
+              "title": {
+                "pt": "Vagas no portfólio da a16z",
+                "en": "Vagas no portfólio da a16z"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Vagas",
+                "en": "Jobs"
+              },
+              "url": "https://jobs.a16z.com/",
+              "note": {
+                "pt": "Leia dez descrições de FDE e marque o que se repete.",
+                "en": "Read ten FDE job descriptions and mark what repeats."
+              }
+            },
+            {
+              "inst": "Y Combinator",
+              "title": {
+                "pt": "Work at a Startup",
+                "en": "Work at a Startup"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Vagas",
+                "en": "Jobs"
+              },
+              "url": "https://www.workatastartup.com/",
+              "note": {
+                "pt": "Startups da YC contratando.",
+                "en": "YC startups hiring."
+              }
+            },
+            {
+              "inst": "The Pragmatic Engineer",
+              "title": {
+                "pt": "The Pulse: Forward deployed engineering heats up again",
+                "en": "The Pulse: Forward deployed engineering heats up again"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Artigo",
+                "en": "Article"
+              },
+              "url": "https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/",
+              "note": {
+                "pt": "Quem está contratando e por quê.",
+                "en": "Who is hiring and why."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "fde",
+      "featured": true,
+      "title": {
+        "pt": "Forward Deployed Engineering",
+        "en": "Forward Deployed Engineering"
+      },
+      "desc": {
+        "pt": "A formação completa, do fundamento à implantação no cliente. É o curso principal do site.",
+        "en": "The full program, from fundamentals to deploying at a customer. This is the site's main course."
+      },
+      "courses": [
+        "FDE-001",
+        "FDE-101",
+        "FDE-102",
+        "FDE-103",
+        "FDE-104",
+        "FDE-105",
+        "FDE-106",
+        "FDE-107",
+        "FDE-201",
+        "FDE-202",
+        "FDE-203",
+        "FDE-204",
+        "FDE-211",
+        "FDE-212",
+        "FDE-213",
+        "FDE-214",
+        "FDE-221",
+        "FDE-222",
+        "FDE-223",
+        "FDE-301",
+        "FDE-302",
+        "FDE-303",
+        "FDE-304",
+        "FDE-401",
+        "FDE-402",
+        "FDE-403",
+        "FDE-404",
+        "FDE-501",
+        "FDE-502",
+        "FDE-503",
+        "FDE-601",
+        "FDE-602"
+      ]
+    },
+    {
+      "id": "fundamentos",
+      "featured": false,
+      "title": {
+        "pt": "Fundamentos de computação",
+        "en": "Computing fundamentals"
+      },
+      "desc": {
+        "pt": "Python, terminal, SQL, algoritmos, redes e sistemas operacionais. A base para qualquer carreira em software.",
+        "en": "Python, the terminal, SQL, algorithms, networking and operating systems. The base for any software career."
+      },
+      "courses": [
+        "FDE-101",
+        "FDE-102",
+        "FDE-103",
+        "FDE-104",
+        "FDE-106",
+        "FDE-107"
+      ]
+    },
+    {
+      "id": "github",
+      "featured": false,
+      "title": {
+        "pt": "Git e GitHub",
+        "en": "Git and GitHub"
+      },
+      "desc": {
+        "pt": "Controle de versão, colaboração por pull request e automação com GitHub Actions.",
+        "en": "Version control, pull-request collaboration and automation with GitHub Actions."
+      },
+      "courses": [
+        "FDE-102",
+        "FDE-105",
+        "FDE-212"
+      ]
+    },
+    {
+      "id": "infraestrutura",
+      "featured": false,
+      "title": {
+        "pt": "Infraestrutura e nuvem",
+        "en": "Infrastructure and cloud"
+      },
+      "desc": {
+        "pt": "Linux, containers, Kubernetes, infraestrutura como código, observabilidade, integrações e segurança.",
+        "en": "Linux, containers, Kubernetes, infrastructure as code, observability, integrations and security."
+      },
+      "courses": [
+        "FDE-211",
+        "FDE-212",
+        "FDE-213",
+        "FDE-214",
+        "FDE-201",
+        "FDE-204"
+      ]
+    },
+    {
+      "id": "design-system",
+      "featured": false,
+      "title": {
+        "pt": "Front-end e Design System",
+        "en": "Front end and design systems"
+      },
+      "desc": {
+        "pt": "React e Next.js, tokens e componentes reutilizáveis, usabilidade e acessibilidade.",
+        "en": "React and Next.js, tokens and reusable components, usability and accessibility."
+      },
+      "courses": [
+        "FDE-221",
+        "FDE-222",
+        "FDE-223"
+      ]
+    },
+    {
+      "id": "ia",
+      "featured": false,
+      "title": {
+        "pt": "IA aplicada e agentes",
+        "en": "Applied AI and agents"
+      },
+      "desc": {
+        "pt": "Do deep learning essencial a agentes em produção, com avaliação.",
+        "en": "From deep learning essentials to agents in production, with evaluation."
+      },
+      "courses": [
+        "FDE-301",
+        "FDE-302",
+        "FDE-303",
+        "FDE-401",
+        "FDE-403",
+        "FDE-404"
+      ]
+    }
+  ]
+}
