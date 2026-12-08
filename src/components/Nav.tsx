@@ -18,7 +18,7 @@ export default function Nav({ locale }: { locale: Locale }) {
   const rest = path.replace(/^\/(pt|en)/, "");
   const items = [
     { href: "", label: tr(locale, "Formação FDE", "FDE program") },
-    { href: "/tracks", label: tr(locale, "Cursos", "Courses") },
+    { href: "/tracks", label: tr(locale, "Graduações", "Programs") },
     { href: "/dashboard", label: tr(locale, "Painel", "Dashboard") },
     { href: "/interviews", label: tr(locale, "Entrevistas", "Interviews") },
     { href: "/jobs", label: tr(locale, "Vagas", "Jobs") },
@@ -31,7 +31,7 @@ export default function Nav({ locale }: { locale: Locale }) {
           FDE Roadmap
         </Link>
         {items.map((i) => {
-          const active = i.href === "" ? rest === "" || rest.startsWith("/course") : rest.startsWith(i.href);
+          const active = i.href === "" ? rest === "" || rest.startsWith("/course") : i.href === "/tracks" ? rest.startsWith("/tracks") || rest.startsWith("/programs") : rest.startsWith(i.href);
           return (
             <Link key={i.href} className="item" href={`/${locale}${i.href}`} aria-current={active ? "page" : undefined}>
               {i.label}

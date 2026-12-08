@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import { type Locale, tr } from "@/lib/i18n";
-import { courses } from "@/lib/curriculum";
+import { courses, programById, programCourses, programs } from "@/lib/curriculum";
 import { replaceAll, today, update, useStore, type State } from "@/lib/store";
 import { useMounted } from "@/lib/useMounted";
 import LogForm from "./LogForm";
@@ -21,6 +21,7 @@ export default function Dashboard({ locale }: { locale: Locale }) {
   const mounted = useMounted();
   const file = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState("");
+  const [prog, setProg] = useState("fde");
   if (!mounted) return <div className="hero"><h1>{tr(locale, "Painel", "Dashboard")}</h1></div>;
 
   const now = new Date();
@@ -39,8 +40,9 @@ export default function Dashboard({ locale }: { locale: Locale }) {
   const days = new Set(st.log.map((l) => l.date));
   let streak = 0;
   for (let t = days.has(today()) ? now.getTime() : now.getTime() - DAY; days.has(iso(new Date(t))); t -= DAY) streak++;
+  const pc = programCourses(programById(prog) ?? programs[0]);
   const done = courses.filter((c) => st.done[c.code]).length;
-  const left = courses.filter((c) => c.kind === "required" && !st.done[c.code]).reduce((s, c) => s + c.hours, 0);
+  const left = pc.filter((c) => c.kind === "required" && !st.done[c.code]).reduce((s, c) => s + c.hours, 0);
   const last4 = weeks.slice(4);
   const real = last4.reduce((s, w) => s + w.hours, 0) / 4;
   // Só confia no ritmo real com pelo menos duas semanas de histórico; antes disso usa a meta.
@@ -105,6 +107,12 @@ export default function Dashboard({ locale }: { locale: Locale }) {
               ? tr(locale, `Faltam ${left} h obrigatórias. No seu ritmo das últimas quatro semanas (${r1(real)} h por semana), são cerca de ${weeksLeft} semanas.`, `${left} required hours left. At your pace over the last four weeks (${r1(real)} h per week), that is about ${weeksLeft} weeks.`)
               : tr(locale, `Faltam ${left} h obrigatórias. Ainda sem duas semanas de registros, a previsão usa sua meta de ${st.hpw} h por semana: cerca de ${weeksLeft} semanas.`, `${left} required hours left. Without two weeks of logs yet, the projection uses your ${st.hpw} h per week target: about ${weeksLeft} weeks.`)}
         </p>
+        <label className="label" htmlFor="prog">{tr(locale, "Previsão para a graduação", "Projection for the program")}</label>
+        <select id="prog" value={prog} onChange={(e) => setProg(e.target.value)} style={{ maxWidth: 360, marginBottom: 14 }}>
+          {programs.map((p) => (
+            <option key={p.id} value={p.id}>{p.title[locale]}</option>
+          ))}
+        </select>
         <label className="label" htmlFor="hpw">{tr(locale, `Meta semanal: ${st.hpw} h`, `Weekly target: ${st.hpw} h`)}</label>
         <input id="hpw" type="range" min={4} max={25} step={1} value={st.hpw} style={{ width: "100%", accentColor: "var(--accent)" }}
           onChange={(e) => update((s) => ({ ...s, hpw: Number(e.target.value) }))} />

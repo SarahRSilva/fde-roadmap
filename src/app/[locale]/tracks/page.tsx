@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale, tr } from "@/lib/i18n";
 import TrackCards from "@/components/TrackCards";
+import ProgramCards from "@/components/ProgramCards";
 
-export const metadata: Metadata = { title: "Cursos" };
+export const metadata: Metadata = { title: "Graduações e cursos" };
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -12,16 +13,28 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     <>
       <div className="hero">
         <div className="eyebrow">{tr(locale, "Catálogo", "Catalog")}</div>
-        <h1>{tr(locale, "Cursos", "Courses")}</h1>
+        <h1>{tr(locale, "Graduações e cursos", "Programs and courses")}</h1>
         <p>
           {tr(
             locale,
-            "O foco do site é a formação em Forward Deployed Engineering. Os outros cursos são recortes menores do mesmo catálogo de disciplinas, para quem quer estudar um assunto só.",
-            "The site's focus is the Forward Deployed Engineering program. The other courses are smaller cuts of the same catalog of disciplines, for anyone who wants to study a single subject.",
+            "O foco do site é a formação em Forward Deployed Engineering. As outras graduações e os cursos livres usam o mesmo catálogo de disciplinas, então o que você concluir num conta em todos.",
+            "The site's focus is the Forward Deployed Engineering program. The other programs and the short courses use the same catalog of disciplines, so whatever you complete in one counts in all.",
           )}
         </p>
       </div>
-      <TrackCards locale={locale} />
+      <section className="per" style={{ paddingTop: 24 }}>
+        <header>
+          <h2>{tr(locale, "Graduações", "Programs")}</h2>
+        </header>
+        <ProgramCards locale={locale} />
+      </section>
+      <section className="per">
+        <header>
+          <h2>{tr(locale, "Cursos livres", "Short courses")}</h2>
+          <p>{tr(locale, "Recortes menores, para estudar um assunto só.", "Smaller cuts, for studying a single subject.")}</p>
+        </header>
+        <TrackCards locale={locale} />
+      </section>
     </>
   );
 }

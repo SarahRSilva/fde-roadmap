@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { type Locale, tr } from "@/lib/i18n";
-import { courses, periodOf, resKey, slug } from "@/lib/curriculum";
+import { courses, homeOf, programHref, resKey, slug } from "@/lib/curriculum";
 import { update, useStore } from "@/lib/store";
 import LogForm from "./LogForm";
 import Tutor from "./Tutor";
@@ -9,7 +9,7 @@ import Tutor from "./Tutor";
 export default function CourseView({ locale, code }: { locale: Locale; code: string }) {
   const st = useStore();
   const c = courses.find((x) => x.code === code)!;
-  const p = periodOf(code);
+  const { program, period: p } = homeOf(code);
   const idx = courses.indexOf(c);
   const prev = courses[idx - 1];
   const next = courses[idx + 1];
@@ -19,7 +19,7 @@ export default function CourseView({ locale, code }: { locale: Locale; code: str
     <>
       <div className="hero">
         <div className="eyebrow">
-          <Link href={`/${locale}#${p.id}`}>{p.name[locale]} · {p.title[locale]}</Link>
+          <Link href={`/${locale}${programHref(program)}#${p.id}`}>{program.featured ? "" : `${program.title[locale]} · `}{p.name[locale]} · {p.title[locale]}</Link>
         </div>
         <h1 style={{ marginTop: 8 }}>{c.title[locale]}</h1>
         <p>{c.why[locale]}</p>

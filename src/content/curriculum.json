@@ -2141,52 +2141,6 @@
   ],
   "tracks": [
     {
-      "id": "fde",
-      "featured": true,
-      "title": {
-        "pt": "Forward Deployed Engineering",
-        "en": "Forward Deployed Engineering"
-      },
-      "desc": {
-        "pt": "A formação completa, do fundamento à implantação no cliente. É o curso principal do site.",
-        "en": "The full program, from fundamentals to deploying at a customer. This is the site's main course."
-      },
-      "courses": [
-        "FDE-001",
-        "FDE-101",
-        "FDE-102",
-        "FDE-103",
-        "FDE-104",
-        "FDE-105",
-        "FDE-106",
-        "FDE-107",
-        "FDE-201",
-        "FDE-202",
-        "FDE-203",
-        "FDE-204",
-        "FDE-211",
-        "FDE-212",
-        "FDE-213",
-        "FDE-214",
-        "FDE-221",
-        "FDE-222",
-        "FDE-223",
-        "FDE-301",
-        "FDE-302",
-        "FDE-303",
-        "FDE-304",
-        "FDE-401",
-        "FDE-402",
-        "FDE-403",
-        "FDE-404",
-        "FDE-501",
-        "FDE-502",
-        "FDE-503",
-        "FDE-601",
-        "FDE-602"
-      ]
-    },
-    {
       "id": "fundamentos",
       "featured": false,
       "title": {
@@ -2278,6 +2232,919 @@
         "FDE-401",
         "FDE-403",
         "FDE-404"
+      ]
+    },
+    {
+      "id": "pre-venda",
+      "featured": false,
+      "title": {
+        "pt": "Pré-venda e demos",
+        "en": "Pre-sales and demos"
+      },
+      "desc": {
+        "pt": "Discovery, demonstrações, provas de conceito e propostas técnicas.",
+        "en": "Discovery, demos, proofs of concept and technical proposals."
+      },
+      "courses": [
+        "SE-001",
+        "SE-402",
+        "SE-403",
+        "SE-404"
+      ]
+    }
+  ],
+  "extraCourses": [
+    {
+      "code": "SE-001",
+      "hours": 6,
+      "kind": "required",
+      "title": {
+        "pt": "Introdução à pré-venda",
+        "en": "Introduction to pre-sales"
+      },
+      "why": {
+        "pt": "Sales Engineer, Solutions Engineer e Pre-sales Engineer são nomes para a mesma função: a pessoa técnica do time de vendas. Entenda como ela trabalha com o executivo de contas e onde termina o papel dela e começa o do FDE.",
+        "en": "Sales Engineer, Solutions Engineer and Pre-sales Engineer name the same role: the technical person on the sales team. Learn how it works with the account executive and where its job ends and the FDE's begins."
+      },
+      "deliverable": {
+        "pt": "Uma página comparando Sales Engineer e FDE: o que cada um entrega, como é medido e qual combina mais com você.",
+        "en": "A one-page comparison of Sales Engineer and FDE: what each delivers, how each is measured, and which suits you better."
+      },
+      "resources": [
+        {
+          "inst": "Guideflow",
+          "title": {
+            "pt": "What is a sales engineer? Complete guide",
+            "en": "What is a sales engineer? Complete guide"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Artigo",
+            "en": "Article"
+          },
+          "url": "https://www.guideflow.com/blog/what-is-a-sales-engineer",
+          "note": {
+            "pt": "Panorama da função e da parceria com o executivo de contas.",
+            "en": "Overview of the role and the partnership with the account executive."
+          }
+        },
+        {
+          "inst": "DataCamp",
+          "title": {
+            "pt": "What Is a Forward Deployed Engineer?",
+            "en": "What Is a Forward Deployed Engineer?"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Artigo",
+            "en": "Article"
+          },
+          "url": "https://www.datacamp.com/blog/what-is-forward-deployed-engineer",
+          "note": {
+            "pt": "Tem uma seção comparando FDE e Solutions Engineer.",
+            "en": "Includes a section comparing FDE and Solutions Engineer."
+          }
+        },
+        {
+          "inst": "PreSales Collective",
+          "title": {
+            "pt": "PreSales Collective: comunidade e materiais",
+            "en": "PreSales Collective: community and resources"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Comunidade",
+            "en": "Community"
+          },
+          "url": "https://www.presalescollective.com/education",
+          "note": {
+            "pt": "Comunidade gratuita, com podcast, eventos e cursos de capacitação.",
+            "en": "Free community with a podcast, events and enablement courses."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-201",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Nuvem e arquitetura de soluções",
+        "en": "Cloud and solution architecture"
+      },
+      "why": {
+        "pt": "O cliente vai perguntar onde o produto roda, quanto custa e como se liga ao que ele já tem. Você precisa desenhar a arquitetura na hora, no quadro.",
+        "en": "The customer will ask where the product runs, what it costs and how it connects to what they have. You need to draw the architecture on the spot, on the whiteboard."
+      },
+      "deliverable": {
+        "pt": "O diagrama de arquitetura de uma solução para um cliente fictício, com estimativa de custo mensal na nuvem.",
+        "en": "An architecture diagram for a fictional customer's solution, with a monthly cloud cost estimate."
+      },
+      "resources": [
+        {
+          "inst": "AWS",
+          "title": {
+            "pt": "AWS Cloud Practitioner Essentials",
+            "en": "AWS Cloud Practitioner Essentials"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
+          "note": {
+            "pt": "Curso digital gratuito: conceitos, serviços, segurança, arquitetura e preços.",
+            "en": "Free digital course: concepts, services, security, architecture and pricing."
+          }
+        },
+        {
+          "inst": "AWS",
+          "title": {
+            "pt": "AWS Well-Architected Framework",
+            "en": "AWS Well-Architected Framework"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Guia",
+            "en": "Guide"
+          },
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "note": {
+            "pt": "Os pilares usados para revisar uma arquitetura com o cliente.",
+            "en": "The pillars used to review an architecture with a customer."
+          }
+        },
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "CS349D Cloud Computing Technology",
+            "en": "CS349D Cloud Computing Technology"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Leituras",
+            "en": "Readings"
+          },
+          "url": "https://web.stanford.edu/class/cs349d/",
+          "note": {
+            "pt": "Para aprofundar: os artigos que formaram a nuvem.",
+            "en": "To go deeper: the papers that shaped the cloud."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-202",
+      "hours": 15,
+      "kind": "required",
+      "title": {
+        "pt": "Segurança, privacidade e conformidade na venda",
+        "en": "Security, privacy and compliance in the deal"
+      },
+      "why": {
+        "pt": "Em venda corporativa, o questionário de segurança e a revisão jurídica de dados podem travar o negócio por meses. Quem responde a parte técnica é o SE.",
+        "en": "In enterprise deals, the security questionnaire and the data-protection review can stall a deal for months. The SE answers the technical part."
+      },
+      "deliverable": {
+        "pt": "Um questionário de segurança respondido para um produto seu (ou fictício), com um parágrafo explicando o tratamento de dados pessoais segundo a LGPD.",
+        "en": "A security questionnaire answered for a product of yours (or a fictional one), with a paragraph explaining personal-data processing under Brazil's LGPD."
+      },
+      "resources": [
+        {
+          "inst": "Cloud Security Alliance",
+          "title": {
+            "pt": "CAIQ: Consensus Assessments Initiative Questionnaire",
+            "en": "CAIQ: Consensus Assessments Initiative Questionnaire"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Referência",
+            "en": "Reference"
+          },
+          "url": "https://cloudsecurityalliance.org/artifacts/caiq-v4-1",
+          "note": {
+            "pt": "O questionário padrão que fornecedores de nuvem preenchem. Gratuito.",
+            "en": "The standard questionnaire cloud vendors fill in. Free."
+          }
+        },
+        {
+          "inst": "ANPD",
+          "title": {
+            "pt": "Guia orientativo: agentes de tratamento e encarregado",
+            "en": "ANPD guide: processing agents and the DPO"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Guia",
+            "en": "Guide"
+          },
+          "url": "https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/Segunda_Versao_do_Guia_de_Agentes_de_Tratamento_retificada.pdf/",
+          "note": {
+            "pt": "Controlador, operador e encarregado: a base para responder sobre LGPD.",
+            "en": "In Portuguese. Controller, processor and DPO under Brazil's data law."
+          }
+        },
+        {
+          "inst": "Harvard",
+          "title": {
+            "pt": "CS50's Introduction to Cybersecurity",
+            "en": "CS50's Introduction to Cybersecurity"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://cs50.harvard.edu/cybersecurity/",
+          "note": {
+            "pt": "Se ainda não fez a FDE-204, este é o ponto de partida.",
+            "en": "If you have not taken FDE-204, start here."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-401",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Vendas B2B e o ciclo de vendas",
+        "en": "B2B sales and the sales cycle"
+      },
+      "why": {
+        "pt": "SE não tem quota na maioria das empresas, mas vive dentro do funil. Entender prospecção, qualificação, pipeline e fechamento muda como você prioriza seu tempo.",
+        "en": "Most SEs carry no quota, but they live inside the funnel. Understanding prospecting, qualification, pipeline and close changes how you spend your time."
+      },
+      "deliverable": {
+        "pt": "O mapa do ciclo de vendas de um produto B2B que você conhece: etapas, quem decide em cada uma e onde o SE entra.",
+        "en": "A map of the sales cycle for a B2B product you know: stages, who decides at each, and where the SE comes in."
+      },
+      "resources": [
+        {
+          "inst": "HubSpot Academy",
+          "title": {
+            "pt": "Inbound Sales Certification",
+            "en": "Inbound Sales Certification"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://academy.hubspot.com/courses/inbound-sales",
+          "note": {
+            "pt": "Curso gratuito com certificado: identificar, conectar, explorar e aconselhar.",
+            "en": "Free course with a certificate: identify, connect, explore and advise."
+          }
+        },
+        {
+          "inst": "Salesforce",
+          "title": {
+            "pt": "Trailhead: Sales Process Basics e trilhas de CRM",
+            "en": "Trailhead: Sales Process Basics and CRM trails"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://trailhead.salesforce.com/",
+          "note": {
+            "pt": "Plataforma gratuita; procure Sales Process Basics e Sales Pipeline Basics.",
+            "en": "Free platform; look for Sales Process Basics and Sales Pipeline Basics."
+          }
+        },
+        {
+          "inst": "Sebrae",
+          "title": {
+            "pt": "Cursos online gratuitos de vendas",
+            "en": "Free online sales courses"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
+          "note": {
+            "pt": "Procure Técnicas de Vendas e Comunicação no processo de vendas.",
+            "en": "In Portuguese. Look for the sales technique and sales communication courses."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-402",
+      "hours": 15,
+      "kind": "required",
+      "title": {
+        "pt": "Discovery técnico e qualificação",
+        "en": "Technical discovery and qualification"
+      },
+      "why": {
+        "pt": "Você só demonstra bem o que descobriu antes. O discovery decide se vale investir no negócio e o que a demo precisa provar.",
+        "en": "You can only demo well what you discovered first. Discovery decides whether the deal is worth pursuing and what the demo has to prove."
+      },
+      "deliverable": {
+        "pt": "Um roteiro de discovery para um produto técnico (perguntas de negócio e técnicas) e a gravação de uma chamada simulada com um colega.",
+        "en": "A discovery script for a technical product (business and technical questions) and a recording of a mock call with a peer."
+      },
+      "resources": [
+        {
+          "inst": "Gong Labs",
+          "title": {
+            "pt": "Effective strategies for successful sales discovery calls",
+            "en": "Effective strategies for successful sales discovery calls"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Pesquisa",
+            "en": "Research"
+          },
+          "url": "https://www.gong.io/blog/discovery-call",
+          "note": {
+            "pt": "Análise de mais de 500 mil chamadas: quantas perguntas e quanto ouvir.",
+            "en": "Analysis of 500k+ calls: how many questions and how much to listen."
+          }
+        },
+        {
+          "inst": "Gong Labs",
+          "title": {
+            "pt": "Gong Labs: pesquisas sobre conversas de venda",
+            "en": "Gong Labs: sales conversation research"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Pesquisa",
+            "en": "Research"
+          },
+          "url": "https://www.gong.io/gong-labs",
+          "note": {
+            "pt": "Dados agregados sobre o que separa os melhores vendedores.",
+            "en": "Aggregate data on what sets top sellers apart."
+          }
+        },
+        {
+          "inst": "HubSpot Academy",
+          "title": {
+            "pt": "Inbound Sales: Understanding the Buyer's Context",
+            "en": "Inbound Sales: Understanding the Buyer's Context"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Aula",
+            "en": "Lecture"
+          },
+          "url": "https://academy.hubspot.com/courses/inbound-sales",
+          "note": {
+            "pt": "A aula da fase de exploração, dentro do curso da SE-401.",
+            "en": "The explore-phase lesson inside the SE-401 course."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-403",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Demonstrações técnicas",
+        "en": "Technical demos"
+      },
+      "why": {
+        "pt": "A demo é a hora em que o cliente vê o problema dele resolvido. Não é um tour pelo produto: é uma história com começo, conflito e resultado.",
+        "en": "The demo is when the customer sees their problem solved. It is not a product tour: it is a story with a beginning, a conflict and an outcome."
+      },
+      "deliverable": {
+        "pt": "Uma demo de dez minutos de uma aplicação sua, gravada em inglês, começando pelo problema do cliente e não pela tela de login.",
+        "en": "A ten-minute demo of an app of yours, recorded in English, opening with the customer's problem rather than the login screen."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "How to Speak, Patrick Winston",
+            "en": "How to Speak, Patrick Winston"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Aula",
+            "en": "Lecture"
+          },
+          "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+          "note": {
+            "pt": "Como abrir, estruturar e fechar uma apresentação.",
+            "en": "How to open, structure and close a talk."
+          }
+        },
+        {
+          "inst": "Stanford GSB",
+          "title": {
+            "pt": "Think Fast, Talk Smart",
+            "en": "Think Fast, Talk Smart"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast",
+          "note": {
+            "pt": "Responder perguntas difíceis no meio da demo.",
+            "en": "Handling hard questions mid-demo."
+          }
+        },
+        {
+          "inst": "Gong Labs",
+          "title": {
+            "pt": "Gong Labs: pesquisas sobre demos e conversas",
+            "en": "Gong Labs: demo and conversation research"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Pesquisa",
+            "en": "Research"
+          },
+          "url": "https://www.gong.io/gong-labs",
+          "note": {
+            "pt": "Procure os estudos sobre demonstrações.",
+            "en": "Look for the studies on demos."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-404",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "POCs, RFPs e propostas técnicas",
+        "en": "POCs, RFPs and technical proposals"
+      },
+      "why": {
+        "pt": "Uma prova de conceito sem critério de sucesso escrito termina com todos dizendo que foi bom e ninguém decidindo. E RFP e proposta são escrita técnica sob prazo.",
+        "en": "A proof of concept without written success criteria ends with everyone saying it went well and nobody deciding. RFPs and proposals are technical writing on a deadline."
+      },
+      "deliverable": {
+        "pt": "Um plano de POC de duas semanas com critérios de sucesso mensuráveis e uma proposta técnica de duas páginas.",
+        "en": "A two-week POC plan with measurable success criteria and a two-page technical proposal."
+      },
+      "resources": [
+        {
+          "inst": "Google",
+          "title": {
+            "pt": "Technical Writing One e Two",
+            "en": "Technical Writing One and Two"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://developers.google.com/tech-writing",
+          "note": {
+            "pt": "Cursos gratuitos de escrita técnica para engenheiros.",
+            "en": "Free technical writing courses for engineers."
+          }
+        },
+        {
+          "inst": "Guideflow",
+          "title": {
+            "pt": "What is a solutions engineer? (seção de POC)",
+            "en": "What is a solutions engineer? (POC section)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Artigo",
+            "en": "Article"
+          },
+          "url": "https://www.guideflow.com/blog/solutions-engineer-guide",
+          "note": {
+            "pt": "Por que uma POC sem critério de sucesso mata o negócio.",
+            "en": "Why a POC without success criteria kills the deal."
+          }
+        },
+        {
+          "inst": "Anthropic",
+          "title": {
+            "pt": "Anthropic Academy",
+            "en": "Anthropic Academy"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://anthropic.skilljar.com/",
+          "note": {
+            "pt": "Para montar POCs com IA rápido.",
+            "en": "For building AI POCs fast."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-501",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Valor de negócio: ROI, TCO e business case",
+        "en": "Business value: ROI, TCO and the business case"
+      },
+      "why": {
+        "pt": "Quem assina o contrato quer saber quanto custa, quanto economiza e em quanto tempo se paga. O SE traduz a solução técnica nesses números.",
+        "en": "Whoever signs wants to know what it costs, what it saves and how fast it pays back. The SE turns the technical solution into those numbers."
+      },
+      "deliverable": {
+        "pt": "Uma planilha de ROI e TCO para uma solução de software, com as premissas explícitas, e um resumo de uma página para o diretor financeiro.",
+        "en": "An ROI and TCO spreadsheet for a software solution, with explicit assumptions, and a one-page summary for the CFO."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.401 Finance Theory I (OpenCourseWare)",
+            "en": "15.401 Finance Theory I (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+          "note": {
+            "pt": "Valor presente e orçamento de capital: as primeiras aulas bastam.",
+            "en": "Present value and capital budgeting: the first lectures are enough."
+          }
+        },
+        {
+          "inst": "Khan Academy",
+          "title": {
+            "pt": "Finanças e mercados de capitais, em português",
+            "en": "Finance and capital markets"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://pt.khanacademy.org/economics-finance-domain/core-finance",
+          "note": {
+            "pt": "Juros, valor presente e fluxo de caixa explicados do zero.",
+            "en": "In Portuguese. Interest, present value and cash flow from scratch."
+          }
+        },
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Successful Negotiation: Essential Strategies and Skills",
+            "en": "Successful Negotiation: Essential Strategies and Skills"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/negotiation-skills",
+          "note": {
+            "pt": "Gratuito como ouvinte: preparar, negociar, fechar e avaliar.",
+            "en": "Free to audit: prepare, negotiate, close and evaluate."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-502",
+      "hours": 12,
+      "kind": "elective",
+      "title": {
+        "pt": "CRM e operação de pré-venda",
+        "en": "CRM and pre-sales operations"
+      },
+      "why": {
+        "pt": "Registrar oportunidades, atividades e próximos passos no CRM é o que permite ao time prever receita e a você mostrar seu impacto.",
+        "en": "Logging opportunities, activities and next steps in the CRM is what lets the team forecast revenue and lets you show your impact."
+      },
+      "deliverable": {
+        "pt": "Um pipeline fictício montado num CRM gratuito, com cinco oportunidades em etapas diferentes e o relatório do seu trabalho de pré-venda.",
+        "en": "A fictional pipeline built in a free CRM, with five opportunities at different stages and a report on your pre-sales work."
+      },
+      "resources": [
+        {
+          "inst": "Salesforce",
+          "title": {
+            "pt": "Trailhead: Learn CRM Fundamentals",
+            "en": "Trailhead: Learn CRM Fundamentals"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://trailhead.salesforce.com/content/learn/trails/crm-essentials-lightning-experience",
+          "note": {
+            "pt": "Trilha gratuita, com ambiente de prática.",
+            "en": "Free trail, with a practice environment."
+          }
+        },
+        {
+          "inst": "HubSpot Academy",
+          "title": {
+            "pt": "HubSpot Sales Software",
+            "en": "HubSpot Sales Software"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://academy.hubspot.com/courses/hubspot-sales-software",
+          "note": {
+            "pt": "Contatos, negócios, tarefas e relatórios num CRM real.",
+            "en": "Contacts, deals, tasks and reports in a real CRM."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-601",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: um ciclo de pré-venda completo",
+        "en": "Capstone: a full pre-sales cycle"
+      },
+      "why": {
+        "pt": "Simule um negócio inteiro, de ponta a ponta, com alguém fazendo o papel do cliente. É o material que você vai mostrar na entrevista.",
+        "en": "Run a whole deal end to end, with someone playing the customer. It is what you will show in the interview."
+      },
+      "deliverable": {
+        "pt": "Roteiro e gravação do discovery, demo gravada, plano de POC com critérios de sucesso, proposta técnica, business case e questionário de segurança respondido.",
+        "en": "Discovery script and recording, recorded demo, POC plan with success criteria, technical proposal, business case and an answered security questionnaire."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Discovery → demo → POC → proposta → business case → segurança",
+            "en": "Discovery → demo → POC → proposal → business case → security"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-602",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Carreira e processo seletivo de Sales Engineer",
+        "en": "Sales Engineer career and hiring loop"
+      },
+      "why": {
+        "pt": "Entrevistas de SE quase sempre incluem uma demo ao vivo para a banca, além de perguntas técnicas e de situação com cliente.",
+        "en": "SE interviews nearly always include a live demo to the panel, plus technical and customer-scenario questions."
+      },
+      "deliverable": {
+        "pt": "Currículo em inglês reescrito para SE, uma demo de entrevista ensaiada e dez vagas lidas com os requisitos marcados no tracker do site.",
+        "en": "An English resume rewritten for SE, a rehearsed interview demo, and ten job posts read with requirements tagged in the site's tracker."
+      },
+      "resources": [
+        {
+          "inst": "PreSales Collective",
+          "title": {
+            "pt": "PreSales Collective: comunidade gratuita",
+            "en": "PreSales Collective: free community"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Comunidade",
+            "en": "Community"
+          },
+          "url": "https://www.presalescollective.com/education",
+          "note": {
+            "pt": "Slack, eventos e mentoria de quem já trabalha na área.",
+            "en": "Slack, events and mentoring from people in the field."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "Work at a Startup",
+            "en": "Work at a Startup"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Vagas",
+            "en": "Jobs"
+          },
+          "url": "https://www.workatastartup.com/",
+          "note": {
+            "pt": "Startups contratando Solutions Engineers.",
+            "en": "Startups hiring Solutions Engineers."
+          }
+        },
+        {
+          "inst": "a16z",
+          "title": {
+            "pt": "Vagas no portfólio da a16z",
+            "en": "a16z portfolio jobs"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Vagas",
+            "en": "Jobs"
+          },
+          "url": "https://jobs.a16z.com/",
+          "note": {
+            "pt": "Procure por Solutions Engineer e Sales Engineer.",
+            "en": "Search for Solutions Engineer and Sales Engineer."
+          }
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "sales-engineer",
+      "title": {
+        "pt": "Sales Engineering",
+        "en": "Sales Engineering"
+      },
+      "desc": {
+        "pt": "A graduação para a pessoa técnica do time de vendas: discovery, demo, prova de conceito, proposta e valor de negócio, sobre uma base técnica sólida.",
+        "en": "The program for the technical person on the sales team: discovery, demos, proofs of concept, proposals and business value, on a solid technical base."
+      },
+      "criteria": {
+        "pt": [
+          "Uma demo gravada de dez minutos, em inglês, que começa pelo problema do cliente.",
+          "Um ciclo de pré-venda completo documentado: discovery, POC com critérios, proposta e business case.",
+          "Um questionário de segurança respondido e a explicação de LGPD para um produto.",
+          "Uma arquitetura de solução na nuvem desenhada e defendida em voz alta.",
+          "Uma resposta ensaiada para: conte sobre uma POC que não deu certo."
+        ],
+        "en": [
+          "A recorded ten-minute demo, in English, that opens with the customer's problem.",
+          "A documented full pre-sales cycle: discovery, a POC with criteria, a proposal and a business case.",
+          "An answered security questionnaire and a data-protection explanation for a product.",
+          "A cloud solution architecture drawn and defended out loud.",
+          "A rehearsed answer to: tell me about a POC that failed."
+        ]
+      },
+      "periods": [
+        {
+          "id": "se0",
+          "name": {
+            "pt": "Orientação",
+            "en": "Orientation"
+          },
+          "title": {
+            "pt": "O que é pré-venda",
+            "en": "What pre-sales is"
+          },
+          "desc": {
+            "pt": "Leitura curta para entender a função, a parceria com vendas e a diferença para o FDE.",
+            "en": "Short reading to understand the role, the partnership with sales and the difference from FDE."
+          },
+          "courses": [
+            "SE-001"
+          ]
+        },
+        {
+          "id": "se1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Base técnica",
+            "en": "Technical base"
+          },
+          "desc": {
+            "pt": "O suficiente para responder qualquer pergunta técnica do cliente sem chamar a engenharia: código, dados, web e APIs.",
+            "en": "Enough to answer any customer technical question without calling engineering: code, data, the web and APIs."
+          },
+          "courses": [
+            "FDE-101",
+            "FDE-103",
+            "FDE-105",
+            "FDE-106",
+            "FDE-214"
+          ]
+        },
+        {
+          "id": "se2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Nuvem, arquitetura e segurança",
+            "en": "Cloud, architecture and security"
+          },
+          "desc": {
+            "pt": "Onde o produto roda, como se liga ao ambiente do cliente e como passar pela revisão de segurança.",
+            "en": "Where the product runs, how it connects to the customer's environment, and how to pass the security review."
+          },
+          "courses": [
+            "FDE-211",
+            "SE-201",
+            "FDE-204",
+            "SE-202"
+          ]
+        },
+        {
+          "id": "se3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "IA aplicada à pré-venda",
+            "en": "AI for pre-sales"
+          },
+          "desc": {
+            "pt": "Quase todo produto vendido hoje tem IA. Você precisa explicar como funciona e montar uma demo com ela.",
+            "en": "Nearly every product sold today has AI in it. You need to explain how it works and build a demo with it."
+          },
+          "courses": [
+            "FDE-302",
+            "FDE-403",
+            "FDE-402"
+          ]
+        },
+        {
+          "id": "se4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "O processo de pré-venda",
+            "en": "The pre-sales process"
+          },
+          "desc": {
+            "pt": "O núcleo da função: entender o cliente, mostrar a solução e provar que ela funciona.",
+            "en": "The core of the role: understand the customer, show the solution and prove it works."
+          },
+          "courses": [
+            "SE-401",
+            "SE-402",
+            "SE-403",
+            "SE-404"
+          ]
+        },
+        {
+          "id": "se5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Comunicação, negociação e valor",
+            "en": "Communication, negotiation and value"
+          },
+          "desc": {
+            "pt": "Apresentar para diretoria, negociar escopo e traduzir tecnologia em dinheiro.",
+            "en": "Present to executives, negotiate scope and turn technology into money."
+          },
+          "courses": [
+            "FDE-501",
+            "FDE-502",
+            "SE-501",
+            "SE-502",
+            "FDE-503"
+          ]
+        },
+        {
+          "id": "se6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Conclusão e mercado",
+            "en": "Capstone and job market"
+          },
+          "desc": {
+            "pt": "Um negócio simulado de ponta a ponta e a preparação para o processo seletivo.",
+            "en": "A simulated deal end to end and preparation for the hiring loop."
+          },
+          "courses": [
+            "SE-601",
+            "SE-602"
+          ]
+        }
       ]
     }
   ]

@@ -15,7 +15,7 @@ export default function TrackView({ locale, id }: { locale: Locale; id: string }
     <>
       <div className="hero">
         <div className="eyebrow">
-          <Link href={`/${locale}/tracks`}>{tr(locale, "Cursos", "Courses")}</Link>
+          <Link href={`/${locale}/tracks`}>{tr(locale, "Graduações e cursos", "Programs and courses")}</Link>
         </div>
         <h1 style={{ marginTop: 8 }}>{t.title[locale]}</h1>
         <p>{t.desc[locale]}</p>
@@ -34,7 +34,7 @@ export default function TrackView({ locale, id }: { locale: Locale; id: string }
         ))}
       </section>
       <footer className="note">
-        {tr(locale, "Estas disciplinas também fazem parte da formação em FDE. O que você concluir aqui já conta lá.", "These disciplines are also part of the FDE program. Whatever you complete here already counts there.")}{" "}
+        {tr(locale, "Estas disciplinas também fazem parte das graduações do site. O que você concluir aqui já conta lá.", "These disciplines are also part of the site's programs. Whatever you complete here already counts there.")}{" "}
         <Link href={`/${locale}`}>{tr(locale, "Ver a formação completa", "See the full program")}</Link>
       </footer>
     </>

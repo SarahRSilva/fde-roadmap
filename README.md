@@ -1,6 +1,6 @@
 # FDE Roadmap
 
-Site de estudos em Next.js (App Router + TypeScript). O curso principal é a formação em **Forward Deployed Engineering**; o mesmo catálogo de disciplinas também é oferecido em cursos menores (Fundamentos, Git e GitHub, Infraestrutura, Front-end e Design System, IA aplicada). Bilíngue (PT/EN).
+Site de estudos em Next.js (App Router + TypeScript). O foco é a graduação em **Forward Deployed Engineering**. Ao lado dela há outras graduações completas (hoje, **Sales Engineering**) e cursos livres menores (Fundamentos, Git e GitHub, Infraestrutura, Front-end e Design System, IA aplicada, Pré-venda). Todos usam o mesmo catálogo de disciplinas, então o progresso numa disciplina vale em todos. Bilíngue (PT/EN).
 
 Qualquer pessoa pode estudar sem conta (o progresso fica no navegador) ou criar uma conta para salvar o progresso no servidor e usar em vários aparelhos.
 
@@ -18,7 +18,9 @@ Abra http://localhost:3000. Em desenvolvimento não é preciso configurar nada: 
 | Rota | O que é |
 | --- | --- |
 | `/pt` | Formação em FDE: períodos, disciplinas e progresso |
-| `/pt/tracks` | Catálogo de cursos; `/pt/tracks/github` etc. |
+| `/pt/tracks` | Graduações e cursos livres |
+| `/pt/programs/sales-engineer` | Graduação em Sales Engineering |
+| `/pt/tracks/github` etc. | Um curso livre |
 | `/pt/course/fde-222` | Disciplina: materiais, entrega, anotações, horas, tutor |
 | `/pt/dashboard` | Horas por semana, previsão de formatura, conta, backup |
 | `/pt/interviews` | Banco de entrevistas |
@@ -28,7 +30,11 @@ Abra http://localhost:3000. Em desenvolvimento não é preciso configurar nada: 
 
 ## Onde editar o conteúdo
 
-- `src/content/curriculum.json`: `periods` (a formação FDE, com disciplinas, materiais e entregas) e `tracks` (os cursos). Um curso é uma lista de códigos de disciplina; para criar um curso novo, acrescente um item em `tracks`. O progresso é por disciplina, então vale em todos os cursos que a incluem.
+- `src/content/curriculum.json`:
+  - `periods`: a graduação em FDE, com as disciplinas completas (materiais e entregas).
+  - `extraCourses`: disciplinas que só existem em outras graduações (códigos `SE-xxx`).
+  - `programs`: outras graduações. Cada uma tem períodos que listam códigos de disciplina (de `periods` ou de `extraCourses`) e critérios de formatura. Para criar uma graduação nova, acrescente um item aqui e as disciplinas novas em `extraCourses`.
+  - `tracks`: cursos livres, cada um uma lista de códigos de disciplina.
 - `src/content/profile.ts`: nome, bio, links e projetos da página `/portfolio`.
 - `src/content/interview.ts` e `src/content/skills.ts`: perguntas de entrevista e requisitos de vaga.
 

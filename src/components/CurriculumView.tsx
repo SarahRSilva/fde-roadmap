@@ -1,10 +1,11 @@
 "use client";
 import Link from "next/link";
 import { type Locale, tr } from "@/lib/i18n";
-import { courses, electiveHours, periods, requiredHours } from "@/lib/curriculum";
+import { fdeCourses as courses, electiveHours, periods, requiredHours } from "@/lib/curriculum";
 import { useStore } from "@/lib/store";
 import CourseRow from "./CourseRow";
 import TrackCards from "./TrackCards";
+import ProgramCards from "./ProgramCards";
 
 export default function CurriculumView({ locale }: { locale: Locale }) {
   const st = useStore();
@@ -39,10 +40,12 @@ export default function CurriculumView({ locale }: { locale: Locale }) {
       <section className="per" id="courses">
         <header>
           <div className="eyebrow">{tr(locale, "Catálogo", "Catalog")}</div>
-          <h2>{tr(locale, "Outros cursos do site", "Other courses on this site")}</h2>
-          <p>{tr(locale, "A formação em FDE é o curso principal. Se você quer só uma parte, estes cursos menores usam as mesmas disciplinas, e o que você concluir conta nos dois.", "The FDE program is the main course. If you only want one part, these smaller courses use the same disciplines, and whatever you complete counts in both.")}</p>
+          <h2>{tr(locale, "Outras graduações e cursos", "Other programs and courses")}</h2>
+          <p>{tr(locale, "A formação em FDE é o foco do site. Ao lado dela há outras graduações completas e cursos menores, montados com o mesmo catálogo de disciplinas: o que você concluir conta em todos.", "The FDE program is the site's focus. Next to it are other full programs and smaller courses built from the same catalog of disciplines: whatever you complete counts in all of them.")}</p>
         </header>
-        <TrackCards locale={locale} only="others" />
+        <ProgramCards locale={locale} only="others" />
+        <h3 style={{ margin: "26px 0 0" }}>{tr(locale, "Cursos livres", "Short courses")}</h3>
+        <TrackCards locale={locale} />
       </section>
 
       <section className="per" id="start">
