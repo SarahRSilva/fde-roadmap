@@ -4,7 +4,7 @@ import path from "node:path";
 
 // Onboarding interno da Corlix. Fica FORA de src/content/curriculum.json de propósito:
 // aquele arquivo vai para o JavaScript público do site. Este só é lido no servidor,
-// depois de conferir a sessão e o convite (src/lib/server/onboarding.ts).
+// depois de conferir a sessão (src/lib/server/auth.ts: e-mail @corlix.com.br verificado).
 
 export type Track = { id: string; title: string; desc: string };
 export type OnboardingModule = {
