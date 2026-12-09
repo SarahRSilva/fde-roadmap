@@ -17,8 +17,8 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <p>
           {tr(
             locale,
-            "O foco do site é a formação em Forward Deployed Engineering. As outras graduações e os cursos livres usam o mesmo catálogo de disciplinas, então o que você concluir num conta em todos.",
-            "The site's focus is the Forward Deployed Engineering program. The other programs and the short courses use the same catalog of disciplines, so whatever you complete in one counts in all.",
+            "A formação principal é Forward Deployed Engineering. Quem entra na Corlix começa pelo Onboarding e segue a graduação da sua função: FDE, Engenharia Sênior, Tech Lead, Sales Engineering ou Vendas. Todas usam o mesmo catálogo de disciplinas, então o que você concluir numa conta em todas.",
+            "The main program is Forward Deployed Engineering. Everyone joining Corlix starts with Onboarding and then follows the program for their role: FDE, Senior Engineering, Tech Lead, Sales Engineering or Sales. They all share one catalog of disciplines, so whatever you complete in one counts in all.",
           )}
         </p>
       </div>

@@ -17,9 +17,11 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <>
+    <div className="app">
       <Nav locale={locale} />
-      <div className="container">{children}</div>
-    </>
+      <main className="main">
+        <div className="container">{children}</div>
+      </main>
+    </div>
   );
 }
