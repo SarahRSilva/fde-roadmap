@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { isLocale } from "@/lib/i18n";
 import { bySlug, slug } from "@/lib/curriculum";
 import { currentUser } from "@/lib/server/auth";
-import { doneCodes, onboardingUser } from "@/lib/server/onboarding";
+import { doneCodes } from "@/lib/server/onboarding";
 import { moduleByCode, modules, readContent, trackOf } from "@/onboarding/manifest";
 import Markdown from "@/components/Markdown";
 import OnboardingDone from "@/components/OnboardingDone";
-import OnboardingGate from "@/components/OnboardingGate";
 
 export const dynamic = "force-dynamic";
 // O título é genérico de propósito: a aba do navegador e o histórico não revelam o conteúdo.
@@ -17,8 +16,8 @@ export const metadata: Metadata = { title: "Onboarding Corlix", robots: { index:
 export default async function Page({ params }: { params: Promise<{ locale: string; code: string }> }) {
   const { locale, code } = await params;
   if (!isLocale(locale)) notFound();
-  const user = await onboardingUser();
-  if (!user) return <OnboardingGate locale={locale} loggedIn={!!(await currentUser())} />;
+  const user = await currentUser();
+  if (!user) redirect(`/${locale}/login`);
   const m = moduleByCode(code.toUpperCase());
   if (!m) notFound();
   const done = await doneCodes(user.id);

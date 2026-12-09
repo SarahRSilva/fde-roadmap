@@ -10,9 +10,23 @@ const SCHEMA = [
      id text primary key,
      email_index text not null unique,
      email_enc text not null,
-     password_hash text not null,
+     password_hash text,
      created_at timestamptz not null default now()
    )`,
+  // O acesso agora é só por link enviado ao e-mail @corlix.com.br: a senha deixou de existir.
+  `alter table users alter column password_hash drop not null`,
+  // Só quem provou ser dono do e-mail (clicou no link) tem acesso. Contas antigas ficam null até entrar de novo.
+  `alter table users add column if not exists email_verified_at timestamptz`,
+  // Link de entrada: uso único, 15 minutos. O banco guarda só o hash do token e o e-mail cifrado.
+  `create table if not exists login_tokens (
+     token_hash text primary key,
+     email_index text not null,
+     email_enc text not null,
+     expires_at timestamptz not null,
+     used_at timestamptz,
+     created_at timestamptz not null default now()
+   )`,
+  `create index if not exists login_tokens_email on login_tokens(email_index, created_at)`,
   `create table if not exists sessions (
      token_hash text primary key,
      user_id text not null references users(id) on delete cascade,
@@ -24,20 +38,7 @@ const SCHEMA = [
      data text not null,
      updated_at timestamptz not null default now()
    )`,
-  // Onboarding interno (área fechada). Convite aleatório de uso único: o banco guarda só o hash.
-  // O mesmo SQL está em scripts/onboarding.mjs: mantenha os dois iguais.
-  `create table if not exists onboarding_invites (
-     code_hash text primary key,
-     label text not null,
-     expires_at timestamptz not null,
-     redeemed_by text references users(id) on delete set null,
-     redeemed_at timestamptz,
-     created_at timestamptz not null default now()
-   )`,
-  `create table if not exists onboarding_access (
-     user_id text primary key references users(id) on delete cascade,
-     granted_at timestamptz not null default now()
-   )`,
+  // Progresso do onboarding interno, por conta.
   `create table if not exists onboarding_progress (
      user_id text not null references users(id) on delete cascade,
      code text not null,

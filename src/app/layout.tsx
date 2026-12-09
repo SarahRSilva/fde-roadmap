@@ -3,7 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Corlix Academy", template: "%s · Corlix Academy" },
-  description: "Graduações e cursos da Corlix com material de grandes universidades: FDE, Engenharia Sênior, Tech Lead, Sales Engineering, Vendas e Startups.",
+  description: "Plataforma interna de estudos da Corlix, com material de grandes universidades.",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

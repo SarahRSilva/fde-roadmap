@@ -108,8 +108,8 @@ export default function CurriculumView({ locale }: { locale: Locale }) {
         <footer className="note">
           {tr(
             locale,
-            "Cargas horárias são estimativas para quem já programa; quem está começando deve contar com mais tempo. Sem conta, seu progresso fica salvo apenas neste navegador; crie uma conta para guardá-lo.",
-            "Hours are estimates for someone who already codes; beginners should allow more time. Without an account, your progress is saved in this browser only; create an account to keep it.",
+            "Cargas horárias são estimativas para quem já programa; quem está começando deve contar com mais tempo. Seu progresso é salvo na sua conta.",
+            "Hours are estimates for someone who already codes; beginners should allow more time. Your progress is saved to your account.",
           )}
         </footer>
       </section>

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Briefcase, ChevronDown, GraduationCap, House, LayoutDashboard, LogIn, LogOut, Menu, MessagesSquare, BookOpen, UserRound, X } from "lucide-react";
+import { BookOpen, ChevronDown, GraduationCap, House, LayoutDashboard, LogOut, Menu, X } from "lucide-react";
 import { type Locale, tr } from "@/lib/i18n";
 import { boot, logout, useAuth } from "@/lib/auth";
 import { bySlug, homeOf } from "@/lib/curriculum";
@@ -44,9 +44,7 @@ export default function Nav({ locale }: { locale: Locale }) {
     { href: "", label: tr(locale, "Formação FDE", "FDE program"), Icon: House },
     { href: "/tracks", label: tr(locale, "Graduações e cursos", "Programs and courses"), Icon: GraduationCap },
     { href: "/dashboard", label: tr(locale, "Painel", "Dashboard"), Icon: LayoutDashboard },
-    { href: "/interviews", label: tr(locale, "Entrevistas", "Interviews"), Icon: MessagesSquare },
-    { href: "/jobs", label: tr(locale, "Vagas", "Jobs"), Icon: Briefcase },
-    { href: "/portfolio", label: tr(locale, "Portfólio", "Portfolio"), Icon: UserRound },
+    { href: "/onboarding", label: "Onboarding", Icon: BookOpen },
   ];
   // A course page belongs to the FDE home or to "Programs", depending on where the course lives.
   const course = rest.startsWith("/course/") ? bySlug(rest.split("/")[2] ?? "") : undefined;
@@ -64,7 +62,7 @@ export default function Nav({ locale }: { locale: Locale }) {
   return (
     <>
       <header className="topbar">
-        <button
+        {auth.status === "user" && <button
           className="iconbtn menu-toggle"
           aria-label={open ? tr(locale, "Fechar menu", "Close menu") : tr(locale, "Abrir menu", "Open menu")}
           aria-expanded={open}
@@ -72,7 +70,7 @@ export default function Nav({ locale }: { locale: Locale }) {
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X size={20} aria-hidden /> : <Menu size={20} aria-hidden />}
-        </button>
+        </button>}
         <Link className="brand" href={`/${locale}`}>
           Corlix <span>Academy</span>
         </Link>
@@ -104,9 +102,6 @@ export default function Nav({ locale }: { locale: Locale }) {
                   <Link role="menuitem" href={`/${locale}/dashboard`}>
                     <LayoutDashboard size={18} aria-hidden /> {tr(locale, "Meu painel", "My dashboard")}
                   </Link>
-                  <Link role="menuitem" href={`/${locale}/onboarding`}>
-                    <BookOpen size={18} aria-hidden /> Onboarding
-                  </Link>
                   <hr />
                   <button role="menuitem" onClick={() => void logout()}>
                     <LogOut size={18} aria-hidden /> {tr(locale, "Sair", "Log out")}
@@ -114,14 +109,10 @@ export default function Nav({ locale }: { locale: Locale }) {
                 </div>
               )}
             </div>
-          ) : auth.status === "anon" ? (
-            <Link className="btn ghost small login" href={`/${locale}/login`}>
-              <LogIn size={16} aria-hidden /> {tr(locale, "Entrar", "Log in")}
-            </Link>
           ) : null}
         </div>
       </header>
-      <aside id="sidenav" className={open ? "side open" : "side"}>
+      <aside id="sidenav" className={`side${open ? " open" : ""}${auth.status === "user" ? "" : " guest"}`}>
         <nav aria-label={tr(locale, "Principal", "Main")}>
           {items.map(({ href, label, Icon }) => (
             <Link key={href} className="navitem" href={`/${locale}${href}`} aria-current={isActive(href) ? "page" : undefined}>

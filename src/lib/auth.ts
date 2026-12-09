@@ -87,25 +87,21 @@ export async function boot() {
   }
 }
 /** Each returns null on success or an error code. */
-export async function login(email: string, password: string): Promise<string | null> {
+export async function requestLink(email: string, locale: string): Promise<string | null> {
   try {
-    const r = await post("/api/auth/login", { email, password });
+    const r = await post("/api/auth/request", { email, locale });
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) return d.error ?? "server";
-    await adopt(d.user.email);
-    return null;
+    return r.ok ? null : (d.error ?? "server");
   } catch {
     return "network";
   }
 }
-export async function signup(email: string, password: string): Promise<string | null> {
+export async function confirmLink(token: string): Promise<string | null> {
   try {
-    const r = await post("/api/auth/signup", { email, password });
+    const r = await post("/api/auth/confirm", { token });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) return d.error ?? "server";
-    set({ status: "user", email: d.user.email });
-    await pushNow(); // leva para a conta o progresso que já estava neste navegador
-    setPushHook(schedule);
+    await adopt(d.user.email);
     return null;
   } catch {
     return "network";
@@ -118,9 +114,9 @@ export async function logout() {
   clearLocal(); // não deixa os dados da conta num computador compartilhado
   set({ status: "anon", email: undefined, sync: "idle" });
 }
-export async function deleteAccount(password: string): Promise<string | null> {
+export async function deleteAccount(confirm: string): Promise<string | null> {
   try {
-    const r = await post("/api/auth/account", { password }, "DELETE");
+    const r = await post("/api/auth/account", { confirm }, "DELETE");
     const d = await r.json().catch(() => ({}));
     if (!r.ok) return d.error ?? "server";
     setPushHook(null);
