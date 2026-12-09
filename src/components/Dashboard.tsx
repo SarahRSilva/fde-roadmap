@@ -58,7 +58,7 @@ export default function Dashboard({ locale }: { locale: Locale }) {
     const blob = new Blob([JSON.stringify(st, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `fde-roadmap-backup-${today()}.json`;
+    a.download = `corlix-academy-backup-${today()}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
   }
@@ -69,7 +69,7 @@ export default function Dashboard({ locale }: { locale: Locale }) {
       replaceAll(data);
       setMsg(tr(locale, "Backup restaurado.", "Backup restored."));
     } catch {
-      setMsg(tr(locale, "Este arquivo não é um backup válido do FDE Roadmap.", "This file is not a valid FDE Roadmap backup."));
+      setMsg(tr(locale, "Este arquivo não é um backup válido da Corlix Academy.", "This file is not a valid Corlix Academy backup."));
     }
   }
 

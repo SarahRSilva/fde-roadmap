@@ -41,7 +41,7 @@ export default function CurriculumView({ locale }: { locale: Locale }) {
         <header>
           <div className="eyebrow">{tr(locale, "Catálogo", "Catalog")}</div>
           <h2>{tr(locale, "Outras graduações e cursos", "Other programs and courses")}</h2>
-          <p>{tr(locale, "A formação em FDE é o foco do site. Ao lado dela há outras graduações completas e cursos menores, montados com o mesmo catálogo de disciplinas: o que você concluir conta em todos.", "The FDE program is the site's focus. Next to it are other full programs and smaller courses built from the same catalog of disciplines: whatever you complete counts in all of them.")}</p>
+          <p>{tr(locale, "A formação em FDE é a principal da Corlix Academy. Ao lado dela há graduações para cada função do time (Engenharia Sênior, Tech Lead, Sales Engineering, Vendas, Startups) e cursos menores, a começar pelo Onboarding Corlix. Todos usam o mesmo catálogo de disciplinas: o que você concluir conta em todos.", "FDE is Corlix Academy's main program. Next to it are programs for each role on the team (Senior Engineering, Tech Lead, Sales Engineering, Sales, Startups) and smaller courses, starting with Corlix Onboarding. They all share one catalog of disciplines: whatever you complete counts in all of them.")}</p>
         </header>
         <ProgramCards locale={locale} only="others" />
         <h3 style={{ margin: "26px 0 0" }}>{tr(locale, "Cursos livres", "Short courses")}</h3>

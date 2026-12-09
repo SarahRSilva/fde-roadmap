@@ -19,7 +19,7 @@ export type Course = {
   resources: Resource[];
 };
 export type Period = { id: string; name: L10n; title: L10n; desc: L10n; courses: Course[] };
-export type Track = { id: string; featured: boolean; title: L10n; desc: L10n; courses: string[] };
+export type Track = { id: string; featured: boolean; start?: boolean; title: L10n; desc: L10n; courses: string[] };
 export type ProgramPeriod = { id: string; name: L10n; title: L10n; desc: L10n; courses: string[] };
 export type Program = {
   id: string;

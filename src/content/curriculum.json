@@ -1693,6 +1693,27 @@
   ],
   "tracks": [
     {
+      "id": "onboarding-corlix",
+      "featured": false,
+      "title": {
+        "pt": "Onboarding Corlix",
+        "en": "Corlix onboarding"
+      },
+      "desc": {
+        "pt": "A trilha de entrada de toda pessoa nova na Corlix: ferramentas, Git, APIs, jeito ágil de trabalhar, produto e comunicação com o cliente.",
+        "en": "The entry track for everyone joining Corlix: tooling, Git, APIs, how we work in agile, product and talking with customers."
+      },
+      "courses": [
+        "FDE-102",
+        "FDE-105",
+        "FDE-214",
+        "TL-201",
+        "FDE-503",
+        "FDE-501"
+      ],
+      "start": true
+    },
+    {
       "id": "fundamentos",
       "featured": false,
       "title": {
@@ -3040,9 +3061,672 @@
           }
         }
       ]
+    },
+    {
+      "code": "ES-101",
+      "hours": 50,
+      "kind": "required",
+      "title": {
+        "pt": "Construção de software",
+        "en": "Software construction"
+      },
+      "why": {
+        "pt": "Código sênior é código que outra pessoa entende, testa e muda sem medo. Especificação, abstração, invariantes e design orientado a objetos são a base disso.",
+        "en": "Senior code is code someone else can understand, test and change without fear. Specifications, abstraction, invariants and object-oriented design are the base for that."
+      },
+      "deliverable": {
+        "pt": "Refatore um módulo real seu ou da equipe: escreva a especificação, separe responsabilidades, cubra com testes e documente as decisões num README.",
+        "en": "Refactor a real module of yours or your team's: write the spec, separate responsibilities, cover it with tests and document the decisions in a README."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "6.005 Software Construction (OpenCourseWare)",
+            "en": "6.005 Software Construction (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/6-005-software-construction-spring-2016/",
+          "note": {
+            "pt": "Leituras, problem sets e projeto: código seguro contra bugs, fácil de entender e pronto para mudar.",
+            "en": "Readings, problem sets and a project: code that is safe from bugs, easy to understand and ready for change."
+          }
+        },
+        {
+          "inst": "University of Alberta",
+          "title": {
+            "pt": "Software Design and Architecture Specialization (Coursera)",
+            "en": "Software Design and Architecture Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/specializations/software-design-architecture",
+          "note": {
+            "pt": "Design orientado a objetos, padrões de projeto e arquitetura, com projeto final.",
+            "en": "Object-oriented design, design patterns and architecture, with a capstone."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ES-102",
+      "hours": 40,
+      "kind": "required",
+      "title": {
+        "pt": "Testes automatizados e qualidade",
+        "en": "Automated testing and quality"
+      },
+      "why": {
+        "pt": "Na Corlix, quem é sênior segura a qualidade do time: decide o que testar, escreve testes que não quebram à toa e desenha código testável.",
+        "en": "A senior engineer holds the team's quality bar: deciding what to test, writing tests that don't break for no reason and designing testable code."
+      },
+      "deliverable": {
+        "pt": "Uma suíte de testes para um projeto real com testes de unidade, de integração e um teste de mutação, mais um relatório de cobertura e do que ainda falta testar.",
+        "en": "A test suite for a real project with unit tests, integration tests and a mutation test, plus a coverage report and what is still untested."
+      },
+      "resources": [
+        {
+          "inst": "TU Delft",
+          "title": {
+            "pt": "Automated Software Testing: Unit Testing, Coverage Criteria and Design for Testability (edX)",
+            "en": "Automated Software Testing: Unit Testing, Coverage Criteria and Design for Testability (edX)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://online-learning.tudelft.nl/courses/automated-software-testing-unit-testing-coverage-criteria-and-design-for-testability",
+          "note": {
+            "pt": "Testes por especificação, de fronteira, cobertura, mocks e design para testabilidade.",
+            "en": "Specification-based and boundary testing, coverage, mocks and design for testability."
+          }
+        },
+        {
+          "inst": "TU Delft",
+          "title": {
+            "pt": "Automated Software Testing: Model and State-based Testing (edX)",
+            "en": "Automated Software Testing: Model and State-based Testing (edX)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://online-learning.tudelft.nl/courses/automated-software-testing-model-and-state-based-testing",
+          "note": {
+            "pt": "Continuação: testes baseados em estado, combinatórios, de mutação e por propriedades.",
+            "en": "Follow-up: state-based, combinatorial, mutation and property-based testing."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ES-201",
+      "hours": 50,
+      "kind": "required",
+      "title": {
+        "pt": "Engenharia de performance",
+        "en": "Performance engineering"
+      },
+      "why": {
+        "pt": "Quando o sistema fica lento, é a pessoa sênior que mede, encontra o gargalo e decide o que otimizar. Sem medir, otimização é chute.",
+        "en": "When the system gets slow, the senior engineer measures, finds the bottleneck and decides what to optimize. Without measuring, optimization is guessing."
+      },
+      "deliverable": {
+        "pt": "Um relatório de performance de um endpoint ou job real: medição antes, perfil, a mudança feita, medição depois e o custo da mudança.",
+        "en": "A performance report on a real endpoint or job: measurement before, a profile, the change made, measurement after and the cost of the change."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "6.172 Performance Engineering of Software Systems (OpenCourseWare)",
+            "en": "6.172 Performance Engineering of Software Systems (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+          "note": {
+            "pt": "Análise de performance, cache, paralelismo e sistemas escaláveis, com vídeos e projetos (em C).",
+            "en": "Performance analysis, caching, parallelism and scalable systems, with videos and projects (in C)."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ES-301",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: um sistema em produção",
+        "en": "Capstone: a system in production"
+      },
+      "why": {
+        "pt": "Junte tudo num sistema que roda de verdade: design, testes, observabilidade, segurança e performance, com as decisões documentadas.",
+        "en": "Put it all together in a system that really runs: design, tests, observability, security and performance, with the decisions documented."
+      },
+      "deliverable": {
+        "pt": "Um serviço publicado com testes automatizados, pipeline de CI, métricas e alertas, um documento de design e uma revisão pós-incidente simulada.",
+        "en": "A deployed service with automated tests, a CI pipeline, metrics and alerts, a design doc and a simulated post-incident review."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Design → implementação → testes → deploy → observabilidade → pós-incidente",
+            "en": "Design → build → tests → deploy → observability → post-incident"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
+    },
+    {
+      "code": "TL-101",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Arquitetura de software",
+        "en": "Software architecture"
+      },
+      "why": {
+        "pt": "Tech lead decide e explica a arquitetura: quais estilos usar, quais trade-offs aceitar e como comunicar isso para o time e para quem não é técnico.",
+        "en": "A tech lead decides and explains the architecture: which styles to use, which trade-offs to accept and how to communicate that to the team and to non-technical people."
+      },
+      "deliverable": {
+        "pt": "Três registros de decisão de arquitetura (ADRs) de um sistema real, com as alternativas e por que foram descartadas, e um diagrama do sistema.",
+        "en": "Three architecture decision records (ADRs) for a real system, with the alternatives and why they were rejected, plus a system diagram."
+      },
+      "resources": [
+        {
+          "inst": "University of Alberta",
+          "title": {
+            "pt": "Software Architecture (Coursera)",
+            "en": "Software Architecture (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/software-architecture",
+          "note": {
+            "pt": "Estilos de arquitetura, qualidades, trade-offs e como representar a arquitetura em UML.",
+            "en": "Architecture styles, qualities, trade-offs and representing architecture in UML."
+          }
+        }
+      ]
+    },
+    {
+      "code": "TL-201",
+      "hours": 35,
+      "kind": "required",
+      "title": {
+        "pt": "Agilidade e entrega",
+        "en": "Agile and delivery"
+      },
+      "why": {
+        "pt": "Tech lead responde pela entrega do time: ritmo, prioridade, definição de pronto e como melhorar o processo a cada ciclo.",
+        "en": "A tech lead owns the team's delivery: cadence, priorities, the definition of done and how to improve the process each cycle."
+      },
+      "deliverable": {
+        "pt": "O processo de entrega do seu time escrito numa página: cerimônias, definição de pronto, métricas que vocês acompanham e um experimento de melhoria com resultado.",
+        "en": "Your team's delivery process on one page: ceremonies, definition of done, the metrics you track and one improvement experiment with its result."
+      },
+      "resources": [
+        {
+          "inst": "University of Virginia (Darden)",
+          "title": {
+            "pt": "Agile Development Specialization (Coursera)",
+            "en": "Agile Development Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/specializations/agile-development",
+          "note": {
+            "pt": "Alex Cowan: agilidade, design thinking, desenvolvimento orientado a hipóteses e gestão de time ágil.",
+            "en": "Alex Cowan: agile, design thinking, hypothesis-driven development and managing an agile team."
+          }
+        },
+        {
+          "inst": "University of Virginia (Darden)",
+          "title": {
+            "pt": "Managing an Agile Team (Coursera)",
+            "en": "Managing an Agile Team (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/uva-darden-agile-team-management",
+          "note": {
+            "pt": "Como definir foco e sucesso do time e melhorar a prática ágil iteração a iteração.",
+            "en": "How to set the team's focus and definition of success and improve agile practice iteration by iteration."
+          }
+        }
+      ]
+    },
+    {
+      "code": "TL-301",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Liderança de times técnicos",
+        "en": "Leading technical teams"
+      },
+      "why": {
+        "pt": "A virada de sênior para tech lead é sair do 'eu entrego' para 'o time entrega'. Isso pede segurança psicológica, feedback, delegação e lidar com conflito.",
+        "en": "The shift from senior to tech lead is going from 'I deliver' to 'the team delivers'. That takes psychological safety, feedback, delegation and handling conflict."
+      },
+      "deliverable": {
+        "pt": "Um plano de 90 dias como tech lead de um time de cinco pessoas: conversas 1:1, combinados do time, como você vai dar feedback e o que vai delegar.",
+        "en": "A 90-day plan as tech lead of a five-person team: 1:1s, team agreements, how you will give feedback and what you will delegate."
+      },
+      "resources": [
+        {
+          "inst": "University of Illinois Urbana-Champaign",
+          "title": {
+            "pt": "Leading Teams: Building Effective Team Cultures (Coursera)",
+            "en": "Leading Teams: Building Effective Team Cultures (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/leading-teams-building-effective-team-cultures",
+          "note": {
+            "pt": "Culturas de segurança psicológica, engajamento e crescimento em times.",
+            "en": "Cultures of psychological safety, engagement and growth in teams."
+          }
+        },
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.317 Organizational Leadership and Change (OpenCourseWare)",
+            "en": "15.317 Organizational Leadership and Change (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/",
+          "note": {
+            "pt": "MIT Sloan: estilos de liderança, casos e reflexão sobre a própria liderança.",
+            "en": "MIT Sloan: leadership styles, cases and reflection on your own leadership."
+          }
+        }
+      ]
+    },
+    {
+      "code": "TL-302",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Comunicação de liderança",
+        "en": "Leadership communication"
+      },
+      "why": {
+        "pt": "Tech lead traduz decisões técnicas para gestão, cliente e time. Escrever com clareza, conduzir reunião e dar notícia difícil fazem parte do trabalho.",
+        "en": "A tech lead translates technical decisions for management, customers and the team. Clear writing, running meetings and delivering hard news are part of the job."
+      },
+      "deliverable": {
+        "pt": "Um memo de uma página propondo uma mudança técnica para a diretoria e a gravação de você apresentando essa proposta em cinco minutos.",
+        "en": "A one-page memo proposing a technical change to leadership and a recording of you presenting it in five minutes."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.280 Communication for Leaders (OpenCourseWare)",
+            "en": "15.280 Communication for Leaders (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-280-communication-for-managers-fall-2016/",
+          "note": {
+            "pt": "Estratégia de comunicação, escrita e apresentação persuasivas, com exercícios práticos.",
+            "en": "Communication strategy, persuasive writing and presenting, with practical exercises."
+          }
+        },
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.281 Advanced Communication for Leaders (OpenCourseWare)",
+            "en": "15.281 Advanced Communication for Leaders (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-281-advanced-communication-for-leaders-spring-2016/",
+          "note": {
+            "pt": "Reuniões produtivas, escuta ativa, público hostil e decisões em grupo.",
+            "en": "Productive meetings, active listening, hostile audiences and group decisions."
+          }
+        }
+      ]
+    },
+    {
+      "code": "TL-401",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: liderar uma entrega",
+        "en": "Capstone: lead a delivery"
+      },
+      "why": {
+        "pt": "Lidere uma entrega real do começo ao fim, com outras pessoas executando, e mostre as decisões técnicas e de pessoas que você tomou.",
+        "en": "Lead a real delivery from start to finish, with other people building it, and show the technical and people decisions you made."
+      },
+      "deliverable": {
+        "pt": "Documento de design aprovado, plano de entrega, ADRs, registro de 1:1s e de code reviews, a entrega em produção e uma retrospectiva com o time.",
+        "en": "An approved design doc, a delivery plan, ADRs, a log of 1:1s and code reviews, the delivery in production and a retrospective with the team."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Design → plano → execução com o time → entrega → retrospectiva",
+            "en": "Design → plan → team execution → delivery → retrospective"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
     }
   ],
   "programs": [
+    {
+      "id": "senior-engineer",
+      "title": {
+        "pt": "Engenharia Sênior",
+        "en": "Senior Engineering"
+      },
+      "desc": {
+        "pt": "A graduação para quem quer chegar a engenheiro sênior: código que dura, testes, sistemas distribuídos, bancos de dados, nuvem, segurança e performance.",
+        "en": "The program for reaching senior engineer: code that lasts, testing, distributed systems, databases, cloud, security and performance."
+      },
+      "criteria": {
+        "pt": [
+          "Um módulo refatorado com especificação, testes e decisões documentadas.",
+          "Um relatório de performance com medição antes e depois.",
+          "Um documento de design de sistema defendido em voz alta.",
+          "Um serviço em produção com CI, métricas, alertas e uma revisão pós-incidente.",
+          "Uma resposta ensaiada para: conte sobre um bug difícil que você resolveu."
+        ],
+        "en": [
+          "A refactored module with a spec, tests and documented decisions.",
+          "A performance report with before and after measurements.",
+          "A system design doc defended out loud.",
+          "A service in production with CI, metrics, alerts and a post-incident review.",
+          "A rehearsed answer to: tell me about a hard bug you fixed."
+        ]
+      },
+      "periods": [
+        {
+          "id": "es1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Construção de software",
+            "en": "Software construction"
+          },
+          "desc": {
+            "pt": "Escrever código que outras pessoas entendem, testam e mudam.",
+            "en": "Write code other people can understand, test and change."
+          },
+          "courses": [
+            "ES-101",
+            "ES-102",
+            "FDE-104",
+            "FDE-105"
+          ]
+        },
+        {
+          "id": "es2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Sistemas por dentro",
+            "en": "Systems inside"
+          },
+          "desc": {
+            "pt": "Sistema operacional, bancos de dados e sistemas distribuídos.",
+            "en": "Operating systems, databases and distributed systems."
+          },
+          "courses": [
+            "FDE-107",
+            "FDE-202",
+            "FDE-201"
+          ]
+        },
+        {
+          "id": "es3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "Projeto de sistemas",
+            "en": "System design"
+          },
+          "desc": {
+            "pt": "Desenhar sistemas, integrar serviços e escolher trade-offs.",
+            "en": "Design systems, integrate services and choose trade-offs."
+          },
+          "courses": [
+            "FDE-203",
+            "FDE-214"
+          ]
+        },
+        {
+          "id": "es4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Produção",
+            "en": "Production"
+          },
+          "desc": {
+            "pt": "Nuvem, operação, segurança e performance.",
+            "en": "Cloud, operations, security and performance."
+          },
+          "courses": [
+            "FDE-211",
+            "FDE-212",
+            "FDE-204",
+            "ES-201"
+          ]
+        },
+        {
+          "id": "es5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Um sistema real em produção.",
+            "en": "A real system in production."
+          },
+          "courses": [
+            "ES-301"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech-lead",
+      "title": {
+        "pt": "Tech Lead",
+        "en": "Tech Lead"
+      },
+      "desc": {
+        "pt": "A graduação para quem vai liderar um time técnico: arquitetura, qualidade, entrega ágil, liderança de pessoas e comunicação com gestão e cliente.",
+        "en": "The program for leading a technical team: architecture, quality, agile delivery, leading people and communicating with management and customers."
+      },
+      "criteria": {
+        "pt": [
+          "Três ADRs de um sistema real e o diagrama da arquitetura.",
+          "O processo de entrega do time numa página, com um experimento de melhoria.",
+          "Um plano de 90 dias como tech lead.",
+          "Um memo técnico para a diretoria e a apresentação gravada.",
+          "Uma entrega real liderada, com retrospectiva do time.",
+          "Uma resposta ensaiada para: conte sobre um conflito no time e como você resolveu."
+        ],
+        "en": [
+          "Three ADRs for a real system and the architecture diagram.",
+          "The team's delivery process on one page, with an improvement experiment.",
+          "A 90-day plan as tech lead.",
+          "A technical memo to leadership and the recorded presentation.",
+          "A real delivery you led, with a team retrospective.",
+          "A rehearsed answer to: tell me about a team conflict and how you handled it."
+        ]
+      },
+      "periods": [
+        {
+          "id": "tl1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Base técnica do líder",
+            "en": "The lead's technical base"
+          },
+          "desc": {
+            "pt": "Qualidade de código e testes, para cobrar do time o que você domina.",
+            "en": "Code quality and testing, so you can hold the team to what you master."
+          },
+          "courses": [
+            "ES-101",
+            "ES-102"
+          ]
+        },
+        {
+          "id": "tl2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Arquitetura",
+            "en": "Architecture"
+          },
+          "desc": {
+            "pt": "Decidir, registrar e explicar a arquitetura.",
+            "en": "Decide, record and explain the architecture."
+          },
+          "courses": [
+            "TL-101",
+            "FDE-203"
+          ]
+        },
+        {
+          "id": "tl3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "Entrega",
+            "en": "Delivery"
+          },
+          "desc": {
+            "pt": "Processo ágil, prioridade, prazo e negociação de escopo.",
+            "en": "Agile process, priorities, deadlines and scope negotiation."
+          },
+          "courses": [
+            "TL-201",
+            "FDE-502"
+          ]
+        },
+        {
+          "id": "tl4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Pessoas",
+            "en": "People"
+          },
+          "desc": {
+            "pt": "Liderar, dar feedback e comunicar decisões.",
+            "en": "Lead, give feedback and communicate decisions."
+          },
+          "courses": [
+            "TL-301",
+            "TL-302",
+            "FDE-501"
+          ]
+        },
+        {
+          "id": "tl5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Liderar uma entrega real.",
+            "en": "Lead a real delivery."
+          },
+          "courses": [
+            "TL-401"
+          ]
+        }
+      ]
+    },
     {
       "id": "sales-engineer",
       "title": {
@@ -3191,6 +3875,167 @@
           },
           "courses": [
             "SE-601"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "title": {
+        "pt": "Vendas B2B (Sales)",
+        "en": "B2B Sales"
+      },
+      "desc": {
+        "pt": "A graduação para executivos de contas e líderes comerciais: processo de vendas, cliente e estratégia, influência, negociação, números e liderança de time, só com material de universidades.",
+        "en": "The program for account executives and sales leaders: the sales process, customer and strategy, influence, negotiation, numbers and team leadership, using only university material."
+      },
+      "criteria": {
+        "pt": [
+          "Uma campanha real com 100 contas, 50 abordagens e 10 reuniões registradas.",
+          "Três negociações simuladas gravadas, com a preparação escrita.",
+          "Uma planilha de pipeline com previsão do trimestre.",
+          "Um battle card contra o principal concorrente.",
+          "Uma resposta ensaiada para: conte sobre uma venda que você perdeu e o que aprendeu."
+        ],
+        "en": [
+          "A real campaign with 100 accounts, 50 outreach attempts and 10 logged meetings.",
+          "Three recorded mock negotiations, with written prep.",
+          "A pipeline spreadsheet with a quarterly forecast.",
+          "A battle card against the main competitor.",
+          "A rehearsed answer to: tell me about a deal you lost and what you learned."
+        ]
+      },
+      "periods": [
+        {
+          "id": "vd1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Fundamentos de vendas",
+            "en": "Sales fundamentals"
+          },
+          "desc": {
+            "pt": "Como uma área comercial funciona e o processo de venda do primeiro contato ao fechamento.",
+            "en": "How a sales organization works and the sales process from first contact to close."
+          },
+          "courses": [
+            "VD-101",
+            "SE-401"
+          ]
+        },
+        {
+          "id": "vd2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Cliente, mercado e estratégia",
+            "en": "Customer, market and strategy"
+          },
+          "desc": {
+            "pt": "Para quem vender, por que eles compram e como você se compara aos concorrentes.",
+            "en": "Who to sell to, why they buy and how you compare with competitors."
+          },
+          "courses": [
+            "ST-102",
+            "SE-503",
+            "VD-201"
+          ]
+        },
+        {
+          "id": "vd3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "Comunicação e influência",
+            "en": "Communication and influence"
+          },
+          "desc": {
+            "pt": "Apresentar, demonstrar e conduzir a conversa até a decisão.",
+            "en": "Present, demonstrate and lead the conversation to a decision."
+          },
+          "courses": [
+            "FDE-501",
+            "SE-403",
+            "VD-301"
+          ]
+        },
+        {
+          "id": "vd4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Negociação e valor",
+            "en": "Negotiation and value"
+          },
+          "desc": {
+            "pt": "Defender o preço, fechar o contrato e mostrar o retorno para quem assina.",
+            "en": "Defend the price, close the contract and show the return to whoever signs."
+          },
+          "courses": [
+            "VD-302",
+            "SE-501"
+          ]
+        },
+        {
+          "id": "vd5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Números e pipeline",
+            "en": "Numbers and pipeline"
+          },
+          "desc": {
+            "pt": "Previsão, cota e análise de carteira com planilhas e dados.",
+            "en": "Forecasts, quotas and account analysis with spreadsheets and data."
+          },
+          "courses": [
+            "VD-401"
+          ]
+        },
+        {
+          "id": "vd6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Liderança comercial",
+            "en": "Sales leadership"
+          },
+          "desc": {
+            "pt": "Do vendedor ao gestor de time.",
+            "en": "From seller to team manager."
+          },
+          "courses": [
+            "VD-501"
+          ]
+        },
+        {
+          "id": "vd7",
+          "name": {
+            "pt": "7º período",
+            "en": "Term 7"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Uma campanha de vendas real, do zero ao resultado.",
+            "en": "A real sales campaign, from zero to results."
+          },
+          "courses": [
+            "VD-601"
           ]
         }
       ]
@@ -3357,167 +4202,6 @@
           },
           "courses": [
             "ST-701"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sales",
-      "title": {
-        "pt": "Vendas B2B (Sales)",
-        "en": "B2B Sales"
-      },
-      "desc": {
-        "pt": "A graduação para executivos de contas e líderes comerciais: processo de vendas, cliente e estratégia, influência, negociação, números e liderança de time, só com material de universidades.",
-        "en": "The program for account executives and sales leaders: the sales process, customer and strategy, influence, negotiation, numbers and team leadership, using only university material."
-      },
-      "criteria": {
-        "pt": [
-          "Uma campanha real com 100 contas, 50 abordagens e 10 reuniões registradas.",
-          "Três negociações simuladas gravadas, com a preparação escrita.",
-          "Uma planilha de pipeline com previsão do trimestre.",
-          "Um battle card contra o principal concorrente.",
-          "Uma resposta ensaiada para: conte sobre uma venda que você perdeu e o que aprendeu."
-        ],
-        "en": [
-          "A real campaign with 100 accounts, 50 outreach attempts and 10 logged meetings.",
-          "Three recorded mock negotiations, with written prep.",
-          "A pipeline spreadsheet with a quarterly forecast.",
-          "A battle card against the main competitor.",
-          "A rehearsed answer to: tell me about a deal you lost and what you learned."
-        ]
-      },
-      "periods": [
-        {
-          "id": "vd1",
-          "name": {
-            "pt": "1º período",
-            "en": "Term 1"
-          },
-          "title": {
-            "pt": "Fundamentos de vendas",
-            "en": "Sales fundamentals"
-          },
-          "desc": {
-            "pt": "Como uma área comercial funciona e o processo de venda do primeiro contato ao fechamento.",
-            "en": "How a sales organization works and the sales process from first contact to close."
-          },
-          "courses": [
-            "VD-101",
-            "SE-401"
-          ]
-        },
-        {
-          "id": "vd2",
-          "name": {
-            "pt": "2º período",
-            "en": "Term 2"
-          },
-          "title": {
-            "pt": "Cliente, mercado e estratégia",
-            "en": "Customer, market and strategy"
-          },
-          "desc": {
-            "pt": "Para quem vender, por que eles compram e como você se compara aos concorrentes.",
-            "en": "Who to sell to, why they buy and how you compare with competitors."
-          },
-          "courses": [
-            "ST-102",
-            "SE-503",
-            "VD-201"
-          ]
-        },
-        {
-          "id": "vd3",
-          "name": {
-            "pt": "3º período",
-            "en": "Term 3"
-          },
-          "title": {
-            "pt": "Comunicação e influência",
-            "en": "Communication and influence"
-          },
-          "desc": {
-            "pt": "Apresentar, demonstrar e conduzir a conversa até a decisão.",
-            "en": "Present, demonstrate and lead the conversation to a decision."
-          },
-          "courses": [
-            "FDE-501",
-            "SE-403",
-            "VD-301"
-          ]
-        },
-        {
-          "id": "vd4",
-          "name": {
-            "pt": "4º período",
-            "en": "Term 4"
-          },
-          "title": {
-            "pt": "Negociação e valor",
-            "en": "Negotiation and value"
-          },
-          "desc": {
-            "pt": "Defender o preço, fechar o contrato e mostrar o retorno para quem assina.",
-            "en": "Defend the price, close the contract and show the return to whoever signs."
-          },
-          "courses": [
-            "VD-302",
-            "SE-501"
-          ]
-        },
-        {
-          "id": "vd5",
-          "name": {
-            "pt": "5º período",
-            "en": "Term 5"
-          },
-          "title": {
-            "pt": "Números e pipeline",
-            "en": "Numbers and pipeline"
-          },
-          "desc": {
-            "pt": "Previsão, cota e análise de carteira com planilhas e dados.",
-            "en": "Forecasts, quotas and account analysis with spreadsheets and data."
-          },
-          "courses": [
-            "VD-401"
-          ]
-        },
-        {
-          "id": "vd6",
-          "name": {
-            "pt": "6º período",
-            "en": "Term 6"
-          },
-          "title": {
-            "pt": "Liderança comercial",
-            "en": "Sales leadership"
-          },
-          "desc": {
-            "pt": "Do vendedor ao gestor de time.",
-            "en": "From seller to team manager."
-          },
-          "courses": [
-            "VD-501"
-          ]
-        },
-        {
-          "id": "vd7",
-          "name": {
-            "pt": "7º período",
-            "en": "Term 7"
-          },
-          "title": {
-            "pt": "Conclusão",
-            "en": "Capstone"
-          },
-          "desc": {
-            "pt": "Uma campanha de vendas real, do zero ao resultado.",
-            "en": "A real sales campaign, from zero to results."
-          },
-          "courses": [
-            "VD-601"
           ]
         }
       ]

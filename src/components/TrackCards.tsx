@@ -7,6 +7,8 @@ import { useStore } from "@/lib/store";
 export default function TrackCards({ locale, only }: { locale: Locale; only?: "others" }) {
   const st = useStore();
   const list = only === "others" ? tracks.filter((t) => !t.featured) : tracks;
+  const label = (t: (typeof tracks)[number]) =>
+    t.start ? tr(locale, "Comece aqui", "Start here") : t.featured ? tr(locale, "Curso principal", "Main course") : tr(locale, "Curso", "Course");
   return (
     <div className="grid2">
       {list.map((t) => {
@@ -14,9 +16,9 @@ export default function TrackCards({ locale, only }: { locale: Locale; only?: "o
         const done = cs.filter((c) => st.done[c.code]).length;
         const hours = cs.reduce((a, c) => a + c.hours, 0);
         return (
-          <article className="box" key={t.id}>
+          <article className={t.start ? "box start" : "box"} key={t.id}>
             <div className="eyebrow">
-              {t.featured ? tr(locale, "Curso principal", "Main course") : tr(locale, "Curso", "Course")} · {cs.length} {tr(locale, "disciplinas", "disciplines")} · {hours} h
+              {label(t)} · {cs.length} {tr(locale, "disciplinas", "disciplines")} · {hours} h
             </div>
             <h3 style={{ margin: "6px 0" }}>
               <Link href={t.featured ? `/${locale}` : `/${locale}/tracks/${t.id}`}>{t.title[locale]}</Link>
