@@ -1,6 +1,6 @@
 # FDE Roadmap
 
-Site de estudos em Next.js (App Router + TypeScript). O foco é a graduação em **Forward Deployed Engineering**. Ao lado dela há outras graduações completas (hoje, **Sales Engineering** e **Startups e empreendedorismo**) e cursos livres menores (Fundamentos, Git e GitHub, Infraestrutura, Front-end e Design System, IA aplicada, Pré-venda). Todos usam o mesmo catálogo de disciplinas, então o progresso numa disciplina vale em todos. Bilíngue (PT/EN).
+Site de estudos em Next.js (App Router + TypeScript). O foco é a graduação em **Forward Deployed Engineering**. Ao lado dela há outras graduações completas (hoje, **Sales Engineering**, **Vendas B2B** e **Startups e empreendedorismo**) e cursos livres menores (Fundamentos, Git e GitHub, Infraestrutura, Front-end e Design System, IA aplicada, Pré-venda). Todos usam o mesmo catálogo de disciplinas, então o progresso numa disciplina vale em todos. Bilíngue (PT/EN).
 
 Qualquer pessoa pode estudar sem conta (o progresso fica no navegador) ou criar uma conta para salvar o progresso no servidor e usar em vários aparelhos.
 
@@ -20,6 +20,7 @@ Abra http://localhost:3000. Em desenvolvimento não é preciso configurar nada: 
 | `/pt` | Formação em FDE: períodos, disciplinas e progresso |
 | `/pt/tracks` | Graduações e cursos livres |
 | `/pt/programs/sales-engineer` | Graduação em Sales Engineering |
+| `/pt/programs/sales` | Graduação em Vendas B2B |
 | `/pt/programs/startups` | Graduação em Startups e empreendedorismo |
 | `/pt/tracks/github` etc. | Um curso livre |
 | `/pt/course/fde-222` | Disciplina: materiais, entrega, anotações, horas, tutor |

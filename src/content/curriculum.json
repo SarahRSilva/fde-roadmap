@@ -1819,6 +1819,23 @@
         "ST-201",
         "ST-501"
       ]
+    },
+    {
+      "id": "negociacao",
+      "featured": false,
+      "title": {
+        "pt": "Negociação e influência",
+        "en": "Negotiation and influence"
+      },
+      "desc": {
+        "pt": "Persuasão, negociação e fechamento, para qualquer área.",
+        "en": "Persuasion, negotiation and closing, for any field."
+      },
+      "courses": [
+        "VD-301",
+        "VD-302",
+        "FDE-502"
+      ]
     }
   ],
   "extraCourses": [
@@ -2686,6 +2703,343 @@
           }
         }
       ]
+    },
+    {
+      "code": "VD-101",
+      "hours": 10,
+      "kind": "required",
+      "title": {
+        "pt": "Administração de vendas",
+        "en": "Sales management basics"
+      },
+      "why": {
+        "pt": "Antes de técnica, entenda como uma área comercial se organiza: metas, território, carteira, funil e o papel de cada pessoa.",
+        "en": "Before technique, understand how a sales organization works: targets, territory, accounts, funnel and each person's role."
+      },
+      "deliverable": {
+        "pt": "Um desenho da área comercial de uma empresa que você conhece: papéis, metas e como o funil é acompanhado.",
+        "en": "A sketch of the sales organization at a company you know: roles, targets and how the funnel is tracked."
+      },
+      "resources": [
+        {
+          "inst": "FGV",
+          "title": {
+            "pt": "Administração de Vendas: Conceitos Iniciais",
+            "en": "Sales Management: First Concepts"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://educacao-executiva.fgv.br/cursos/online/curta-media-duracao-online/administracao-de-vendas-conceitos-iniciais",
+          "note": {
+            "pt": "Curso online gratuito da FGV.",
+            "en": "In Portuguese. Free online course from FGV."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-201",
+      "hours": 15,
+      "kind": "required",
+      "title": {
+        "pt": "Estratégia de negócios e análise competitiva",
+        "en": "Business strategy and competitive analysis"
+      },
+      "why": {
+        "pt": "Quem vende bem sabe onde o próprio produto ganha e perde. Análise de concorrentes e de posição competitiva vira argumento de venda.",
+        "en": "Good sellers know where their product wins and loses. Competitor and positioning analysis becomes sales argument."
+      },
+      "deliverable": {
+        "pt": "Um battle card de uma página contra o principal concorrente: onde você ganha, onde perde e como responder.",
+        "en": "A one-page battle card against the main competitor: where you win, where you lose and how to respond."
+      },
+      "resources": [
+        {
+          "inst": "University of Virginia (Darden)",
+          "title": {
+            "pt": "Foundations of Business Strategy (Coursera)",
+            "en": "Foundations of Business Strategy (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/uva-darden-foundations-business-strategy",
+          "note": {
+            "pt": "SWOT, análise de concorrentes, cinco forças e posição competitiva.",
+            "en": "SWOT, competitor analysis, five forces and competitive position."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-301",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Influência e persuasão",
+        "en": "Influence and persuasion"
+      },
+      "why": {
+        "pt": "Vender é ajudar alguém a decidir. Entender como as pessoas são influenciadas, e a diferença entre influência e manipulação, é a base da conversa de venda.",
+        "en": "Selling is helping someone decide. Understanding how people are influenced, and the difference between influence and manipulation, is the base of the sales conversation."
+      },
+      "deliverable": {
+        "pt": "Mapa de influência de uma venda real ou simulada: quem decide, quem influencia, o que cada um valoriza e como você chega a cada um.",
+        "en": "An influence map of a real or simulated deal: who decides, who influences, what each values and how you reach each of them."
+      },
+      "resources": [
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Influencing People (curso 3 de Leading People and Teams)",
+            "en": "Influencing People (course 3 of Leading People and Teams)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/specializations/leading-teams",
+          "note": {
+            "pt": "Poder informal, credibilidade e táticas de influência, com base em pesquisa.",
+            "en": "Informal power, credibility and research-based influence tactics."
+          }
+        },
+        {
+          "inst": "Northwestern (Kellogg)",
+          "title": {
+            "pt": "The Art of Sales, curso 2: Connecting with Sales Prospects",
+            "en": "The Art of Sales, course 2: Connecting with Sales Prospects"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/search?query=Art%20of%20Sales%20Northwestern",
+          "note": {
+            "pt": "Reuniões de alto impacto com clientes. O link abre a busca no Coursera.",
+            "en": "High-impact customer meetings. The link opens a Coursera search."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-302",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Negociação e fechamento",
+        "en": "Negotiation and closing"
+      },
+      "why": {
+        "pt": "Desconto, prazo, escopo e contrato: o fechamento é uma negociação, e quem se prepara melhor leva a melhor.",
+        "en": "Discounts, terms, scope and contract: closing is a negotiation, and the better-prepared side wins."
+      },
+      "deliverable": {
+        "pt": "Três negociações simuladas gravadas (preço, prazo e escopo), cada uma com a preparação escrita: alternativa, ponto de reserva e concessões.",
+        "en": "Three recorded mock negotiations (price, terms and scope), each with written prep: alternative, reservation point and concessions."
+      },
+      "resources": [
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Successful Negotiation: Essential Strategies and Skills",
+            "en": "Successful Negotiation: Essential Strategies and Skills"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/negotiation-skills",
+          "note": {
+            "pt": "George Siedel: preparar, negociar, fechar e transformar o acordo em contrato.",
+            "en": "George Siedel: prepare, negotiate, close and turn the deal into a contract."
+          }
+        },
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Negociações de sucesso: estratégias e habilidades essenciais",
+            "en": "Successful Negotiation (Portuguese version)"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/negociacao",
+          "note": {
+            "pt": "A versão em português do mesmo curso.",
+            "en": "The Portuguese version of the same course."
+          }
+        },
+        {
+          "inst": "Northwestern",
+          "title": {
+            "pt": "High Performance Collaboration: Leadership, Teamwork, and Negotiation (Coursera)",
+            "en": "High Performance Collaboration: Leadership, Teamwork, and Negotiation (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/leadership-collaboration",
+          "note": {
+            "pt": "Leigh Thompson, Kellogg: liderança, trabalho em equipe e um plano de negociação.",
+            "en": "Leigh Thompson, Kellogg: leadership, teamwork and a negotiation game plan."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-401",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Planilhas, pipeline e previsão de vendas",
+        "en": "Spreadsheets, pipeline and sales forecasting"
+      },
+      "why": {
+        "pt": "Previsão de vendas, comissão, cota e análise de carteira acontecem em planilha. Quem domina os números negocia meta e prioriza contas melhor.",
+        "en": "Forecasts, commissions, quotas and account analysis live in spreadsheets. Whoever masters the numbers negotiates targets and prioritizes accounts better."
+      },
+      "deliverable": {
+        "pt": "Uma planilha de pipeline com probabilidade por etapa, previsão do trimestre e um painel de conversão por fonte de lead.",
+        "en": "A pipeline spreadsheet with probability by stage, a quarterly forecast and a dashboard of conversion by lead source."
+      },
+      "resources": [
+        {
+          "inst": "Macquarie University",
+          "title": {
+            "pt": "Excel Skills for Business Specialization (Coursera)",
+            "en": "Excel Skills for Business Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/specializations/excel",
+          "note": {
+            "pt": "Do essencial ao avançado: fórmulas, painéis e previsão.",
+            "en": "From essentials to advanced: formulas, dashboards and forecasting."
+          }
+        },
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Customer Analytics (Coursera)",
+            "en": "Customer Analytics (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/customeranalytics",
+          "note": {
+            "pt": "Dados de clientes para decidir onde vender.",
+            "en": "Customer data to decide where to sell."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-501",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Liderança de times de vendas",
+        "en": "Leading sales teams"
+      },
+      "why": {
+        "pt": "O caminho natural de quem vende bem é liderar quem vende. Motivar, cobrar resultado, dar feedback e resolver conflito são outras habilidades.",
+        "en": "The natural path for a strong seller is leading other sellers. Motivating, holding people to results, giving feedback and resolving conflict are different skills."
+      },
+      "deliverable": {
+        "pt": "Um plano de gestão de um time de cinco vendedores: metas, ritual semanal, como dar feedback e como lidar com quem está abaixo da meta.",
+        "en": "A management plan for a five-person sales team: targets, weekly cadence, how to give feedback and how to handle underperformers."
+      },
+      "resources": [
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Leading People and Teams Specialization (Coursera)",
+            "en": "Leading People and Teams Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/specializations/leading-teams",
+          "note": {
+            "pt": "Ross School of Business: motivar pessoas, influenciar sem autoridade e liderar times.",
+            "en": "Ross School of Business: motivating people, influencing without authority and leading teams."
+          }
+        },
+        {
+          "inst": "Northwestern",
+          "title": {
+            "pt": "High Performance Collaboration: Leadership, Teamwork, and Negotiation (Coursera)",
+            "en": "High Performance Collaboration: Leadership, Teamwork, and Negotiation (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/leadership-collaboration",
+          "note": {
+            "pt": "Leigh Thompson, Kellogg: liderança, trabalho em equipe e um plano de negociação.",
+            "en": "Leigh Thompson, Kellogg: leadership, teamwork and a negotiation game plan."
+          }
+        }
+      ]
+    },
+    {
+      "code": "VD-601",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: uma campanha de vendas real",
+        "en": "Capstone: a real sales campaign"
+      },
+      "why": {
+        "pt": "Saia da teoria: prospecte, converse, proponha e tente fechar com clientes de verdade, de um produto real (seu, de um amigo ou de uma empresa parceira).",
+        "en": "Leave theory behind: prospect, talk, propose and try to close with real customers, for a real product (yours, a friend's or a partner company's)."
+      },
+      "deliverable": {
+        "pt": "Lista de 100 contas qualificadas, 50 abordagens, 10 reuniões de discovery registradas, 3 propostas, o resultado de cada uma e uma retrospectiva com o que você mudaria.",
+        "en": "A list of 100 qualified accounts, 50 outreach attempts, 10 logged discovery meetings, 3 proposals, the outcome of each, and a retrospective on what you would change."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Contas → abordagem → discovery → proposta → negociação → retrospectiva",
+            "en": "Accounts → outreach → discovery → proposal → negotiation → retrospective"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
     }
   ],
   "programs": [
@@ -3003,6 +3357,167 @@
           },
           "courses": [
             "ST-701"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "title": {
+        "pt": "Vendas B2B (Sales)",
+        "en": "B2B Sales"
+      },
+      "desc": {
+        "pt": "A graduação para executivos de contas e líderes comerciais: processo de vendas, cliente e estratégia, influência, negociação, números e liderança de time, só com material de universidades.",
+        "en": "The program for account executives and sales leaders: the sales process, customer and strategy, influence, negotiation, numbers and team leadership, using only university material."
+      },
+      "criteria": {
+        "pt": [
+          "Uma campanha real com 100 contas, 50 abordagens e 10 reuniões registradas.",
+          "Três negociações simuladas gravadas, com a preparação escrita.",
+          "Uma planilha de pipeline com previsão do trimestre.",
+          "Um battle card contra o principal concorrente.",
+          "Uma resposta ensaiada para: conte sobre uma venda que você perdeu e o que aprendeu."
+        ],
+        "en": [
+          "A real campaign with 100 accounts, 50 outreach attempts and 10 logged meetings.",
+          "Three recorded mock negotiations, with written prep.",
+          "A pipeline spreadsheet with a quarterly forecast.",
+          "A battle card against the main competitor.",
+          "A rehearsed answer to: tell me about a deal you lost and what you learned."
+        ]
+      },
+      "periods": [
+        {
+          "id": "vd1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Fundamentos de vendas",
+            "en": "Sales fundamentals"
+          },
+          "desc": {
+            "pt": "Como uma área comercial funciona e o processo de venda do primeiro contato ao fechamento.",
+            "en": "How a sales organization works and the sales process from first contact to close."
+          },
+          "courses": [
+            "VD-101",
+            "SE-401"
+          ]
+        },
+        {
+          "id": "vd2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Cliente, mercado e estratégia",
+            "en": "Customer, market and strategy"
+          },
+          "desc": {
+            "pt": "Para quem vender, por que eles compram e como você se compara aos concorrentes.",
+            "en": "Who to sell to, why they buy and how you compare with competitors."
+          },
+          "courses": [
+            "ST-102",
+            "SE-503",
+            "VD-201"
+          ]
+        },
+        {
+          "id": "vd3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "Comunicação e influência",
+            "en": "Communication and influence"
+          },
+          "desc": {
+            "pt": "Apresentar, demonstrar e conduzir a conversa até a decisão.",
+            "en": "Present, demonstrate and lead the conversation to a decision."
+          },
+          "courses": [
+            "FDE-501",
+            "SE-403",
+            "VD-301"
+          ]
+        },
+        {
+          "id": "vd4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Negociação e valor",
+            "en": "Negotiation and value"
+          },
+          "desc": {
+            "pt": "Defender o preço, fechar o contrato e mostrar o retorno para quem assina.",
+            "en": "Defend the price, close the contract and show the return to whoever signs."
+          },
+          "courses": [
+            "VD-302",
+            "SE-501"
+          ]
+        },
+        {
+          "id": "vd5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Números e pipeline",
+            "en": "Numbers and pipeline"
+          },
+          "desc": {
+            "pt": "Previsão, cota e análise de carteira com planilhas e dados.",
+            "en": "Forecasts, quotas and account analysis with spreadsheets and data."
+          },
+          "courses": [
+            "VD-401"
+          ]
+        },
+        {
+          "id": "vd6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Liderança comercial",
+            "en": "Sales leadership"
+          },
+          "desc": {
+            "pt": "Do vendedor ao gestor de time.",
+            "en": "From seller to team manager."
+          },
+          "courses": [
+            "VD-501"
+          ]
+        },
+        {
+          "id": "vd7",
+          "name": {
+            "pt": "7º período",
+            "en": "Term 7"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Uma campanha de vendas real, do zero ao resultado.",
+            "en": "A real sales campaign, from zero to results."
+          },
+          "courses": [
+            "VD-601"
           ]
         }
       ]
