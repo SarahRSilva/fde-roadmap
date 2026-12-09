@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Briefcase, ChevronDown, GraduationCap, House, LayoutDashboard, LogIn, LogOut, Menu, MessagesSquare, UserRound, X } from "lucide-react";
+import { Briefcase, ChevronDown, GraduationCap, House, LayoutDashboard, LogIn, LogOut, Menu, MessagesSquare, BookOpen, UserRound, X } from "lucide-react";
 import { type Locale, tr } from "@/lib/i18n";
 import { boot, logout, useAuth } from "@/lib/auth";
 import { bySlug, homeOf } from "@/lib/curriculum";
@@ -103,6 +103,9 @@ export default function Nav({ locale }: { locale: Locale }) {
                   </div>
                   <Link role="menuitem" href={`/${locale}/dashboard`}>
                     <LayoutDashboard size={18} aria-hidden /> {tr(locale, "Meu painel", "My dashboard")}
+                  </Link>
+                  <Link role="menuitem" href={`/${locale}/onboarding`}>
+                    <BookOpen size={18} aria-hidden /> Onboarding
                   </Link>
                   <hr />
                   <button role="menuitem" onClick={() => void logout()}>
