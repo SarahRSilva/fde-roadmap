@@ -24,6 +24,26 @@ const SCHEMA = [
      data text not null,
      updated_at timestamptz not null default now()
    )`,
+  // Onboarding interno (área fechada). Convite aleatório de uso único: o banco guarda só o hash.
+  // O mesmo SQL está em scripts/onboarding.mjs: mantenha os dois iguais.
+  `create table if not exists onboarding_invites (
+     code_hash text primary key,
+     label text not null,
+     expires_at timestamptz not null,
+     redeemed_by text references users(id) on delete set null,
+     redeemed_at timestamptz,
+     created_at timestamptz not null default now()
+   )`,
+  `create table if not exists onboarding_access (
+     user_id text primary key references users(id) on delete cascade,
+     granted_at timestamptz not null default now()
+   )`,
+  `create table if not exists onboarding_progress (
+     user_id text not null references users(id) on delete cascade,
+     code text not null,
+     done_at timestamptz not null default now(),
+     primary key (user_id, code)
+   )`,
 ];
 
 async function init(): Promise<Query> {

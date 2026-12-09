@@ -40,6 +40,9 @@ export default function Nav({ locale }: { locale: Locale }) {
         })}
         {auth.status === "user" ? (
           <>
+            <Link className="item" href={`/${locale}/onboarding`} aria-current={rest.startsWith("/onboarding") ? "page" : undefined}>
+              Onboarding
+            </Link>
             <span className="muted" style={{ fontSize: ".8rem" }} title={auth.email}>
               {auth.sync === "saving" ? tr(locale, "Salvando…", "Saving…") : auth.sync === "error" ? tr(locale, "Erro ao salvar", "Save failed") : (auth.email ?? "").split("@")[0]}
             </span>

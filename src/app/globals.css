@@ -86,3 +86,15 @@ th{font:500 .74rem var(--mono);text-transform:uppercase;letter-spacing:.04em;col
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 footer.note{color:var(--muted);font-size:.85rem;margin-top:36px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.prose{margin-top:24px;max-width:72ch}
+.prose h2{margin:34px 0 10px}
+.prose h3{margin:24px 0 8px}
+.prose p,.prose li{max-width:72ch}
+.prose ul,.prose ol{padding-left:22px}
+.prose code{font:500 .88em var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+.prose pre{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto}
+.prose pre code{border:0;padding:0;background:none}
+.prose blockquote{margin:16px 0;padding:2px 14px;border-left:3px solid var(--mark);color:var(--muted)}
+.prose table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.prose th{background:var(--surface)}

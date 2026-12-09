@@ -29,12 +29,15 @@ Abra http://localhost:3000. Em desenvolvimento não é preciso configurar nada: 
 | `/pt/jobs` | Tracker de vagas |
 | `/pt/portfolio` | Portfólio público do dono do site |
 | `/pt/signup`, `/pt/login` | Cadastro e login |
+| `/pt/onboarding` | **Área fechada.** Onboarding interno da Corlix (só com convite) |
 
 ## Regra do conteúdo
 
 Todo material de estudo vem de universidades (cursos, aulas, notas e leituras publicados por elas, inclusive no Coursera e no edX). Material de empresas, comunidades e blogs não entra. Uma disciplina sem material universitário sai da grade.
 
 Única exceção: a graduação de Startups pode usar material da Y Combinator (Startup School, YC Library e os documentos do SAFE).
+
+Segunda exceção: o **onboarding interno da Corlix** (`/onboarding`) não é material de estudo, e sim o conteúdo do próprio produto, escrito a partir da documentação do repositório `corlix-hub-next`. Ele só vale para a equipe e fica fora do catálogo público (ver abaixo). Cada módulo aponta para disciplinas do catálogo, e o material universitário continua sendo a base de estudo.
 
 ## Onde editar o conteúdo
 
@@ -45,6 +48,24 @@ Todo material de estudo vem de universidades (cursos, aulas, notas e leituras pu
   - `tracks`: cursos livres, cada um uma lista de códigos de disciplina.
 - `src/content/profile.ts`: nome, bio, links e projetos da página `/portfolio`.
 - `src/content/interview.ts` e `src/content/skills.ts`: perguntas de entrevista e requisitos de vaga.
+
+## Onboarding interno da Corlix (área fechada)
+
+Trilhas para quem entra na equipe: **Núcleo** (todos), **Forward Deployed Engineer** (a mais funda), **Desenvolvimento**, **Vendas e pré-venda** e **Marketing**. São 24 módulos `CX-xxx`, cada um com uma entrega prática.
+
+- **Onde editar:** `src/onboarding/manifest.ts` (trilhas, módulos, horas, entrega, disciplinas de apoio) e `src/onboarding/content/cx-xxx.md` (o texto). O que não estiver definido pelo time fica marcado como **[a definir]** no próprio texto: não preencha com suposição.
+- **Por que está fora do `curriculum.json`:** aquele arquivo entra no JavaScript público do site. O onboarding só é lido no servidor, depois de conferir a sessão **e** um convite, em páginas dinâmicas com `Cache-Control: no-store` e `noindex`.
+- **Por que convite e não lista de e-mails:** o cadastro não verifica e-mail, então qualquer pessoa poderia criar uma conta com um e-mail da empresa. O acesso exige um código de uso único, entregue por fora do site.
+- **Dar acesso a uma pessoa:**
+
+```bash
+npm run onboarding -- invite "Maria Souza"     # mostra o código UMA vez (vale 14 dias, uso único)
+npm run onboarding -- list                      # quem tem acesso e convites em aberto
+npm run onboarding -- revoke maria@empresa.com  # tira o acesso
+```
+
+  A pessoa cria a conta normalmente, abre `/pt/onboarding` e digita o código. Em produção, rode o comando com `DATABASE_URL` apontando para o banco do site (nunca commite). Em desenvolvimento, pare o `npm run dev` antes (o banco embutido aceita um processo por vez).
+- **Antes de publicar:** os textos citam documentos internos. Confirme com o time quem pode ver e revise as informações a cada mudança grande do produto (o plano de migração do repositório vence em caso de divergência).
 
 ## Contas e segurança
 
