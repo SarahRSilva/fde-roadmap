@@ -1,26 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { isLocale } from "@/lib/i18n";
 import { currentUser } from "@/lib/server/auth";
-import { doneCodes, onboardingUser } from "@/lib/server/onboarding";
+import { doneCodes } from "@/lib/server/onboarding";
 import { modulesOf, tracks } from "@/onboarding/manifest";
-import OnboardingGate from "@/components/OnboardingGate";
 
-// Nada aqui pode ser servido a quem não tem acesso, nem guardado em cache.
+// Conteúdo interno: nunca em cache, e só para quem tem sessão válida.
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Onboarding Corlix", robots: { index: false, follow: false } };
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const user = await onboardingUser();
-  if (!user) return <OnboardingGate locale={locale} loggedIn={!!(await currentUser())} />;
+  const user = await currentUser();
+  if (!user) redirect(`/${locale}/login`);
   const done = await doneCodes(user.id);
   return (
     <>
       <div className="hero">
-        <div className="eyebrow">Área da equipe · conteúdo interno, não compartilhe</div>
+        <div className="eyebrow">Conteúdo interno da Corlix, não compartilhe</div>
         <h1 style={{ marginTop: 8 }}>Onboarding <mark>Corlix</mark></h1>
         <p>
           Para você entender o produto e começar a trabalhar rápido. Comece pelo Núcleo; depois siga a trilha da sua função.

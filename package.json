@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "setup": "node scripts/setup.mjs",
-    "onboarding": "node --env-file-if-exists=.env.local scripts/onboarding.mjs"
+    "setup": "node scripts/setup.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",

@@ -1,5 +1,5 @@
 import {
-  createCipheriv, createDecipheriv, createHash, createHmac, hkdfSync, randomBytes, scrypt, timingSafeEqual,
+  createCipheriv, createDecipheriv, createHash, createHmac, hkdfSync, randomBytes,
 } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -55,27 +55,3 @@ export function emailIndex(email: string): string {
 }
 export const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
 export const newToken = () => randomBytes(32).toString("base64url");
-
-// Senhas: scrypt com sal por usuário (N=2^16, r=8, p=2). Nunca são cifradas nem guardadas em claro.
-const N = 1 << 16, R = 8, P = 2, KEYLEN = 32;
-function derive(password: string, salt: Buffer, n: number, r: number, p: number): Promise<Buffer> {
-  return new Promise((resolve, reject) =>
-    scrypt(password.normalize("NFKC"), salt, KEYLEN, { N: n, r, p, maxmem: 256 * 1024 * 1024 }, (e, k) => (e ? reject(e) : resolve(k))),
-  );
-}
-export async function hashPassword(password: string): Promise<string> {
-  const salt = randomBytes(16);
-  const key = await derive(password, salt, N, R, P);
-  return ["scrypt", N, R, P, salt.toString("base64"), key.toString("base64")].join("$");
-}
-export async function verifyPassword(password: string, stored: string): Promise<boolean> {
-  const [alg, n, r, p, salt, key] = stored.split("$");
-  if (alg !== "scrypt" || !salt || !key) return false;
-  const want = Buffer.from(key, "base64");
-  const got = await derive(password, Buffer.from(salt, "base64"), Number(n), Number(r), Number(p));
-  return want.length === got.length && timingSafeEqual(want, got);
-}
-/** Gasta o mesmo tempo de uma verificação real, para o login não revelar se o e-mail existe. */
-export async function fakeVerify(password: string) {
-  await derive(password, Buffer.alloc(16), N, R, P);
-}
